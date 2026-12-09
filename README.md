@@ -1,4 +1,7 @@
-# Praj Document Intelligence
+# Serverless Document Intelligence
+
+> The Python package, environment variables (`PRAJ_*`) and AWS resource
+> names (`praj-<env>-...`) keep the `praj` prefix from the original codebase.
 
 A multi-tenant, serverless pipeline on AWS that turns business documents
 (invoices, receipts, bank statements, payslips and 16 more kinds) into
