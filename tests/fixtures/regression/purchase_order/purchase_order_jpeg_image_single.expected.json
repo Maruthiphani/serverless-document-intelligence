@@ -1,0 +1,48 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Tarnwick Retail LLC",
+    "po_number": "PO-304408",
+    "order_date": "2026-10-12",
+    "delivery_date": "2026-10-20",
+    "supplier_name": "Upland Medical Supplies Inc.",
+    "currency": "USD",
+    "subtotal": "901.51",
+    "discount_amount": "18.03",
+    "tax_amount": "72.89",
+    "shipping_amount": "49.95",
+    "total_amount": "1,006.32"
+  },
+  "line_items": [
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "19",
+      "unit_price": "30.81",
+      "amount": "585.39"
+    },
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "10",
+      "unit_price": "8.38",
+      "amount": "83.80"
+    },
+    {
+      "description": "Nitrile exam gloves M 100",
+      "quantity": "12",
+      "unit_price": "9.17",
+      "amount": "110.04"
+    },
+    {
+      "description": "Sterile gauze 10x10 100",
+      "quantity": "3",
+      "unit_price": "8.91",
+      "amount": "26.73"
+    },
+    {
+      "description": "Examination couch roll",
+      "quantity": "15",
+      "unit_price": "6.37",
+      "amount": "95.55"
+    }
+  ]
+}

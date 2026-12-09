@@ -1,0 +1,64 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Ashcombe Healthcare Ltd",
+    "delivery_note_number": "DN241726",
+    "delivery_date": "2026-03-24",
+    "po_number": "PO-55993",
+    "customer_name": "Verdance Architects plc",
+    "delivery_address": "315 Ropewalk Street, Leeds LS1 4DT",
+    "carrier": "DPD Local",
+    "tracking_number": "J66758504393",
+    "total_packages": "1",
+    "total_quantity": "108",
+    "received_by": "Greta Ilunga"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "ME11999",
+        "description": "Sharps container 5L - blue",
+        "unit": "ea",
+        "ordered_qty": "43",
+        "delivered_qty": "43",
+        "backordered_qty": "0",
+        "batch_number": "B2684-18",
+        "rejected_qty": "0",
+        "accepted_qty": "43"
+      },
+      {
+        "item_code": "ME17928",
+        "description": "Pulse oximeter - twin pack",
+        "unit": "ea",
+        "ordered_qty": "3",
+        "delivered_qty": "2",
+        "backordered_qty": "1",
+        "batch_number": "B2667-72",
+        "rejected_qty": "0",
+        "accepted_qty": "2"
+      },
+      {
+        "item_code": "ME73244",
+        "description": "Surgical masks IIR 50 - grey",
+        "unit": "box",
+        "ordered_qty": "4",
+        "delivered_qty": "2",
+        "backordered_qty": "2",
+        "batch_number": "B2642-27",
+        "rejected_qty": "1",
+        "accepted_qty": "1"
+      },
+      {
+        "item_code": "ME34468",
+        "description": "Saline ampoules 20x10ml - grey",
+        "unit": "pk",
+        "ordered_qty": "63",
+        "delivered_qty": "61",
+        "backordered_qty": "2",
+        "batch_number": "B2687-89",
+        "rejected_qty": "0",
+        "accepted_qty": "61"
+      }
+    ]
+  }
+}

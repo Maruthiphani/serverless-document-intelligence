@@ -1,0 +1,108 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3793 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (EXPENSE CLAIM) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Glenmara Holdings Pvt Ltd) Tj
+/F1 9 Tf 1 0 0 1 36.0 719.0 Tm (Employee: Rohan Menon) Tj
+/F1 9 Tf 1 0 0 1 36.0 707.0 Tm (Employee ID: E45698) Tj
+/F1 9 Tf 1 0 0 1 36.0 695.0 Tm (Department: Sales) Tj
+/F1 9 Tf 1 0 0 1 36.0 683.0 Tm (Claim No: EXP-3080) Tj
+/F1 9 Tf 1 0 0 1 36.0 671.0 Tm (Claim Date: 03-Sep-2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 659.0 Tm (Period From: 01-Aug-2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 647.0 Tm (Period To: 31-Aug-2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 635.0 Tm (Purpose: Project delivery) Tj
+/F1 9 Tf 1 0 0 1 36.0 623.0 Tm (Approver: Vihaan Nair) Tj
+/F1 9 Tf 1 0 0 1 36.0 611.0 Tm (Currency: INR) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 593.0 Tm (Date) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 593.0 Tm (Category) Tj
+/F1 9.0 Tf 1 0 0 1 154.3 593.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 267.2 593.0 Tm (Net) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 593.0 Tm (GST) Tj
+/F1 9.0 Tf 1 0 0 1 366.8 593.0 Tm (Total) Tj
+/F1 9.0 Tf 1 0 0 1 418.9 593.0 Tm (Reimb.) Tj
+/F1 9.0 Tf 1 0 0 1 457.0 593.0 Tm (Paid By) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 579.0 Tm (06-Aug-2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 579.0 Tm (Meals) Tj
+/F1 9.0 Tf 1 0 0 1 154.3 579.0 Tm (Client dinner) Tj
+/F1 9.0 Tf 1 0 0 1 267.2 579.0 Tm (3,861.13) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 579.0 Tm (695.00) Tj
+/F1 9.0 Tf 1 0 0 1 366.8 579.0 Tm (4,556.13) Tj
+/F1 9.0 Tf 1 0 0 1 418.9 579.0 Tm (Yes) Tj
+/F1 9.0 Tf 1 0 0 1 457.0 579.0 Tm (Personal card) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 565.0 Tm (11-Aug-2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 565.0 Tm (Parking) Tj
+/F1 9.0 Tf 1 0 0 1 154.3 565.0 Tm (Airport parking) Tj
+/F1 9.0 Tf 1 0 0 1 267.2 565.0 Tm (3,613.39) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 565.0 Tm (650.41) Tj
+/F1 9.0 Tf 1 0 0 1 366.8 565.0 Tm (4,263.80) Tj
+/F1 9.0 Tf 1 0 0 1 418.9 565.0 Tm (No) Tj
+/F1 9.0 Tf 1 0 0 1 457.0 565.0 Tm (Company card) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 551.0 Tm (14-Aug-2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 551.0 Tm (Supplies) Tj
+/F1 9.0 Tf 1 0 0 1 154.3 551.0 Tm (Presentation materials) Tj
+/F1 9.0 Tf 1 0 0 1 267.2 551.0 Tm (3,187.62) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 551.0 Tm (573.77) Tj
+/F1 9.0 Tf 1 0 0 1 366.8 551.0 Tm (3,761.39) Tj
+/F1 9.0 Tf 1 0 0 1 418.9 551.0 Tm (Yes) Tj
+/F1 9.0 Tf 1 0 0 1 457.0 551.0 Tm (Personal card) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 537.0 Tm (16-Aug-2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 537.0 Tm (Hotel) Tj
+/F1 9.0 Tf 1 0 0 1 154.3 537.0 Tm (Hotel - 2 nights) Tj
+/F1 9.0 Tf 1 0 0 1 267.2 537.0 Tm (23,131.01) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 537.0 Tm (4,163.58) Tj
+/F1 9.0 Tf 1 0 0 1 366.8 537.0 Tm (27,294.59) Tj
+/F1 9.0 Tf 1 0 0 1 418.9 537.0 Tm (Yes) Tj
+/F1 9.0 Tf 1 0 0 1 457.0 537.0 Tm (Personal card) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 523.0 Tm (27-Aug-2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 523.0 Tm (Meals) Tj
+/F1 9.0 Tf 1 0 0 1 154.3 523.0 Tm (Client dinner) Tj
+/F1 9.0 Tf 1 0 0 1 267.2 523.0 Tm (6,896.42) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 523.0 Tm (1,241.36) Tj
+/F1 9.0 Tf 1 0 0 1 366.8 523.0 Tm (8,137.78) Tj
+/F1 9.0 Tf 1 0 0 1 418.9 523.0 Tm (Yes) Tj
+/F1 9.0 Tf 1 0 0 1 457.0 523.0 Tm (Cash) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 509.0 Tm (31-Aug-2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 509.0 Tm (Conference) Tj
+/F1 9.0 Tf 1 0 0 1 154.3 509.0 Tm (Registration fee) Tj
+/F1 9.0 Tf 1 0 0 1 267.2 509.0 Tm (24,342.46) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 509.0 Tm (4,381.64) Tj
+/F1 9.0 Tf 1 0 0 1 366.8 509.0 Tm (28,724.10) Tj
+/F1 9.0 Tf 1 0 0 1 418.9 509.0 Tm (Yes) Tj
+/F1 9.0 Tf 1 0 0 1 457.0 509.0 Tm (Personal card) Tj
+/F1 10 Tf 1 0 0 1 36.0 491.0 Tm (Summary) Tj
+/F1 9 Tf 1 0 0 1 36.0 479.0 Tm (Subtotal: 65,032.03) Tj
+/F1 9 Tf 1 0 0 1 36.0 467.0 Tm (Total GST: 11,705.76) Tj
+/F1 9 Tf 1 0 0 1 36.0 455.0 Tm (Total Expenses: 76,737.79) Tj
+/F1 9 Tf 1 0 0 1 36.0 443.0 Tm (Less non-reimbursable: 4,263.80) Tj
+/F1 9 Tf 1 0 0 1 36.0 431.0 Tm (Less advance: 0.00) Tj
+/F1 9 Tf 1 0 0 1 36.0 419.0 Tm (Amount Due: 72,473.99) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000004086 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+4183
+%%EOF

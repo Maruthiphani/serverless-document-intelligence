@@ -1,0 +1,65 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Northstar Bank Card Services",
+    "card_number": "**** 3390",
+    "statement_date": "2026-11-15",
+    "payment_due_date": "2026-12-10",
+    "previous_balance": "2,310.00",
+    "payments_credits": "-2,310.00",
+    "purchases_total": "654.77",
+    "fees_total": "2.85",
+    "new_balance": "657.62",
+    "minimum_payment": "25.00",
+    "currency": "USD"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-10-16",
+        "description": "Payment Received",
+        "amount": "-2,310.00"
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Northwind Groceries",
+        "amount": "112.48"
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Cinema Plaza",
+        "amount": "36.00"
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Rail Pass Monthly",
+        "amount": "129.00"
+      },
+      {
+        "date": "2026-10-29",
+        "description": "Garden Bistro",
+        "amount": "64.25"
+      },
+      {
+        "date": "2026-11-02",
+        "description": "Bookhaven Online",
+        "amount": "27.90"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Foreign Transaction Fee",
+        "amount": "2.85"
+      },
+      {
+        "date": "2026-11-09",
+        "description": "Alpine Outfitters",
+        "amount": "188.00"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Northwind Groceries",
+        "amount": "97.14"
+      }
+    ]
+  }
+}

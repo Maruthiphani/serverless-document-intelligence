@@ -1,0 +1,64 @@
+PAYROLL REGISTER
+Glenmara Retail Corp.
+Pay Run,PR-2026-15
+Period From,2026-05-01
+Period To,2026-05-31
+Pay Date,2026-05-29
+Currency,CAD
+
+Emp ID,Name,Dept,Gross,Tax,Deductions,Net,Employer
+P1000,Zara Quaresma,Engineering,"9,927.98","2,320.56",397.12,"7,210.30",821.04
+E1003,Aoife Bellweather,Support,"2,118.50",460.16,84.74,"1,573.60",175.20
+W1006,Esme Fairbrother,Engineering,"6,155.90","1,540.61",246.24,"4,369.05",509.09
+E1009,Esme Fairbrother,Finance,"4,378.74","1,106.19",175.15,"3,097.40",362.12
+P1012,Colm Sundqvist,Sales,"2,366.97",514.13,94.68,"1,758.16",195.75
+W1015,Rosalind Thistlewood,Finance,"7,240.51","1,572.73",289.62,"5,378.16",598.79
+W1018,Rosalind Thistlewood,Finance,"10,575.24","2,746.50",423.01,"7,405.73",874.57
+E1021,Hugo Ilunga,Finance,"5,181.09","1,125.39",207.24,"3,848.46",428.48
+W1024,Soren Ilunga,Operations,"5,730.26","1,298.80",229.21,"4,202.25",473.89
+W1027,Farid Castellano,Engineering,"4,280.16","1,091.39",171.21,"3,017.56",353.97
+E1030,Colm Thistlewood,Engineering,"4,934.23","1,199.92",197.37,"3,536.94",408.06
+W1033,Dmitri Castellano,Support,"4,053.92",880.56,162.16,"3,011.20",335.26
+W1036,Farid Varga,Engineering,"7,671.88","1,992.46",306.88,"5,372.54",634.46
+P1039,Wanjiru Ostrowski,Operations,"9,402.97","2,175.64",376.12,"6,851.21",777.63
+E1042,Dmitri Dunmore,Sales,"5,029.49","1,211.21",201.18,"3,617.10",415.94
+W1045,Farid Varga,Operations,"7,013.55","1,705.58",280.54,"5,027.43",580.02
+P1048,Yusuf Fairbrother,Support,"5,168.08","1,098.17",206.72,"3,863.19",427.40
+E1051,Yusuf Quaresma,Sales,"8,493.20","2,205.77",339.73,"5,947.70",702.39
+E1054,Celeste Eriksen,Finance,"5,231.78","1,259.93",209.27,"3,762.58",432.67
+P1057,Pavel Varga,Support,"10,033.89","2,226.86",401.36,"7,405.67",829.80
+E1060,Celeste Whitcombe,Operations,"2,356.81",523.06,94.27,"1,739.48",194.91
+W1063,Dmitri Ilunga,Support,"8,956.83","2,262.74",358.27,"6,335.82",740.73
+E1066,Aoife Rathbone,Engineering,"2,919.10",627.17,116.76,"2,175.17",241.41
+E1069,Ines Ilunga,Support,"6,576.01","1,630.23",263.04,"4,682.74",543.84
+W1072,Wanjiru Dunmore,Support,"5,925.74","1,469.02",237.03,"4,219.69",490.06
+E1075,Bram Thistlewood,Sales,"6,744.86","1,480.99",269.79,"4,994.08",557.80
+P1078,Soren Nakagawa,Finance,"7,888.89","1,806.69",315.56,"5,766.64",652.41
+E1081,Jonah Dunmore,Operations,"6,831.91","1,758.19",273.28,"4,800.44",565.00
+E1084,Pavel Ilunga,Operations,"8,241.23","1,790.09",329.65,"6,121.49",681.55
+P1087,Colm Ostrowski,Engineering,"3,784.70",938.25,151.39,"2,695.06",312.99
+W1090,Aoife Eriksen,Sales,"4,878.75","1,048.20",195.15,"3,635.40",403.47
+P1093,Nikhil Eriksen,Operations,"6,648.41","1,475.51",265.94,"4,906.96",549.82
+E1096,Anika Sundqvist,Operations,"8,424.61","2,128.28",336.98,"5,959.35",696.72
+P1099,Yusuf Castellano,Operations,"5,355.34","1,201.18",214.21,"3,939.95",442.89
+W1102,Anika Nakagawa,Engineering,"3,871.91",978.15,154.88,"2,738.88",320.21
+E1105,Colm Haverford,Finance,"6,645.37","1,506.21",265.81,"4,873.35",549.57
+W1108,Pavel Ostrowski,Sales,"7,179.54","1,627.29",287.18,"5,265.07",593.75
+W1111,Esme Varga,Sales,"3,204.59",733.91,128.18,"2,342.50",265.02
+P1114,Zara Ostrowski,Sales,"7,468.62","1,816.24",298.74,"5,353.64",617.65
+W1117,Ines Achterberg,Operations,"6,316.38","1,386.91",252.66,"4,676.81",522.36
+E1120,Zara Marchetti,Support,"4,784.21","1,186.03",191.37,"3,406.81",395.65
+P1123,Keiko Marchetti,Engineering,"5,151.20","1,289.17",206.05,"3,655.98",426.00
+W1126,Colm Ostrowski,Engineering,"4,210.59","1,053.77",168.42,"2,988.40",348.22
+P1129,Viktor Haverford,Support,"9,165.06","1,990.76",366.60,"6,807.70",757.95
+W1132,Wanjiru Kavanagh,Operations,"5,159.64","1,315.65",206.39,"3,637.60",426.70
+P1135,Bram Lisowski,Engineering,"9,307.50","2,241.45",372.30,"6,693.75",769.73
+
+Totals
+Employees paid,46
+Total gross pay,"282,986.14"
+Total taxes,"66,997.70"
+Total deductions,"11,319.45"
+Total net pay,"204,668.99"
+Total employer contributions,"23,402.94"
+Total employer cost,"306,389.08"

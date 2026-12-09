@@ -1,0 +1,71 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Umberfield Construction Pty Ltd",
+    "employee_name": "Ines Castellano",
+    "employee_id": "42834",
+    "department": "Engineering",
+    "job_title": "Associate",
+    "pay_frequency": "Fortnightly",
+    "pay_period_start": "2026-10-10",
+    "pay_period_end": "2026-10-23",
+    "pay_date": "2026-10-26",
+    "currency": "AUD",
+    "gross_pay": "7,595.38",
+    "net_pay": "5,772.49",
+    "total_employer_contributions": "873.47",
+    "ytd_gross": "160,099.29",
+    "ytd_net": "121,818.60",
+    "ytd_employer_contributions": "18,342.87",
+    "ytd_taxes": "33,495.63",
+    "ytd_deductions": "4,785.06",
+    "payment_method": "EFT",
+    "bank_name": "Larchmont Bank",
+    "payment_account": "****5539",
+    "total_withholdings": "1,822.89"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "amount": "6,947.20",
+        "ytd_amount": "146,217.58",
+        "hours": "80",
+        "rate": "86.84"
+      },
+      {
+        "description": "Overtime",
+        "amount": "260.52",
+        "ytd_amount": "5,598.87",
+        "hours": "2",
+        "rate": "130.26"
+      },
+      {
+        "description": "Bonus",
+        "amount": "387.66",
+        "ytd_amount": "8,282.84"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "PAYG Withholding",
+        "amount": "1,595.03",
+        "ytd_amount": "33,495.63"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Salary Sacrifice Super",
+        "amount": "227.86",
+        "ytd_amount": "4,785.06"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Superannuation Guarantee",
+        "amount": "873.47",
+        "ytd_amount": "18,342.87"
+      }
+    ]
+  }
+}

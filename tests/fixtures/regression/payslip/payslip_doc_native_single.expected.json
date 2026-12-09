@@ -1,0 +1,71 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Jessamine Architects Pty Ltd",
+    "employee_name": "Farid Dunmore",
+    "employee_id": "83989",
+    "department": "Sales",
+    "job_title": "Analyst",
+    "pay_frequency": "Fortnightly",
+    "pay_period_start": "2026-03-06",
+    "pay_period_end": "2026-03-19",
+    "pay_date": "2026-03-24",
+    "currency": "AUD",
+    "gross_pay": "4,603.33",
+    "net_pay": "3,498.53",
+    "total_employer_contributions": "529.38",
+    "ytd_gross": "23,854.36",
+    "ytd_net": "18,330.36",
+    "ytd_employer_contributions": "2,646.90",
+    "ytd_taxes": "4,833.50",
+    "ytd_deductions": "690.50",
+    "payment_method": "EFT",
+    "bank_name": "Orchardine Bank",
+    "payment_account": "****9702",
+    "total_withholdings": "1,104.80"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "amount": "3,484.00",
+        "ytd_amount": "17,727.30",
+        "hours": "80",
+        "rate": "43.55"
+      },
+      {
+        "description": "Overtime",
+        "amount": "783.96",
+        "ytd_amount": "4,285.22",
+        "hours": "12",
+        "rate": "65.33"
+      },
+      {
+        "description": "Bonus",
+        "amount": "335.37",
+        "ytd_amount": "1,841.84"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "PAYG Withholding",
+        "amount": "966.70",
+        "ytd_amount": "4,833.50"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Salary Sacrifice Super",
+        "amount": "138.10",
+        "ytd_amount": "690.50"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Superannuation Guarantee",
+        "amount": "529.38",
+        "ytd_amount": "2,646.90"
+      }
+    ]
+  }
+}

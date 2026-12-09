@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Wexcombe Architects Ltd",
+    "currency": "AUD",
+    "statement_date": "2026-06-30",
+    "total_current_assets": "2,860,039",
+    "total_non_current_assets": "2,175,458",
+    "total_assets": "5,035,497",
+    "total_current_liabilities": "754,890",
+    "total_non_current_liabilities": "877,993",
+    "total_liabilities": "1,632,883",
+    "total_equity": "3,402,614",
+    "total_liabilities_and_equity": "5,035,497"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "271,440",
+        "prior_amount": "290,440"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "1,193,712",
+        "prior_amount": "978,843"
+      },
+      {
+        "description": "Inventories",
+        "amount": "1,305,502",
+        "prior_amount": "1,148,841"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "89,385",
+        "prior_amount": "82,234"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "174,568",
+        "prior_amount": "179,805"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "711,462",
+        "prior_amount": "725,691"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "1,289,428",
+        "prior_amount": "1,263,639"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "81,715",
+        "prior_amount": "86,617"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "47,599",
+        "prior_amount": "43,315"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "369,021",
+        "prior_amount": "376,401"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "256,555",
+        "prior_amount": "284,776"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "288,799",
+        "prior_amount": "323,454"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "589,194",
+        "prior_amount": "654,005"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "150,000",
+        "prior_amount": "150,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "3,252,614",
+        "prior_amount": "2,750,925"
+      }
+    ]
+  }
+}

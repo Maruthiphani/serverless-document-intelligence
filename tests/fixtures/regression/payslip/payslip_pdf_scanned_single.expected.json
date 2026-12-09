@@ -1,0 +1,98 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Zephyrine Retail LLC",
+    "employee_name": "Aoife Jarrow",
+    "employee_id": "41057",
+    "department": "Engineering",
+    "job_title": "Analyst",
+    "pay_frequency": "Semi-monthly",
+    "pay_period_start": "2026-01-01",
+    "pay_period_end": "2026-01-15",
+    "pay_date": "2026-01-18",
+    "currency": "USD",
+    "gross_pay": "4,439.19",
+    "net_pay": "3,056.39",
+    "total_employer_contributions": "452.80",
+    "ytd_gross": "4,961.36",
+    "ytd_net": "3,578.56",
+    "ytd_employer_contributions": "452.80",
+    "ytd_taxes": "1,072.06",
+    "ytd_deductions": "310.74",
+    "payment_method": "Direct Deposit",
+    "bank_name": "Hollinbrook Bank",
+    "payment_account": "****1298",
+    "employee_tax_id": "XXX-XX-3306",
+    "total_taxes": "1,072.06",
+    "total_deductions": "310.74"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "amount": "3,183.72",
+        "ytd_amount": "3,394.89",
+        "hours": "86",
+        "rate": "37.02"
+      },
+      {
+        "description": "Overtime",
+        "amount": "666.36",
+        "ytd_amount": "737.81",
+        "hours": "12",
+        "rate": "55.53"
+      },
+      {
+        "description": "Bonus",
+        "amount": "589.11",
+        "ytd_amount": "828.66"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "Federal Income Tax",
+        "amount": "532.70",
+        "ytd_amount": "532.70"
+      },
+      {
+        "description": "Social Security",
+        "amount": "275.23",
+        "ytd_amount": "275.23"
+      },
+      {
+        "description": "Medicare",
+        "amount": "64.37",
+        "ytd_amount": "64.37"
+      },
+      {
+        "description": "State Income Tax",
+        "amount": "199.76",
+        "ytd_amount": "199.76"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "401(k)",
+        "amount": "221.96",
+        "ytd_amount": "221.96"
+      },
+      {
+        "description": "Medical Plan",
+        "amount": "88.78",
+        "ytd_amount": "88.78"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "401(k) Match",
+        "amount": "177.57",
+        "ytd_amount": "177.57"
+      },
+      {
+        "description": "Social Security (Employer)",
+        "amount": "275.23",
+        "ytd_amount": "275.23"
+      }
+    ]
+  }
+}

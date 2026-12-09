@@ -1,0 +1,32 @@
+TRANSACTION JOURNAL
+Yarrowby Fine Foods Pty Ltd
+
+Date                      04 Aug 2026
+Currency                  AUD
+
+| Time | Receipt | Type | Tender | Amount |
+|---|---|---|---|---|
+| 07:01 | R27995 | sale | Mobile | 171.72 |
+| 07:09 | R27996 | sale | Cash | 42.58 |
+| 07:16 | R27997 | refund | Mobile | -198.83 |
+| 07:39 | R27998 | sale | Card | 20.61 |
+| 07:40 | R27999 | sale | Cash | 111.58 |
+| 09:25 | R28000 | return | Cash | -95.42 |
+| 11:14 | R28001 | sale | Cash | 155.51 |
+| 11:35 | R28002 | sale | Card | 168.58 |
+| 12:39 | R28003 | refund | Mobile | -58.64 |
+| 13:19 | R28004 | sale | Cash | 100.40 |
+| 13:56 | R28005 | refund | Cash | -106.77 |
+| 16:01 | R28006 | sale | Mobile | 96.46 |
+| 17:02 | R28007 | sale | Cash | 62.28 |
+| 17:33 | R28008 | sale | Card | 165.58 |
+| 18:53 | R28009 | sale | Cash | 100.39 |
+| 19:00 | R28010 | sale | Cash | 195.74 |
+| 19:05 | R28011 | sale | Mobile | 108.87 |
+| 20:00 | R28012 | sale | Mobile | 144.34 |
+
+Summary
+Total Sales               1,644.64
+Total Refunds             459.66
+Net Total                 1,184.98
+Transactions              18

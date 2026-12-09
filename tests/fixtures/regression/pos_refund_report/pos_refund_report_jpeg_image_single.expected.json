@@ -1,0 +1,91 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Yarrowby Fasteners Pty Ltd",
+    "report_date": "2026-03-04",
+    "currency": "AUD",
+    "total_refunds": "1,193.68",
+    "refund_count": "11"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-02-26",
+        "receipt_number": "524-26972",
+        "item": "Ear defenders SNR 30",
+        "reason": "Faulty",
+        "amount": "155.28"
+      },
+      {
+        "date": "2026-02-27",
+        "receipt_number": "696-78585",
+        "item": "Hydraulic hose 3/8in",
+        "reason": "Faulty",
+        "amount": "207.80"
+      },
+      {
+        "date": "2026-02-27",
+        "receipt_number": "955-62110",
+        "item": "Hex bolt M10x40 zinc",
+        "reason": "Changed mind",
+        "amount": "52.96"
+      },
+      {
+        "date": "2026-02-27",
+        "receipt_number": "690-35159",
+        "item": "Pallet stretch film",
+        "reason": "Duplicate charge",
+        "amount": "135.80"
+      },
+      {
+        "date": "2026-02-28",
+        "receipt_number": "931-95960",
+        "item": "Bearing 6204-2RS",
+        "reason": "Faulty",
+        "amount": "168.52"
+      },
+      {
+        "date": "2026-03-02",
+        "receipt_number": "144-32257",
+        "item": "Pallet stretch film",
+        "reason": "Wrong size",
+        "amount": "34.59"
+      },
+      {
+        "date": "2026-03-02",
+        "receipt_number": "363-18256",
+        "item": "Bearing 6204-2RS",
+        "reason": "Duplicate charge",
+        "amount": "161.81"
+      },
+      {
+        "date": "2026-03-02",
+        "receipt_number": "429-12491",
+        "item": "Hydraulic hose 3/8in",
+        "reason": "Damaged",
+        "amount": "121.05"
+      },
+      {
+        "date": "2026-03-04",
+        "receipt_number": "232-63173",
+        "item": "Ear defenders SNR 30",
+        "reason": "Wrong size",
+        "amount": "28.53"
+      },
+      {
+        "date": "2026-03-04",
+        "receipt_number": "443-65898",
+        "item": "Nitrile safety gloves L",
+        "reason": "Damaged",
+        "amount": "98.76"
+      },
+      {
+        "date": "2026-03-04",
+        "receipt_number": "633-29962",
+        "item": "Nitrile safety gloves L",
+        "reason": "Changed mind",
+        "amount": "28.58"
+      }
+    ]
+  }
+}

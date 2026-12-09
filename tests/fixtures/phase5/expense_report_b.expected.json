@@ -1,0 +1,67 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Priya Raman",
+    "company_name": "Ashdown Consulting Ltd",
+    "report_number": "EC-0917",
+    "report_date": "2026-10-19",
+    "department": "Advisory",
+    "purpose": "Client workshop, Bristol",
+    "currency": "GBP",
+    "subtotal": "355.18",
+    "tax_total": "40.97",
+    "total_expenses": "396.15",
+    "advance_amount": "150.00",
+    "amount_due": "246.15"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-10-12",
+        "category": "Rail travel",
+        "description": "Great Western Railway",
+        "amount": "86.40",
+        "total": "86.40"
+      },
+      {
+        "date": "2026-10-12",
+        "category": "Subsistence",
+        "description": "Pret A Manger",
+        "amount": "9.13",
+        "tax": "1.82",
+        "total": "10.95"
+      },
+      {
+        "date": "2026-10-13",
+        "category": "Hotel",
+        "description": "Premier Inn Bristol",
+        "amount": "95.00",
+        "tax": "19.00",
+        "total": "114.00"
+      },
+      {
+        "date": "2026-10-13",
+        "category": "Mileage",
+        "description": "142 miles at 0.45",
+        "amount": "63.90",
+        "total": "63.90"
+      },
+      {
+        "date": "2026-10-14",
+        "category": "Client meal",
+        "description": "The Olive Tree",
+        "amount": "118.75",
+        "tax": "23.75",
+        "total": "142.50"
+      },
+      {
+        "date": "2026-10-15",
+        "category": "Stationery",
+        "description": "Rymans refund",
+        "amount": "(18.00)",
+        "tax": "(3.60)",
+        "total": "(21.60)"
+      }
+    ]
+  }
+}

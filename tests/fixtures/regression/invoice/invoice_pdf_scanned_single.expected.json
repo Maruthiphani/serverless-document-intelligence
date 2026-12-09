@@ -1,0 +1,60 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Silverbirch Office Supplies plc",
+    "vendor_address": "529 Weaver Avenue, Norwich NR2 1QA",
+    "invoice_number": "TI-2026-9094",
+    "invoice_date": "2026-08-25",
+    "due_date": "2026-10-09",
+    "purchase_order_number": "PO-54592",
+    "customer_name": "Thornbury Dental Clinic Ltd",
+    "currency": "GBP",
+    "subtotal": "1,052.94",
+    "tax_amount": "210.59",
+    "total_amount": "1,263.53"
+  },
+  "line_items": [
+    {
+      "description": "Whiteboard markers 4pk",
+      "quantity": "23",
+      "unit_price": "4.17",
+      "amount": "95.91"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "13",
+      "unit_price": "10.61",
+      "amount": "137.93"
+    },
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "10",
+      "unit_price": "14.20",
+      "amount": "142.00"
+    },
+    {
+      "description": "Archive boxes 10pk",
+      "quantity": "11",
+      "unit_price": "13.84",
+      "amount": "152.24"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "2",
+      "unit_price": "8.67",
+      "amount": "17.34"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "24",
+      "unit_price": "19.78",
+      "amount": "474.72"
+    },
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "5",
+      "unit_price": "6.56",
+      "amount": "32.80"
+    }
+  ]
+}

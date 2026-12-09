@@ -1,0 +1,77 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Pellucid Print & Pack Limited",
+    "report_date": "2026-06-16",
+    "currency": "EUR",
+    "total_refunds": "652.60",
+    "refund_count": "9"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-06-12",
+        "receipt_number": "616-75970",
+        "item": "Monitor riser",
+        "reason": "Damaged",
+        "amount": "29.93"
+      },
+      {
+        "date": "2026-06-12",
+        "receipt_number": "713-27977",
+        "item": "Sticky notes 76x76 12pk",
+        "reason": "Duplicate charge",
+        "amount": "91.52"
+      },
+      {
+        "date": "2026-06-12",
+        "receipt_number": "531-61802",
+        "item": "Ergonomic footrest",
+        "reason": "Damaged",
+        "amount": "70.48"
+      },
+      {
+        "date": "2026-06-13",
+        "receipt_number": "566-39046",
+        "item": "Gel pens black 12pk",
+        "reason": "Duplicate charge",
+        "amount": "76.05"
+      },
+      {
+        "date": "2026-06-13",
+        "receipt_number": "621-86998",
+        "item": "Label tape 12mm",
+        "reason": "Changed mind",
+        "amount": "147.04"
+      },
+      {
+        "date": "2026-06-15",
+        "receipt_number": "552-98651",
+        "item": "Gel pens black 12pk",
+        "reason": "Changed mind",
+        "amount": "77.87"
+      },
+      {
+        "date": "2026-06-15",
+        "receipt_number": "442-60980",
+        "item": "Ergonomic footrest",
+        "reason": "Duplicate charge",
+        "amount": "12.47"
+      },
+      {
+        "date": "2026-06-16",
+        "receipt_number": "567-45029",
+        "item": "Shredder bags 100pk",
+        "reason": "Faulty",
+        "amount": "106.99"
+      },
+      {
+        "date": "2026-06-16",
+        "receipt_number": "859-25055",
+        "item": "Stapler heavy duty",
+        "reason": "Duplicate charge",
+        "amount": "40.25"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Emberline Stationers Inc.",
+    "merchant_address": "661 Kiln Street, Columbus, OH 43215",
+    "receipt_number": "02-74078",
+    "transaction_date": "2026-11-05",
+    "currency": "USD",
+    "subtotal": "1,172.31",
+    "tax_amount": "96.72",
+    "total_amount": "1,269.03",
+    "payment_method": "Amex"
+  },
+  "line_items": [
+    {
+      "description": "Monitor riser",
+      "quantity": "19",
+      "unit_price": "40.93",
+      "amount": "777.67"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "16",
+      "unit_price": "17.56",
+      "amount": "280.96"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "5",
+      "unit_price": "9.53",
+      "amount": "47.65"
+    },
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "3",
+      "unit_price": "13.25",
+      "amount": "39.75"
+    },
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "2",
+      "unit_price": "13.14",
+      "amount": "26.28"
+    }
+  ]
+}

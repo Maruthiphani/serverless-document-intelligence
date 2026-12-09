@@ -1,0 +1,106 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Viktor Nakagawa",
+    "company_name": "Marrowgate Property Services DAC",
+    "employee_id": "E71233",
+    "report_number": "EXP-3772",
+    "report_date": "2026-05-03",
+    "period_start": "2026-04-01",
+    "period_end": "2026-04-30",
+    "department": "Operations",
+    "approver": "Hugo Ostrowski",
+    "purpose": "Customer visits",
+    "currency": "EUR",
+    "subtotal": "877.92",
+    "tax_total": "189.61",
+    "total_expenses": "1,067.53",
+    "non_reimbursable_total": "14.46",
+    "advance_amount": "0.00",
+    "amount_due": "1,053.07"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-04-01",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "53.53",
+        "tax": "0.00",
+        "total": "53.53",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-04-09",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "76.70",
+        "tax": "17.64",
+        "total": "94.34",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-04-11",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "11.76",
+        "tax": "2.70",
+        "total": "14.46",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-04-12",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "54.42",
+        "tax": "12.52",
+        "total": "66.94",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-04-18",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "114.78",
+        "tax": "26.40",
+        "total": "141.18",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-04-19",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "52.52",
+        "tax": "12.08",
+        "total": "64.60",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-04-23",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "143.50",
+        "tax": "33.01",
+        "total": "176.51",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-04-25",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "370.71",
+        "tax": "85.26",
+        "total": "455.97",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      }
+    ]
+  }
+}

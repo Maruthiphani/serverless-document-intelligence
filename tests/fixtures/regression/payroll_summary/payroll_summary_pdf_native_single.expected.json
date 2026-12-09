@@ -1,0 +1,110 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Tarnwick Logistics Inc.",
+    "payroll_number": "PR-2026-40",
+    "pay_period_start": "2026-09-01",
+    "pay_period_end": "2026-09-30",
+    "pay_date": "2026-09-28",
+    "currency": "USD",
+    "employee_count": "8",
+    "total_gross": "45,192.08",
+    "total_taxes": "10,928.37",
+    "total_deductions": "3,163.45",
+    "total_net": "31,100.26",
+    "total_employer_contributions": "4,609.59",
+    "total_employer_cost": "49,801.67"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "P1000",
+        "employee_name": "Soren Nakagawa",
+        "department": "Finance",
+        "gross_pay": "2,195.99",
+        "taxes": "487.91",
+        "deductions": "153.72",
+        "net_pay": "1,554.36",
+        "employer_contributions": "223.99",
+        "employee_tax_id": "XXX-XX-3421"
+      },
+      {
+        "employee_id": "W1003",
+        "employee_name": "Talia Haverford",
+        "department": "Sales",
+        "gross_pay": "3,483.15",
+        "taxes": "925.30",
+        "deductions": "243.82",
+        "net_pay": "2,314.03",
+        "employer_contributions": "355.28",
+        "employee_tax_id": "XXX-XX-7482"
+      },
+      {
+        "employee_id": "P1006",
+        "employee_name": "Esme Ilunga",
+        "department": "Operations",
+        "gross_pay": "5,998.44",
+        "taxes": "1,303.76",
+        "deductions": "419.89",
+        "net_pay": "4,274.79",
+        "employer_contributions": "611.84",
+        "employee_tax_id": "XXX-XX-2773"
+      },
+      {
+        "employee_id": "E1009",
+        "employee_name": "Ines Eriksen",
+        "department": "Operations",
+        "gross_pay": "7,166.51",
+        "taxes": "1,817.25",
+        "deductions": "501.66",
+        "net_pay": "4,847.60",
+        "employer_contributions": "730.98",
+        "employee_tax_id": "XXX-XX-5279"
+      },
+      {
+        "employee_id": "E1012",
+        "employee_name": "Delphine Lisowski",
+        "department": "Support",
+        "gross_pay": "3,311.45",
+        "taxes": "719.74",
+        "deductions": "231.80",
+        "net_pay": "2,359.91",
+        "employer_contributions": "337.77",
+        "employee_tax_id": "XXX-XX-1646"
+      },
+      {
+        "employee_id": "P1015",
+        "employee_name": "Dmitri Bellweather",
+        "department": "Operations",
+        "gross_pay": "7,722.40",
+        "taxes": "1,883.61",
+        "deductions": "540.57",
+        "net_pay": "5,298.22",
+        "employer_contributions": "787.68",
+        "employee_tax_id": "XXX-XX-5018"
+      },
+      {
+        "employee_id": "E1018",
+        "employee_name": "Mireille Achterberg",
+        "department": "Operations",
+        "gross_pay": "7,663.60",
+        "taxes": "1,887.77",
+        "deductions": "536.45",
+        "net_pay": "5,239.38",
+        "employer_contributions": "781.69",
+        "employee_tax_id": "XXX-XX-9665"
+      },
+      {
+        "employee_id": "E1021",
+        "employee_name": "Xander Ilunga",
+        "department": "Engineering",
+        "gross_pay": "7,650.54",
+        "taxes": "1,903.03",
+        "deductions": "535.54",
+        "net_pay": "5,211.97",
+        "employer_contributions": "780.36",
+        "employee_tax_id": "XXX-XX-2995"
+      }
+    ]
+  }
+}

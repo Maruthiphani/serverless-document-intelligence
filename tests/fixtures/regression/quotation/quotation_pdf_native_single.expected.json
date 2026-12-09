@@ -1,0 +1,47 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Jessamine Office Supplies Pty Ltd",
+    "quote_number": "Q-64457",
+    "quote_date": "2026-02-17",
+    "valid_until": "2026-03-19",
+    "customer_name": "Silverbirch Architects Ltd",
+    "currency": "AUD",
+    "subtotal": "1,232.88",
+    "discount_amount": "36.99",
+    "tax_amount": "119.59",
+    "total_amount": "1,315.48"
+  },
+  "line_items": [
+    {
+      "description": "Sticky notes 76x76 12pk",
+      "quantity": "18",
+      "unit_price": "16.52",
+      "amount": "297.36"
+    },
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "5",
+      "unit_price": "11.02",
+      "amount": "55.10"
+    },
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "15",
+      "unit_price": "19.57",
+      "amount": "293.55"
+    },
+    {
+      "description": "Desk organiser mesh",
+      "quantity": "20",
+      "unit_price": "18.58",
+      "amount": "371.60"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "11",
+      "unit_price": "19.57",
+      "amount": "215.27"
+    }
+  ]
+}

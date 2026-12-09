@@ -1,0 +1,49 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Wexcombe Network Solutions Corp.",
+    "report_date": "2026-10-25",
+    "currency": "CAD",
+    "total_refunds": "565.42",
+    "refund_count": "5"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-10-19",
+        "receipt_number": "747-39659",
+        "item": "Endpoint security licence 12m",
+        "reason": "Faulty",
+        "amount": "40.21"
+      },
+      {
+        "date": "2026-10-20",
+        "receipt_number": "562-75114",
+        "item": "Network cabling install",
+        "reason": "Changed mind",
+        "amount": "103.56"
+      },
+      {
+        "date": "2026-10-21",
+        "receipt_number": "195-40616",
+        "item": "Cat6 patch cable 2m",
+        "reason": "Damaged",
+        "amount": "57.86"
+      },
+      {
+        "date": "2026-10-24",
+        "receipt_number": "460-53214",
+        "item": "Managed switch 24-port",
+        "reason": "Changed mind",
+        "amount": "149.97"
+      },
+      {
+        "date": "2026-10-25",
+        "receipt_number": "814-64432",
+        "item": "Headset noise cancelling",
+        "reason": "Duplicate charge",
+        "amount": "213.82"
+      }
+    ]
+  }
+}

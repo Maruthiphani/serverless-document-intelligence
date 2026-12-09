@@ -1,0 +1,19 @@
+DEBIT NOTE
+Corrowan Provisions Limited
+181 Ropewalk Way, Dublin 2, D02 X285
+
+Debit Note No             DN-2026-870
+Date                      30 September 2026
+Original Invoice          INV-2026-9229
+Customer                  Ivorydale Retail DAC
+Reason                    Late payment interest
+Currency                  EUR
+
+| Description | Qty | Unit Price | Amount |
+|---|---|---|---|
+| Dark chocolate 70% 2.5kg | 20 | 22.24 | 444.80 |
+| Unsalted butter 250g | 2 | 2.75 | 5.50 |
+| Espresso beans 1kg | 15 | 18.94 | 284.10 |
+Subtotal                  734.40
+VAT 23%                   168.91
+Total Debit               903.31

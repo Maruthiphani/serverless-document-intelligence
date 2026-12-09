@@ -1,0 +1,112 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Vantor Holdings Pty Ltd",
+    "payroll_number": "PR-2026-26",
+    "pay_period_start": "2026-06-01",
+    "pay_period_end": "2026-06-30",
+    "pay_date": "2026-06-28",
+    "currency": "AUD",
+    "employee_count": "9",
+    "total_gross": "63,368.37",
+    "total_taxes": "13,652.40",
+    "total_deductions": "1,901.06",
+    "total_net": "47,814.91",
+    "total_employer_contributions": "7,287.36",
+    "total_employer_cost": "70,655.73"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "E1000",
+        "employee_name": "Nikhil Whitcombe",
+        "department": "Engineering",
+        "gross_pay": "4,491.33",
+        "taxes": "971.47",
+        "deductions": "134.74",
+        "net_pay": "3,385.12",
+        "employer_contributions": "516.50"
+      },
+      {
+        "employee_id": "W1003",
+        "employee_name": "Talia Penhaligon",
+        "department": "Support",
+        "gross_pay": "4,375.13",
+        "taxes": "927.97",
+        "deductions": "131.25",
+        "net_pay": "3,315.91",
+        "employer_contributions": "503.14"
+      },
+      {
+        "employee_id": "W1006",
+        "employee_name": "Mireille Rathbone",
+        "department": "Engineering",
+        "gross_pay": "10,867.39",
+        "taxes": "2,510.37",
+        "deductions": "326.02",
+        "net_pay": "8,031.00",
+        "employer_contributions": "1,249.75"
+      },
+      {
+        "employee_id": "P1009",
+        "employee_name": "Lorcan Nakagawa",
+        "department": "Engineering",
+        "gross_pay": "4,515.40",
+        "taxes": "900.82",
+        "deductions": "135.46",
+        "net_pay": "3,479.12",
+        "employer_contributions": "519.27"
+      },
+      {
+        "employee_id": "E1012",
+        "employee_name": "Keiko Sundqvist",
+        "department": "Support",
+        "gross_pay": "6,047.62",
+        "taxes": "1,371.60",
+        "deductions": "181.43",
+        "net_pay": "4,494.59",
+        "employer_contributions": "695.48"
+      },
+      {
+        "employee_id": "E1015",
+        "employee_name": "Wanjiru Ilunga",
+        "department": "Engineering",
+        "gross_pay": "10,625.92",
+        "taxes": "2,030.61",
+        "deductions": "318.78",
+        "net_pay": "8,276.53",
+        "employer_contributions": "1,221.98"
+      },
+      {
+        "employee_id": "W1018",
+        "employee_name": "Soren Whitcombe",
+        "department": "Sales",
+        "gross_pay": "7,604.21",
+        "taxes": "1,708.67",
+        "deductions": "228.13",
+        "net_pay": "5,667.41",
+        "employer_contributions": "874.48"
+      },
+      {
+        "employee_id": "P1021",
+        "employee_name": "Yusuf Varga",
+        "department": "Finance",
+        "gross_pay": "5,648.86",
+        "taxes": "1,281.16",
+        "deductions": "169.47",
+        "net_pay": "4,198.23",
+        "employer_contributions": "649.62"
+      },
+      {
+        "employee_id": "E1024",
+        "employee_name": "Delphine Ostrowski",
+        "department": "Support",
+        "gross_pay": "9,192.51",
+        "taxes": "1,949.73",
+        "deductions": "275.78",
+        "net_pay": "6,967.00",
+        "employer_contributions": "1,057.14"
+      }
+    ]
+  }
+}

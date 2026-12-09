@@ -1,0 +1,33 @@
+STATEMENT OF PROFIT OR LOSS
+Bellmere Architects Ltd
+For the year ended 31 Dec 2025
+Amounts in GBP
+
+
+Revenue
+|  | 2025 | 2024 |
+|---|---|---|
+| Product sales | 802,983 | 915,400 |
+| Service revenue | 1,645,578 | 1,513,931 |
+| Total revenue | 2,448,561 | 2,429,331 |
+
+| Cost of sales | 1,322,222 | 1,336,132 |
+| Gross profit | 1,126,339 | 1,093,199 |
+
+Operating expenses
+|  | 2025 | 2024 |
+|---|---|---|
+| Telephone and internet | 93,487 | 90,682 |
+| IT and software | 102,863 | 102,863 |
+| Vehicle running costs | 98,782 | 93,842 |
+| Professional fees | 110,828 | 119,694 |
+| Insurance | 70,218 | 67,409 |
+| Salaries and wages | 69,504 | 66,028 |
+| Total operating expenses | 545,682 | 540,518 |
+| Operating profit | 580,657 | 552,681 |
+
+| Other income | 4,076 | 3,668 |
+| Finance costs | 13,973 | 15,370 |
+| Profit before tax | 570,760 | 540,979 |
+| Income tax expense | 142,690 | 135,244 |
+| Profit for the year | 428,070 | 405,735 |

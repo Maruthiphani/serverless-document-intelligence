@@ -1,0 +1,77 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Ashcombe Office Supplies Ltd",
+    "report_date": "2026-02-08",
+    "currency": "GBP",
+    "total_refunds": "549.17",
+    "refund_count": "9"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-02-02",
+        "receipt_number": "916-67663",
+        "item": "Ergonomic footrest",
+        "reason": "Duplicate charge",
+        "amount": "68.36"
+      },
+      {
+        "date": "2026-02-03",
+        "receipt_number": "108-35627",
+        "item": "Label tape 12mm",
+        "reason": "Changed mind",
+        "amount": "25.26"
+      },
+      {
+        "date": "2026-02-03",
+        "receipt_number": "566-47867",
+        "item": "Shredder bags 100pk",
+        "reason": "Changed mind",
+        "amount": "31.70"
+      },
+      {
+        "date": "2026-02-03",
+        "receipt_number": "271-89594",
+        "item": "A4 copier paper 80gsm",
+        "reason": "Damaged",
+        "amount": "76.49"
+      },
+      {
+        "date": "2026-02-04",
+        "receipt_number": "978-46419",
+        "item": "Stapler heavy duty",
+        "reason": "Duplicate charge",
+        "amount": "60.07"
+      },
+      {
+        "date": "2026-02-04",
+        "receipt_number": "601-96726",
+        "item": "Document wallets 50pk",
+        "reason": "Duplicate charge",
+        "amount": "86.11"
+      },
+      {
+        "date": "2026-02-06",
+        "receipt_number": "914-64814",
+        "item": "Lever arch files",
+        "reason": "Changed mind",
+        "amount": "119.51"
+      },
+      {
+        "date": "2026-02-08",
+        "receipt_number": "663-49944",
+        "item": "Label tape 12mm",
+        "reason": "Changed mind",
+        "amount": "63.49"
+      },
+      {
+        "date": "2026-02-08",
+        "receipt_number": "240-13153",
+        "item": "Shredder bags 100pk",
+        "reason": "Wrong size",
+        "amount": "18.18"
+      }
+    ]
+  }
+}

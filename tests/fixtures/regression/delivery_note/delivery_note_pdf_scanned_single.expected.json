@@ -1,0 +1,108 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Ashcombe Print & Pack LLP",
+    "delivery_note_number": "DN868736",
+    "delivery_date": "2026-01-29",
+    "po_number": "PO-47065",
+    "customer_name": "Silverbirch Property Services LLP",
+    "delivery_address": "547 Granary Road, Chennai 600002",
+    "carrier": "Blue Dart",
+    "tracking_number": "Z80210431416",
+    "total_packages": "4",
+    "total_quantity": "377",
+    "received_by": "Kavya Joshi"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "OF68527",
+        "description": "Laminating pouches A4 - grey",
+        "unit": "box",
+        "ordered_qty": "83",
+        "delivered_qty": "10",
+        "backordered_qty": "73",
+        "batch_number": "B2635-44",
+        "rejected_qty": "0",
+        "accepted_qty": "10"
+      },
+      {
+        "item_code": "OF78834",
+        "description": "Sticky notes 76x76 12pk - grey",
+        "unit": "pk",
+        "ordered_qty": "48",
+        "delivered_qty": "48",
+        "backordered_qty": "0",
+        "batch_number": "B2676-24",
+        "rejected_qty": "1",
+        "accepted_qty": "47"
+      },
+      {
+        "item_code": "OF65469",
+        "description": "Sticky notes 76x76 12pk - grade A",
+        "unit": "pk",
+        "ordered_qty": "77",
+        "delivered_qty": "77",
+        "backordered_qty": "0",
+        "batch_number": "B2664-61",
+        "rejected_qty": "0",
+        "accepted_qty": "77"
+      },
+      {
+        "item_code": "OF38111",
+        "description": "Laminating pouches A4 - blue",
+        "unit": "box",
+        "ordered_qty": "43",
+        "delivered_qty": "43",
+        "backordered_qty": "0",
+        "batch_number": "B2629-13",
+        "rejected_qty": "0",
+        "accepted_qty": "43"
+      },
+      {
+        "item_code": "OF65285",
+        "description": "Stapler heavy duty - grey",
+        "unit": "ea",
+        "ordered_qty": "6",
+        "delivered_qty": "6",
+        "backordered_qty": "0",
+        "batch_number": "B2631-52",
+        "rejected_qty": "1",
+        "accepted_qty": "5"
+      },
+      {
+        "item_code": "OF16545",
+        "description": "Envelopes C4 250 - grey",
+        "unit": "box",
+        "ordered_qty": "115",
+        "delivered_qty": "97",
+        "backordered_qty": "18",
+        "batch_number": "B2630-79",
+        "rejected_qty": "0",
+        "accepted_qty": "97"
+      },
+      {
+        "item_code": "OF91432",
+        "description": "Gel pens black 12pk",
+        "unit": "pk",
+        "ordered_qty": "57",
+        "delivered_qty": "57",
+        "backordered_qty": "0",
+        "batch_number": "B2624-20",
+        "rejected_qty": "0",
+        "accepted_qty": "57"
+      },
+      {
+        "item_code": "OF69294",
+        "description": "Shredder bags 100pk - grade A",
+        "unit": "pk",
+        "ordered_qty": "99",
+        "delivered_qty": "39",
+        "backordered_qty": "60",
+        "batch_number": "B2687-11",
+        "rejected_qty": "2",
+        "accepted_qty": "37"
+      }
+    ]
+  }
+}

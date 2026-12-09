@@ -1,0 +1,82 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Halcyon Foods plc",
+    "period_end": "2026-12-31",
+    "net_cash_operating": "14,880",
+    "net_cash_investing": "(10,330)",
+    "net_cash_financing": "(4,700)",
+    "fx_effect": "(150)",
+    "net_change_in_cash": "(300)",
+    "cash_beginning": "8,940",
+    "cash_end": "8,640"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit for the year",
+        "amount": "12,480",
+        "prior_amount": "10,950"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "5,320",
+        "prior_amount": "5,010"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "(2,140)",
+        "prior_amount": "(1,310)"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "860",
+        "prior_amount": "(420)"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "1,470",
+        "prior_amount": "990"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "(3,110)",
+        "prior_amount": "(2,760)"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "(9,650)",
+        "prior_amount": "(7,200)"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "420",
+        "prior_amount": "150"
+      },
+      {
+        "description": "Purchase of intangible assets",
+        "amount": "(1,100)",
+        "prior_amount": "(800)"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Repayment of borrowings",
+        "amount": "(4,000)",
+        "prior_amount": "(3,000)"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "(2,500)",
+        "prior_amount": "(2,200)"
+      },
+      {
+        "description": "Proceeds from issue of shares",
+        "amount": "1,800",
+        "prior_amount": "0"
+      }
+    ]
+  }
+}

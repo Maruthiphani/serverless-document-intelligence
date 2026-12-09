@@ -1,0 +1,102 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Verdance Logistics Ltd",
+    "payroll_number": "PR-2026-42",
+    "pay_period_start": "2026-06-01",
+    "pay_period_end": "2026-06-30",
+    "pay_date": "2026-06-28",
+    "currency": "EUR",
+    "employee_count": "8",
+    "total_gross": "70,743.32",
+    "total_taxes": "18,558.98",
+    "total_deductions": "3,537.16",
+    "total_net": "48,647.18",
+    "total_employer_contributions": "7,817.13",
+    "total_employer_cost": "78,560.45"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "E1000",
+        "employee_name": "Yusuf Fairbrother",
+        "department": "Finance",
+        "gross_pay": "12,229.04",
+        "taxes": "3,048.94",
+        "deductions": "611.45",
+        "net_pay": "8,568.65",
+        "employer_contributions": "1,351.31"
+      },
+      {
+        "employee_id": "E1003",
+        "employee_name": "Yusuf Ostrowski",
+        "department": "Finance",
+        "gross_pay": "4,369.56",
+        "taxes": "1,148.63",
+        "deductions": "218.48",
+        "net_pay": "3,002.45",
+        "employer_contributions": "482.84"
+      },
+      {
+        "employee_id": "E1006",
+        "employee_name": "Jonah Jarrow",
+        "department": "Engineering",
+        "gross_pay": "10,932.08",
+        "taxes": "3,110.72",
+        "deductions": "546.60",
+        "net_pay": "7,274.76",
+        "employer_contributions": "1,207.99"
+      },
+      {
+        "employee_id": "P1009",
+        "employee_name": "Delphine Penhaligon",
+        "department": "Operations",
+        "gross_pay": "10,208.38",
+        "taxes": "2,738.81",
+        "deductions": "510.42",
+        "net_pay": "6,959.15",
+        "employer_contributions": "1,128.03"
+      },
+      {
+        "employee_id": "P1012",
+        "employee_name": "Anika Whitcombe",
+        "department": "Support",
+        "gross_pay": "3,335.38",
+        "taxes": "958.12",
+        "deductions": "166.77",
+        "net_pay": "2,210.49",
+        "employer_contributions": "368.56"
+      },
+      {
+        "employee_id": "W1015",
+        "employee_name": "Greta Jarrow",
+        "department": "Engineering",
+        "gross_pay": "6,352.42",
+        "taxes": "1,583.79",
+        "deductions": "317.62",
+        "net_pay": "4,451.01",
+        "employer_contributions": "701.94"
+      },
+      {
+        "employee_id": "E1018",
+        "employee_name": "Zara Varga",
+        "department": "Support",
+        "gross_pay": "14,300.58",
+        "taxes": "3,526.67",
+        "deductions": "715.03",
+        "net_pay": "10,058.88",
+        "employer_contributions": "1,580.21"
+      },
+      {
+        "employee_id": "E1021",
+        "employee_name": "Colm Thistlewood",
+        "department": "Support",
+        "gross_pay": "9,015.88",
+        "taxes": "2,443.30",
+        "deductions": "450.79",
+        "net_pay": "6,121.79",
+        "employer_contributions": "996.25"
+      }
+    ]
+  }
+}

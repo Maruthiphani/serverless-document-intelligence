@@ -1,0 +1,7 @@
+# Local-only: E2E format-fixture generation (scripts/make_format_fixtures.py,
+# scripts/make_office_fixtures.py).
+# Kept out of requirements.txt because docker/Dockerfile installs that into the Lambda image.
+pypdfium2>=4.30
+Pillow>=10.4
+python-docx>=1.1             # DeployH-47 fixtures only (MIT); runtime parses .docx with stdlib XML
+python-pptx>=1.0             # DeployH-47 fixtures only (MIT); runtime parses .pptx with stdlib XML

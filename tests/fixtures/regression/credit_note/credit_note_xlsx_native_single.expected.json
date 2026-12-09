@@ -1,0 +1,47 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Quillfeather Print & Pack Private Limited",
+    "credit_note_number": "CN-2026-352",
+    "credit_note_date": "2026-02-10",
+    "original_invoice_number": "INV-2026-7768",
+    "customer_name": "Upland Dental Clinic Pvt Ltd",
+    "reason": "Goods returned damaged in transit",
+    "currency": "INR",
+    "subtotal": "1,28,785.28",
+    "tax_amount": "23,181.35",
+    "total_amount": "1,51,966.63"
+  },
+  "line_items": [
+    {
+      "description": "Sticky notes 76x76 12pk",
+      "quantity": "15",
+      "unit_price": "724.96",
+      "amount": "10,874.40"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "10",
+      "unit_price": "1,258.73",
+      "amount": "12,587.30"
+    },
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "9",
+      "unit_price": "902.72",
+      "amount": "8,124.48"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "10",
+      "unit_price": "1,690.47",
+      "amount": "16,904.70"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "20",
+      "unit_price": "4,014.72",
+      "amount": "80,294.40"
+    }
+  ]
+}

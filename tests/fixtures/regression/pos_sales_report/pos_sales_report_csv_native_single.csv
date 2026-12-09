@@ -1,0 +1,31 @@
+Z REPORT - END OF DAY
+Hollinbrook Catering Supplies Ltd
+"414 Kiln Lane, Norwich NR2 1QA"
+Report,Z-4023
+Terminal,T08
+Business Date,8 Sep 2026
+Currency,GBP
+
+Sales by category
+Category,Qty,Amount
+Salads,58,634.40
+Sandwiches,202,802.65
+Snacks,208,271.55
+Gift cards,99,387.43
+Merchandise,34,684.64
+Breakfast,117,742.79
+
+Totals
+Gross Sales,"3,523.46"
+Discounts,70.47
+Refunds,7.49
+Net Sales,"3,445.50"
+VAT,689.10
+Total Collected,"4,134.60"
+Transactions,94
+
+Payments
+Tender,Count,Amount
+Cash,46,638.52
+Card,20,"3,339.42"
+Contactless,28,156.66

@@ -1,0 +1,29 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Thornbury Data Systems plc",
+    "debit_note_number": "DN-2026-503",
+    "debit_note_date": "2026-07-09",
+    "original_invoice_number": "INV-2026-7109",
+    "recipient_name": "Kilnmoor Property Services Ltd",
+    "reason": "Price variance on contract rate",
+    "currency": "GBP",
+    "subtotal": "1,968.32",
+    "tax_amount": "393.66",
+    "total_amount": "2,361.98"
+  },
+  "line_items": [
+    {
+      "description": "Network cabling install",
+      "quantity": "16",
+      "unit_price": "45.77",
+      "amount": "732.32"
+    },
+    {
+      "description": "Managed switch 24-port",
+      "quantity": "4",
+      "unit_price": "309.00",
+      "amount": "1,236.00"
+    }
+  ]
+}

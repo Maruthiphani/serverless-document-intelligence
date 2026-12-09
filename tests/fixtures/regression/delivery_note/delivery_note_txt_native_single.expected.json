@@ -1,0 +1,64 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Upland Engineering Ltd.",
+    "delivery_note_number": "DN222274",
+    "delivery_date": "2026-06-17",
+    "po_number": "PO-76057",
+    "customer_name": "Zephyrine Architects Ltd.",
+    "delivery_address": "349 Cooper Avenue, Ottawa, ON K1P 5G4",
+    "carrier": "Purolator",
+    "tracking_number": "J27783256522",
+    "total_packages": "1",
+    "total_quantity": "296",
+    "received_by": "Pavel Castellano"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "IN81738",
+        "description": "Hex bolt M10x40 zinc",
+        "unit": "box",
+        "ordered_qty": "22",
+        "delivered_qty": "20",
+        "backordered_qty": "2",
+        "batch_number": "B2699-72",
+        "rejected_qty": "0",
+        "accepted_qty": "20"
+      },
+      {
+        "item_code": "IN43674",
+        "description": "Welding rod E6013 5kg - twin pack",
+        "unit": "pk",
+        "ordered_qty": "56",
+        "delivered_qty": "56",
+        "backordered_qty": "0",
+        "batch_number": "B2624-86",
+        "rejected_qty": "1",
+        "accepted_qty": "55"
+      },
+      {
+        "item_code": "IN14128",
+        "description": "Cutting disc 115mm - twin pack",
+        "unit": "ea",
+        "ordered_qty": "115",
+        "delivered_qty": "115",
+        "backordered_qty": "0",
+        "batch_number": "B2618-48",
+        "rejected_qty": "2",
+        "accepted_qty": "113"
+      },
+      {
+        "item_code": "IN93773",
+        "description": "Nitrile safety gloves L",
+        "unit": "box",
+        "ordered_qty": "105",
+        "delivered_qty": "105",
+        "backordered_qty": "0",
+        "batch_number": "B2651-94",
+        "rejected_qty": "0",
+        "accepted_qty": "105"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Brightwater Consulting Ltd",
+    "period_end": "2026-03-31",
+    "revenue": "486,200",
+    "total_operating_expenses": "331,000",
+    "operating_income": "155,200",
+    "interest_expense": "4,200",
+    "income_before_tax": "151,000",
+    "income_tax": "28,690",
+    "net_income": "122,310"
+  },
+  "tables": {
+    "operating_expenses": [
+      {
+        "description": "Staff costs",
+        "amount": "251,400"
+      },
+      {
+        "description": "Premises costs",
+        "amount": "38,900"
+      },
+      {
+        "description": "Travel and subsistence",
+        "amount": "12,650"
+      },
+      {
+        "description": "Professional fees",
+        "amount": "18,300"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "9,750"
+      }
+    ]
+  }
+}

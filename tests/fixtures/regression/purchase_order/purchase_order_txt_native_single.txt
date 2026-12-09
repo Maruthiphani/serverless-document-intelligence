@@ -1,0 +1,24 @@
+PURCHASE ORDER
+Silverbirch Property Services plc
+815 Cooper Road, Glasgow G2 3BZ
+
+PO Number                 PO-702952
+Order Date                18 Feb 2026
+Required By               28 Feb 2026
+Supplier                  Emberline Stationers Ltd
+Currency                  GBP
+
+Order lines
+| Description | Qty | Unit Price | Amount |
+|---|---|---|---|
+| Monitor riser | 13 | 26.34 | 342.42 |
+| Whiteboard markers 4pk | 2 | 5.25 | 10.50 |
+| Ergonomic footrest | 1 | 39.27 | 39.27 |
+| Shredder bags 100pk | 1 | 14.52 | 14.52 |
+| A4 copier paper 80gsm | 4 | 24.93 | 99.72 |
+| Stapler heavy duty | 5 | 28.67 | 143.35 |
+Subtotal                  649.78
+Discount                  13.00
+VAT                       127.36
+Freight                   63.40
+Order Total               827.54

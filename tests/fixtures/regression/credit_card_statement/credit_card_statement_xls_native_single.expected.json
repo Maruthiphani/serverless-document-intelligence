@@ -1,0 +1,101 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Quillfeather Card Services",
+    "cardholder_name": "Talia Penhaligon",
+    "card_number": "XXXX XXXX XXXX 3799",
+    "statement_date": "2026-08-31",
+    "payment_due_date": "2026-09-21",
+    "currency": "USD",
+    "previous_balance": "2,066.10",
+    "payments_credits": "1,549.58",
+    "purchases_total": "1,195.91",
+    "fees_total": "0.00",
+    "interest_total": "9.81",
+    "new_balance": "1,722.24",
+    "minimum_payment": "51.67",
+    "credit_limit": "12,000.00",
+    "available_credit": "10,277.76"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-08-03",
+        "description": "Payment received - thank you",
+        "amount": "-1,549.58",
+        "posting_date": "2026-08-04",
+        "reference": "TX50483041"
+      },
+      {
+        "date": "2026-08-03",
+        "description": "Upland Pharmacy",
+        "amount": "256.19",
+        "posting_date": "2026-08-04",
+        "reference": "TX31460575"
+      },
+      {
+        "date": "2026-08-06",
+        "description": "Duskvale Cafe",
+        "amount": "49.61",
+        "posting_date": "2026-08-07",
+        "reference": "TX61790003"
+      },
+      {
+        "date": "2026-08-10",
+        "description": "Corrowan Hotels",
+        "amount": "164.81",
+        "posting_date": "2026-08-11",
+        "reference": "TX49829235"
+      },
+      {
+        "date": "2026-08-10",
+        "description": "Rookwell Pharmacy",
+        "amount": "118.63",
+        "posting_date": "2026-08-11",
+        "reference": "TX74590695"
+      },
+      {
+        "date": "2026-08-16",
+        "description": "Wexcombe Hotels",
+        "amount": "127.98",
+        "posting_date": "2026-08-17",
+        "reference": "TX95028817"
+      },
+      {
+        "date": "2026-08-17",
+        "description": "Netherby Hotels",
+        "amount": "160.76",
+        "posting_date": "2026-08-18",
+        "reference": "TX48760735"
+      },
+      {
+        "date": "2026-08-17",
+        "description": "Wolfridge Market",
+        "amount": "99.52",
+        "posting_date": "2026-08-18",
+        "reference": "TX12395929"
+      },
+      {
+        "date": "2026-08-17",
+        "description": "Emberline Hardware",
+        "amount": "151.58",
+        "posting_date": "2026-08-18",
+        "reference": "TX90634147"
+      },
+      {
+        "date": "2026-08-27",
+        "description": "Umberfield Books",
+        "amount": "66.83",
+        "posting_date": "2026-08-28",
+        "reference": "TX24210533"
+      },
+      {
+        "date": "2026-08-31",
+        "description": "Interest charge on purchases",
+        "amount": "9.81",
+        "posting_date": "2026-09-01",
+        "reference": "TX66900905"
+      }
+    ]
+  }
+}

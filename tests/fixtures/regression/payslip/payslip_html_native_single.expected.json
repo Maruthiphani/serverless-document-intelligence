@@ -1,0 +1,97 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Jessamine Holdings Ltd.",
+    "employee_name": "Talia Ilunga",
+    "employee_id": "88101",
+    "department": "Warehouse",
+    "job_title": "Technician",
+    "pay_frequency": "Bi-weekly",
+    "pay_period_start": "2026-05-08",
+    "pay_period_end": "2026-05-21",
+    "pay_date": "2026-05-23",
+    "currency": "CAD",
+    "gross_pay": "3,655.33",
+    "net_pay": "2,646.09",
+    "total_employer_contributions": "302.29",
+    "ytd_gross": "37,468.93",
+    "ytd_net": "27,376.53",
+    "ytd_employer_contributions": "3,022.90",
+    "ytd_taxes": "8,630.30",
+    "ytd_deductions": "1,462.10",
+    "payment_method": "Direct Deposit",
+    "bank_name": "Pellucid Bank",
+    "payment_account": "****9007",
+    "total_taxes": "863.03",
+    "total_deductions": "146.21"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "amount": "2,444.00",
+        "ytd_amount": "24,662.71",
+        "hours": "80",
+        "rate": "30.55"
+      },
+      {
+        "description": "Overtime",
+        "amount": "458.30",
+        "ytd_amount": "4,872.08",
+        "hours": "10",
+        "rate": "45.83"
+      },
+      {
+        "description": "Bonus",
+        "amount": "753.03",
+        "ytd_amount": "7,934.14"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "Federal Tax",
+        "amount": "402.09",
+        "ytd_amount": "4,020.90"
+      },
+      {
+        "description": "Provincial Tax",
+        "amount": "182.77",
+        "ytd_amount": "1,827.70"
+      },
+      {
+        "description": "CPP",
+        "amount": "217.49",
+        "ytd_amount": "2,174.90"
+      },
+      {
+        "description": "EI",
+        "amount": "60.68",
+        "ytd_amount": "606.80"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "RRSP",
+        "amount": "109.66",
+        "ytd_amount": "1,096.60"
+      },
+      {
+        "description": "Union Dues",
+        "amount": "36.55",
+        "ytd_amount": "365.50"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "CPP (Employer)",
+        "amount": "217.49",
+        "ytd_amount": "2,174.90"
+      },
+      {
+        "description": "EI (Employer)",
+        "amount": "84.80",
+        "ytd_amount": "848.00"
+      }
+    ]
+  }
+}

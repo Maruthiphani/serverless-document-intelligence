@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Saltmarsh Logistics Pty Ltd",
+    "currency": "AUD",
+    "period_end": "2026-06-30",
+    "net_cash_operating": "1,468,452",
+    "net_cash_investing": "-565,184",
+    "net_cash_financing": "-139,516",
+    "fx_effect": "9,324",
+    "net_change_in_cash": "773,076",
+    "cash_beginning": "537,861",
+    "cash_end": "1,310,937"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "1,307,929",
+        "prior_amount": "1,046,343"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "234,609",
+        "prior_amount": "281,530"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-97,717",
+        "prior_amount": "-87,945"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "15,157",
+        "prior_amount": "15,460"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "95,295",
+        "prior_amount": "96,247"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-86,821",
+        "prior_amount": "-99,844"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-590,658",
+        "prior_amount": "-632,004"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "19,636",
+        "prior_amount": "23,170"
+      },
+      {
+        "description": "Interest received",
+        "amount": "5,838",
+        "prior_amount": "5,838"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "160,485",
+        "prior_amount": "190,977"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-173,692",
+        "prior_amount": "-161,533"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-40,452",
+        "prior_amount": "-33,170"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-85,857",
+        "prior_amount": "-99,594"
+      }
+    ]
+  }
+}

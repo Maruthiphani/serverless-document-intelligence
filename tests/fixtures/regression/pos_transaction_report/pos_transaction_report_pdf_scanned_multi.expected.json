@@ -1,0 +1,394 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Glenmara Fine Foods Pvt Ltd",
+    "report_date": "2026-05-12",
+    "currency": "INR",
+    "total_sales": "2,63,041.56",
+    "total_refunds": "38,404.62",
+    "net_total": "2,24,636.94",
+    "transaction_count": "54"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "07:17",
+        "receipt_number": "R74166",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "6,245.29"
+      },
+      {
+        "time": "08:11",
+        "receipt_number": "R74167",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "545.06"
+      },
+      {
+        "time": "08:16",
+        "receipt_number": "R74168",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "11,325.69"
+      },
+      {
+        "time": "08:41",
+        "receipt_number": "R74169",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "9,788.28"
+      },
+      {
+        "time": "08:44",
+        "receipt_number": "R74170",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "1,686.83"
+      },
+      {
+        "time": "08:46",
+        "receipt_number": "R74171",
+        "type": "refund",
+        "payment_method": "Card",
+        "amount": "-10,556.11"
+      },
+      {
+        "time": "08:47",
+        "receipt_number": "R74172",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "11,122.63"
+      },
+      {
+        "time": "09:09",
+        "receipt_number": "R74173",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "4,638.90"
+      },
+      {
+        "time": "09:20",
+        "receipt_number": "R74174",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "9,707.85"
+      },
+      {
+        "time": "09:39",
+        "receipt_number": "R74175",
+        "type": "return",
+        "payment_method": "Card",
+        "amount": "-1,898.72"
+      },
+      {
+        "time": "10:01",
+        "receipt_number": "R74176",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "8,232.90"
+      },
+      {
+        "time": "10:28",
+        "receipt_number": "R74177",
+        "type": "return",
+        "payment_method": "Card",
+        "amount": "-311.91"
+      },
+      {
+        "time": "10:35",
+        "receipt_number": "R74178",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "8,995.35"
+      },
+      {
+        "time": "10:48",
+        "receipt_number": "R74179",
+        "type": "refund",
+        "payment_method": "Card",
+        "amount": "-9,445.82"
+      },
+      {
+        "time": "10:53",
+        "receipt_number": "R74180",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "7,513.31"
+      },
+      {
+        "time": "11:33",
+        "receipt_number": "R74181",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "7,060.52"
+      },
+      {
+        "time": "11:58",
+        "receipt_number": "R74182",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "8,680.03"
+      },
+      {
+        "time": "12:09",
+        "receipt_number": "R74183",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "6,788.63"
+      },
+      {
+        "time": "12:15",
+        "receipt_number": "R74184",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "9,615.67"
+      },
+      {
+        "time": "12:25",
+        "receipt_number": "R74185",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "11,121.49"
+      },
+      {
+        "time": "12:30",
+        "receipt_number": "R74186",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "4,074.20"
+      },
+      {
+        "time": "12:40",
+        "receipt_number": "R74187",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "7,553.28"
+      },
+      {
+        "time": "12:55",
+        "receipt_number": "R74188",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "2,964.70"
+      },
+      {
+        "time": "13:01",
+        "receipt_number": "R74189",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "10,235.06"
+      },
+      {
+        "time": "13:18",
+        "receipt_number": "R74190",
+        "type": "refund",
+        "payment_method": "Cash",
+        "amount": "-1,349.35"
+      },
+      {
+        "time": "13:22",
+        "receipt_number": "R74191",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "6,480.37"
+      },
+      {
+        "time": "13:27",
+        "receipt_number": "R74192",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "2,618.76"
+      },
+      {
+        "time": "13:47",
+        "receipt_number": "R74193",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "6,080.00"
+      },
+      {
+        "time": "13:59",
+        "receipt_number": "R74194",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "1,593.45"
+      },
+      {
+        "time": "14:05",
+        "receipt_number": "R74195",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "4,917.55"
+      },
+      {
+        "time": "14:43",
+        "receipt_number": "R74196",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "10,537.32"
+      },
+      {
+        "time": "14:45",
+        "receipt_number": "R74197",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "2,861.91"
+      },
+      {
+        "time": "15:04",
+        "receipt_number": "R74198",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "4,318.44"
+      },
+      {
+        "time": "15:06",
+        "receipt_number": "R74199",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "1,682.53"
+      },
+      {
+        "time": "15:24",
+        "receipt_number": "R74200",
+        "type": "refund",
+        "payment_method": "Mobile",
+        "amount": "-7,266.78"
+      },
+      {
+        "time": "15:48",
+        "receipt_number": "R74201",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "1,418.10"
+      },
+      {
+        "time": "16:01",
+        "receipt_number": "R74202",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "9,034.04"
+      },
+      {
+        "time": "16:31",
+        "receipt_number": "R74203",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "4,065.76"
+      },
+      {
+        "time": "16:35",
+        "receipt_number": "R74204",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "802.36"
+      },
+      {
+        "time": "17:00",
+        "receipt_number": "R74205",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "2,474.34"
+      },
+      {
+        "time": "17:07",
+        "receipt_number": "R74206",
+        "type": "refund",
+        "payment_method": "Card",
+        "amount": "-3,449.39"
+      },
+      {
+        "time": "17:17",
+        "receipt_number": "R74207",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "8,871.03"
+      },
+      {
+        "time": "17:23",
+        "receipt_number": "R74208",
+        "type": "return",
+        "payment_method": "Mobile",
+        "amount": "-4,126.54"
+      },
+      {
+        "time": "17:27",
+        "receipt_number": "R74209",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "4,521.02"
+      },
+      {
+        "time": "17:34",
+        "receipt_number": "R74210",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "593.65"
+      },
+      {
+        "time": "17:49",
+        "receipt_number": "R74211",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "10,965.18"
+      },
+      {
+        "time": "18:08",
+        "receipt_number": "R74212",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "7,258.16"
+      },
+      {
+        "time": "18:25",
+        "receipt_number": "R74213",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "2,996.09"
+      },
+      {
+        "time": "18:29",
+        "receipt_number": "R74214",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "3,422.19"
+      },
+      {
+        "time": "19:05",
+        "receipt_number": "R74215",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "6,653.65"
+      },
+      {
+        "time": "19:11",
+        "receipt_number": "R74216",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "8,456.79"
+      },
+      {
+        "time": "19:24",
+        "receipt_number": "R74217",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "1,287.79"
+      },
+      {
+        "time": "20:16",
+        "receipt_number": "R74218",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "301.80"
+      },
+      {
+        "time": "20:23",
+        "receipt_number": "R74219",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "933.61"
+      }
+    ]
+  }
+}

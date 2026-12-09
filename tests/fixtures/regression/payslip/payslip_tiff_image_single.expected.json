@@ -1,0 +1,97 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Pellucid Construction Corp.",
+    "employee_name": "Delphine Marchetti",
+    "employee_id": "52446",
+    "department": "Warehouse",
+    "job_title": "Coordinator",
+    "pay_frequency": "Bi-weekly",
+    "pay_period_start": "2026-07-07",
+    "pay_period_end": "2026-07-20",
+    "pay_date": "2026-07-25",
+    "currency": "CAD",
+    "gross_pay": "4,810.25",
+    "net_pay": "3,482.14",
+    "total_employer_contributions": "397.81",
+    "ytd_gross": "67,653.68",
+    "ytd_net": "49,060.14",
+    "ytd_employer_contributions": "5,569.34",
+    "ytd_taxes": "15,899.80",
+    "ytd_deductions": "2,693.74",
+    "payment_method": "Direct Deposit",
+    "bank_name": "Verdance Bank",
+    "payment_account": "****9679",
+    "total_taxes": "1,135.70",
+    "total_deductions": "192.41"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "amount": "3,808.80",
+        "ytd_amount": "53,400.80",
+        "hours": "80",
+        "rate": "47.61"
+      },
+      {
+        "description": "Overtime",
+        "amount": "428.52",
+        "ytd_amount": "6,225.15",
+        "hours": "6",
+        "rate": "71.42"
+      },
+      {
+        "description": "Bonus",
+        "amount": "572.93",
+        "ytd_amount": "8,027.73"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "Federal Tax",
+        "amount": "529.13",
+        "ytd_amount": "7,407.82"
+      },
+      {
+        "description": "Provincial Tax",
+        "amount": "240.51",
+        "ytd_amount": "3,367.14"
+      },
+      {
+        "description": "CPP",
+        "amount": "286.21",
+        "ytd_amount": "4,006.94"
+      },
+      {
+        "description": "EI",
+        "amount": "79.85",
+        "ytd_amount": "1,117.90"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "RRSP",
+        "amount": "144.31",
+        "ytd_amount": "2,020.34"
+      },
+      {
+        "description": "Union Dues",
+        "amount": "48.10",
+        "ytd_amount": "673.40"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "CPP (Employer)",
+        "amount": "286.21",
+        "ytd_amount": "4,006.94"
+      },
+      {
+        "description": "EI (Employer)",
+        "amount": "111.60",
+        "ytd_amount": "1,562.40"
+      }
+    ]
+  }
+}

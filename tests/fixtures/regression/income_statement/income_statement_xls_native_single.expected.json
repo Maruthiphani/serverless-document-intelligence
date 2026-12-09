@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Thornbury Logistics LLP",
+    "currency": "INR",
+    "period_end": "2026-03-31",
+    "revenue": "31,40,57,309",
+    "cost_of_sales": "15,07,47,508",
+    "gross_profit": "16,33,09,801",
+    "total_operating_expenses": "6,15,34,789",
+    "operating_income": "10,17,75,012",
+    "other_income": "19,37,137",
+    "interest_expense": "31,83,133",
+    "income_before_tax": "10,05,29,016",
+    "income_tax": "2,51,32,254",
+    "net_income": "7,53,96,762"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "23,47,03,001",
+        "prior_amount": "22,06,20,820"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "7,93,54,308",
+        "prior_amount": "7,22,12,420"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "IT and software",
+        "amount": "85,02,520",
+        "prior_amount": "86,72,570"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "1,14,06,690",
+        "prior_amount": "92,39,418"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "1,22,40,674",
+        "prior_amount": "1,40,76,775"
+      },
+      {
+        "description": "Repairs and maintenance",
+        "amount": "1,12,42,848",
+        "prior_amount": "1,21,42,275"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "1,00,29,637",
+        "prior_amount": "98,29,044"
+      },
+      {
+        "description": "Entertainment",
+        "amount": "81,12,420",
+        "prior_amount": "88,42,537"
+      }
+    ]
+  }
+}

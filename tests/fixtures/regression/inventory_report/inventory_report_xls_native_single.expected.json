@@ -1,0 +1,162 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Vantor Catering Supplies Pvt Ltd",
+    "location": "Warehouse D - Pune 411001",
+    "report_date": "2026-03-31",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "report_number": "INV-202603-82",
+    "valuation_method": "FIFO",
+    "currency": "INR",
+    "total_inventory_value": "5,98,148.30"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "FOO-1000",
+        "description": "Oat milk 1L - large",
+        "unit": "ctn",
+        "opening_qty": "61",
+        "received_qty": "237",
+        "issued_qty": "193",
+        "adjustment_qty": "0",
+        "closing_qty": "105",
+        "unit_cost": "180.58",
+        "inventory_value": "18,960.90"
+      },
+      {
+        "sku": "FOO-1007",
+        "description": "Oat milk 1L - small",
+        "unit": "ctn",
+        "opening_qty": "30",
+        "received_qty": "132",
+        "issued_qty": "35",
+        "adjustment_qty": "0",
+        "closing_qty": "127",
+        "unit_cost": "172.49",
+        "inventory_value": "21,906.23"
+      },
+      {
+        "sku": "FOO-1014",
+        "description": "Free-range eggs 30 - grade A",
+        "unit": "tray",
+        "opening_qty": "297",
+        "received_qty": "193",
+        "issued_qty": "208",
+        "adjustment_qty": "0",
+        "closing_qty": "282",
+        "unit_cost": "513.57",
+        "inventory_value": "1,44,826.74"
+      },
+      {
+        "sku": "FOO-1021",
+        "description": "Sea salt flakes 1kg - large",
+        "unit": "tub",
+        "opening_qty": "81",
+        "received_qty": "41",
+        "issued_qty": "76",
+        "adjustment_qty": "0",
+        "closing_qty": "46",
+        "unit_cost": "321.36",
+        "inventory_value": "14,782.56"
+      },
+      {
+        "sku": "FOO-1028",
+        "description": "Frozen peas 2.5kg - small",
+        "unit": "bag",
+        "opening_qty": "4",
+        "received_qty": "280",
+        "issued_qty": "167",
+        "adjustment_qty": "0",
+        "closing_qty": "117",
+        "unit_cost": "381.59",
+        "inventory_value": "44,646.03"
+      },
+      {
+        "sku": "FOO-1035",
+        "description": "Tinned tomatoes 2.5kg - blue",
+        "unit": "tin",
+        "opening_qty": "151",
+        "received_qty": "209",
+        "issued_qty": "218",
+        "adjustment_qty": "-1",
+        "closing_qty": "141",
+        "unit_cost": "189.00",
+        "inventory_value": "26,649.00"
+      },
+      {
+        "sku": "FOO-1042",
+        "description": "Unsalted butter 250g - bulk",
+        "unit": "ea",
+        "opening_qty": "398",
+        "received_qty": "12",
+        "issued_qty": "9",
+        "adjustment_qty": "0",
+        "closing_qty": "401",
+        "unit_cost": "156.53",
+        "inventory_value": "62,768.53"
+      },
+      {
+        "sku": "FOO-1049",
+        "description": "Plain flour 16kg - twin pack",
+        "unit": "sack",
+        "opening_qty": "33",
+        "received_qty": "62",
+        "issued_qty": "75",
+        "adjustment_qty": "3",
+        "closing_qty": "23",
+        "unit_cost": "803.16",
+        "inventory_value": "18,472.68"
+      },
+      {
+        "sku": "FOO-1056",
+        "description": "Sea salt flakes 1kg",
+        "unit": "tub",
+        "opening_qty": "144",
+        "received_qty": "8",
+        "issued_qty": "108",
+        "adjustment_qty": "0",
+        "closing_qty": "44",
+        "unit_cost": "593.68",
+        "inventory_value": "26,121.92"
+      },
+      {
+        "sku": "FOO-1063",
+        "description": "Maple syrup 1L - bulk",
+        "unit": "btl",
+        "opening_qty": "99",
+        "received_qty": "45",
+        "issued_qty": "12",
+        "adjustment_qty": "0",
+        "closing_qty": "132",
+        "unit_cost": "559.63",
+        "inventory_value": "73,871.16"
+      },
+      {
+        "sku": "FOO-1070",
+        "description": "Smoked paprika 500g",
+        "unit": "tub",
+        "opening_qty": "285",
+        "received_qty": "154",
+        "issued_qty": "148",
+        "adjustment_qty": "0",
+        "closing_qty": "291",
+        "unit_cost": "386.65",
+        "inventory_value": "1,12,515.15"
+      },
+      {
+        "sku": "FOO-1077",
+        "description": "Tinned tomatoes 2.5kg",
+        "unit": "tin",
+        "opening_qty": "317",
+        "received_qty": "93",
+        "issued_qty": "221",
+        "adjustment_qty": "-1",
+        "closing_qty": "188",
+        "unit_cost": "173.55",
+        "inventory_value": "32,627.40"
+      }
+    ]
+  }
+}

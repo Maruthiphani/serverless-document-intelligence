@@ -1,0 +1,74 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Fernhollow Holdings Limited",
+    "employee_name": "Colm Quaresma",
+    "employee_id": "32055",
+    "department": "Finance",
+    "job_title": "Technician",
+    "pay_frequency": "Monthly",
+    "pay_period_start": "2026-08-01",
+    "pay_period_end": "2026-08-31",
+    "pay_date": "2026-09-05",
+    "currency": "EUR",
+    "gross_pay": "3,502.33",
+    "net_pay": "2,378.07",
+    "total_employer_contributions": "387.01",
+    "ytd_gross": "24,554.74",
+    "ytd_net": "16,684.92",
+    "ytd_employer_contributions": "2,709.07",
+    "ytd_taxes": "6,643.98",
+    "ytd_deductions": "1,225.84",
+    "payment_method": "SEPA",
+    "bank_name": "Thornbury Bank",
+    "payment_account": "****4589",
+    "total_withholdings": "1,124.26"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Basic Salary",
+        "amount": "3,271.40",
+        "ytd_amount": "22,899.80"
+      },
+      {
+        "description": "Overtime",
+        "amount": "230.93",
+        "ytd_amount": "1,654.94",
+        "hours": "7",
+        "rate": "32.99"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "PAYE",
+        "amount": "700.47",
+        "ytd_amount": "4,903.29"
+      },
+      {
+        "description": "USC",
+        "amount": "105.07",
+        "ytd_amount": "735.49"
+      },
+      {
+        "description": "PRSI",
+        "amount": "143.60",
+        "ytd_amount": "1,005.20"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Pension",
+        "amount": "175.12",
+        "ytd_amount": "1,225.84"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Employer PRSI",
+        "amount": "387.01",
+        "ytd_amount": "2,709.07"
+      }
+    ]
+  }
+}

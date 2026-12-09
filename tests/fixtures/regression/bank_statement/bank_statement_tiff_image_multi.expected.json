@@ -1,0 +1,426 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Pellucid Bank",
+    "account_holder": "Bram Nakagawa",
+    "account_number": "****4217",
+    "statement_date": "2026-03-01",
+    "period_start": "2026-02-01",
+    "period_end": "2026-02-28",
+    "currency": "CAD",
+    "opening_balance": "11,844.26",
+    "total_credits": "9,050.82",
+    "total_debits": "12,329.84",
+    "closing_balance": "8,565.24"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-02-01",
+        "description": "Pre-authorized debit Jessamine",
+        "reference": "839262",
+        "debit": "504.53",
+        "balance": "11,339.73"
+      },
+      {
+        "date": "2026-02-01",
+        "description": "Bill payment Emberline",
+        "reference": "247393",
+        "debit": "12.61",
+        "balance": "11,327.12"
+      },
+      {
+        "date": "2026-02-01",
+        "description": "Interac e-Transfer Wexcombe",
+        "reference": "487377",
+        "debit": "323.05",
+        "balance": "11,004.07"
+      },
+      {
+        "date": "2026-02-02",
+        "description": "Interac purchase Ivorydale",
+        "reference": "558566",
+        "debit": "434.20",
+        "balance": "10,569.87"
+      },
+      {
+        "date": "2026-02-02",
+        "description": "Pre-authorized debit Quillfeather",
+        "reference": "816629",
+        "credit": "202.57",
+        "balance": "10,772.44"
+      },
+      {
+        "date": "2026-02-02",
+        "description": "Bill payment Silverbirch",
+        "reference": "179700",
+        "credit": "106.93",
+        "balance": "10,879.37"
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Interac purchase Ashcombe",
+        "reference": "724231",
+        "debit": "128.66",
+        "balance": "10,750.71"
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Bill payment Rookwell",
+        "reference": "422577",
+        "debit": "83.17",
+        "balance": "10,667.54"
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Pre-authorized debit Yarrowby",
+        "reference": "994721",
+        "debit": "243.03",
+        "balance": "10,424.51"
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Interac e-Transfer Upland",
+        "reference": "105297",
+        "debit": "77.37",
+        "balance": "10,347.14"
+      },
+      {
+        "date": "2026-02-04",
+        "description": "ABM withdrawal Jessamine",
+        "reference": "343595",
+        "debit": "223.31",
+        "balance": "10,123.83"
+      },
+      {
+        "date": "2026-02-05",
+        "description": "Interac e-Transfer Netherby",
+        "reference": "810222",
+        "debit": "450.59",
+        "balance": "9,673.24"
+      },
+      {
+        "date": "2026-02-06",
+        "description": "Interac purchase Pellucid",
+        "reference": "723209",
+        "credit": "49.44",
+        "balance": "9,722.68"
+      },
+      {
+        "date": "2026-02-06",
+        "description": "Bill payment Emberline",
+        "reference": "413687",
+        "debit": "157.57",
+        "balance": "9,565.11"
+      },
+      {
+        "date": "2026-02-06",
+        "description": "ABM withdrawal Upland",
+        "reference": "233702",
+        "debit": "26.10",
+        "balance": "9,539.01"
+      },
+      {
+        "date": "2026-02-07",
+        "description": "Pre-authorized debit Kilnmoor",
+        "reference": "949851",
+        "debit": "385.99",
+        "balance": "9,153.02"
+      },
+      {
+        "date": "2026-02-08",
+        "description": "Pre-authorized debit Emberline",
+        "reference": "839590",
+        "credit": "143.72",
+        "balance": "9,296.74"
+      },
+      {
+        "date": "2026-02-08",
+        "description": "Interac purchase Saltmarsh",
+        "reference": "229949",
+        "debit": "492.95",
+        "balance": "8,803.79"
+      },
+      {
+        "date": "2026-02-09",
+        "description": "Interac e-Transfer Marrowgate",
+        "reference": "980991",
+        "debit": "415.69",
+        "balance": "8,388.10"
+      },
+      {
+        "date": "2026-02-09",
+        "description": "ABM withdrawal Ashcombe",
+        "reference": "981727",
+        "debit": "486.49",
+        "balance": "7,901.61"
+      },
+      {
+        "date": "2026-02-10",
+        "description": "Bill payment Jessamine",
+        "reference": "763058",
+        "credit": "478.33",
+        "balance": "8,379.94"
+      },
+      {
+        "date": "2026-02-10",
+        "description": "Interac e-Transfer Vantor",
+        "reference": "937429",
+        "debit": "308.16",
+        "balance": "8,071.78"
+      },
+      {
+        "date": "2026-02-10",
+        "description": "Interac purchase Glenmara",
+        "reference": "908956",
+        "debit": "357.57",
+        "balance": "7,714.21"
+      },
+      {
+        "date": "2026-02-10",
+        "description": "Interac e-Transfer Duskvale",
+        "reference": "143274",
+        "debit": "24.39",
+        "balance": "7,689.82"
+      },
+      {
+        "date": "2026-02-11",
+        "description": "Interac purchase Tarnwick",
+        "reference": "639674",
+        "debit": "92.59",
+        "balance": "7,597.23"
+      },
+      {
+        "date": "2026-02-11",
+        "description": "Bill payment Orchardine",
+        "reference": "452997",
+        "credit": "372.46",
+        "balance": "7,969.69"
+      },
+      {
+        "date": "2026-02-11",
+        "description": "ABM withdrawal Quillfeather",
+        "reference": "814746",
+        "debit": "112.10",
+        "balance": "7,857.59"
+      },
+      {
+        "date": "2026-02-12",
+        "description": "Interac purchase Upland",
+        "reference": "965861",
+        "credit": "471.77",
+        "balance": "8,329.36"
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Pre-authorized debit Orchardine",
+        "reference": "390665",
+        "debit": "280.10",
+        "balance": "8,049.26"
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Salary Verdance",
+        "reference": "628142",
+        "credit": "4,926.98",
+        "balance": "12,976.24"
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Interac e-Transfer Tarnwick",
+        "reference": "150116",
+        "credit": "517.83",
+        "balance": "13,494.07"
+      },
+      {
+        "date": "2026-02-15",
+        "description": "Bill payment Thornbury",
+        "reference": "322432",
+        "debit": "494.41",
+        "balance": "12,999.66"
+      },
+      {
+        "date": "2026-02-17",
+        "description": "Interac e-Transfer Saltmarsh",
+        "reference": "289364",
+        "debit": "469.25",
+        "balance": "12,530.41"
+      },
+      {
+        "date": "2026-02-18",
+        "description": "Interac purchase Silverbirch",
+        "reference": "721493",
+        "debit": "433.50",
+        "balance": "12,096.91"
+      },
+      {
+        "date": "2026-02-18",
+        "description": "Bill payment Vantor",
+        "reference": "339630",
+        "debit": "111.26",
+        "balance": "11,985.65"
+      },
+      {
+        "date": "2026-02-18",
+        "description": "ABM withdrawal Yarrowby",
+        "reference": "692661",
+        "debit": "260.82",
+        "balance": "11,724.83"
+      },
+      {
+        "date": "2026-02-18",
+        "description": "Interac purchase Netherby",
+        "reference": "788364",
+        "debit": "246.68",
+        "balance": "11,478.15"
+      },
+      {
+        "date": "2026-02-19",
+        "description": "Interac purchase Yarrowby",
+        "reference": "426641",
+        "credit": "123.51",
+        "balance": "11,601.66"
+      },
+      {
+        "date": "2026-02-20",
+        "description": "Interac purchase Vantor",
+        "reference": "189005",
+        "debit": "312.49",
+        "balance": "11,289.17"
+      },
+      {
+        "date": "2026-02-20",
+        "description": "Interac e-Transfer Jessamine",
+        "reference": "312201",
+        "debit": "133.00",
+        "balance": "11,156.17"
+      },
+      {
+        "date": "2026-02-21",
+        "description": "Bill payment Pellucid",
+        "reference": "857735",
+        "debit": "213.83",
+        "balance": "10,942.34"
+      },
+      {
+        "date": "2026-02-21",
+        "description": "Interac e-Transfer Upland",
+        "reference": "410453",
+        "debit": "170.86",
+        "balance": "10,771.48"
+      },
+      {
+        "date": "2026-02-21",
+        "description": "ABM withdrawal Corrowan",
+        "reference": "200626",
+        "credit": "325.13",
+        "balance": "11,096.61"
+      },
+      {
+        "date": "2026-02-21",
+        "description": "Bill payment Bellmere",
+        "reference": "874968",
+        "debit": "465.63",
+        "balance": "10,630.98"
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Pre-authorized debit Pellucid",
+        "reference": "341452",
+        "debit": "362.80",
+        "balance": "10,268.18"
+      },
+      {
+        "date": "2026-02-22",
+        "description": "ABM withdrawal Jessamine",
+        "reference": "477728",
+        "debit": "385.74",
+        "balance": "9,882.44"
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Interac e-Transfer Ivorydale",
+        "reference": "110866",
+        "debit": "32.54",
+        "balance": "9,849.90"
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Pre-authorized debit Glenmara",
+        "reference": "650721",
+        "debit": "433.29",
+        "balance": "9,416.61"
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Bill payment Ivorydale",
+        "reference": "412169",
+        "debit": "437.46",
+        "balance": "8,979.15"
+      },
+      {
+        "date": "2026-02-22",
+        "description": "Interac purchase Verdance",
+        "reference": "476826",
+        "credit": "416.16",
+        "balance": "9,395.31"
+      },
+      {
+        "date": "2026-02-23",
+        "description": "Bill payment Orchardine",
+        "reference": "852058",
+        "credit": "307.81",
+        "balance": "9,703.12"
+      },
+      {
+        "date": "2026-02-24",
+        "description": "Bill payment Ashcombe",
+        "reference": "388272",
+        "debit": "217.88",
+        "balance": "9,485.24"
+      },
+      {
+        "date": "2026-02-24",
+        "description": "Pre-authorized debit Bellmere",
+        "reference": "346620",
+        "debit": "406.14",
+        "balance": "9,079.10"
+      },
+      {
+        "date": "2026-02-25",
+        "description": "Interac e-Transfer Silverbirch",
+        "reference": "848649",
+        "debit": "507.54",
+        "balance": "8,571.56"
+      },
+      {
+        "date": "2026-02-26",
+        "description": "Interac e-Transfer Thornbury",
+        "reference": "324078",
+        "credit": "437.06",
+        "balance": "9,008.62"
+      },
+      {
+        "date": "2026-02-26",
+        "description": "ABM withdrawal Tarnwick",
+        "reference": "434606",
+        "debit": "363.87",
+        "balance": "8,644.75"
+      },
+      {
+        "date": "2026-02-28",
+        "description": "ABM withdrawal Verdance",
+        "reference": "381596",
+        "debit": "250.63",
+        "balance": "8,394.12"
+      },
+      {
+        "date": "2026-02-28",
+        "description": "Interac e-Transfer Vantor",
+        "reference": "954944",
+        "credit": "171.12",
+        "balance": "8,565.24"
+      }
+    ]
+  }
+}

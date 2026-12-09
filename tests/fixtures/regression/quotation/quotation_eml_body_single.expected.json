@@ -1,0 +1,59 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Fernhollow Medical Supplies LLC",
+    "quote_number": "Q-65442",
+    "quote_date": "2026-02-20",
+    "valid_until": "2026-03-22",
+    "customer_name": "Larchmont Retail LLC",
+    "currency": "USD",
+    "subtotal": "1,548.33",
+    "discount_amount": "46.45",
+    "tax_amount": "123.91",
+    "total_amount": "1,625.79"
+  },
+  "line_items": [
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "24",
+      "unit_price": "6.48",
+      "amount": "155.52"
+    },
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "3",
+      "unit_price": "34.92",
+      "amount": "104.76"
+    },
+    {
+      "description": "Cotton swabs sterile 100",
+      "quantity": "23",
+      "unit_price": "3.92",
+      "amount": "90.16"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "12",
+      "unit_price": "23.71",
+      "amount": "284.52"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "6",
+      "unit_price": "8.40",
+      "amount": "50.40"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "22",
+      "unit_price": "15.83",
+      "amount": "348.26"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "21",
+      "unit_price": "24.51",
+      "amount": "514.71"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Yusuf Lisowski",
+    "company_name": "Larchmont Holdings LLC",
+    "employee_id": "E53750",
+    "report_number": "EXP-7596",
+    "report_date": "2026-11-03",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "department": "Sales",
+    "approver": "Wanjiru Castellano",
+    "purpose": "Trade show",
+    "currency": "USD",
+    "subtotal": "1,023.51",
+    "tax_total": "45.78",
+    "total_expenses": "1,069.29",
+    "non_reimbursable_total": "269.03",
+    "advance_amount": "320.10",
+    "amount_due": "480.16"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-10-03",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "16.30",
+        "tax": "1.34",
+        "total": "17.64",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-04",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "258.02",
+        "tax": "21.29",
+        "total": "279.31",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-19",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "26.46",
+        "tax": "2.18",
+        "total": "28.64",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-24",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "16.47",
+        "tax": "1.36",
+        "total": "17.83",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-24",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "355.81",
+        "tax": "0.00",
+        "total": "355.81",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-26",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "52.15",
+        "tax": "4.30",
+        "total": "56.45",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-29",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "112.70",
+        "tax": "0.00",
+        "total": "112.70",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-31",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "67.64",
+        "tax": "5.58",
+        "total": "73.22",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-31",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "117.96",
+        "tax": "9.73",
+        "total": "127.69",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      }
+    ]
+  }
+}

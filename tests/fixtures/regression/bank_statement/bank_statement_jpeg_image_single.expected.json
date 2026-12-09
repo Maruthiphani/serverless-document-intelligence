@@ -1,0 +1,104 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Upland Bank",
+    "account_holder": "Keiko Castellano",
+    "account_number": "****1827",
+    "statement_date": "2026-02-01",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "currency": "EUR",
+    "opening_balance": "3,928.28",
+    "total_credits": "2,771.65",
+    "total_debits": "1,178.28",
+    "closing_balance": "5,521.65"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-01-03",
+        "description": "SEPA credit transfer Wolfridge",
+        "reference": "821565",
+        "credit": "202.79",
+        "balance": "4,131.07"
+      },
+      {
+        "date": "2026-01-05",
+        "description": "SEPA direct debit Pellucid",
+        "reference": "669903",
+        "credit": "189.05",
+        "balance": "4,320.12"
+      },
+      {
+        "date": "2026-01-14",
+        "description": "ATM Verdance",
+        "reference": "122113",
+        "debit": "112.91",
+        "balance": "4,207.21"
+      },
+      {
+        "date": "2026-01-19",
+        "description": "SEPA direct debit Larchmont",
+        "reference": "382933",
+        "debit": "338.97",
+        "balance": "3,868.24"
+      },
+      {
+        "date": "2026-01-19",
+        "description": "Card payment Duskvale",
+        "reference": "515585",
+        "debit": "180.79",
+        "balance": "3,687.45"
+      },
+      {
+        "date": "2026-01-20",
+        "description": "SEPA direct debit Umberfield",
+        "reference": "794480",
+        "credit": "184.95",
+        "balance": "3,872.40"
+      },
+      {
+        "date": "2026-01-22",
+        "description": "Salary Wolfridge",
+        "reference": "171298",
+        "credit": "1,929.18",
+        "balance": "5,801.58"
+      },
+      {
+        "date": "2026-01-23",
+        "description": "SEPA credit transfer Zephyrine",
+        "reference": "381197",
+        "debit": "123.90",
+        "balance": "5,677.68"
+      },
+      {
+        "date": "2026-01-24",
+        "description": "SEPA credit transfer Silverbirch",
+        "reference": "557477",
+        "debit": "160.75",
+        "balance": "5,516.93"
+      },
+      {
+        "date": "2026-01-27",
+        "description": "Card payment Zephyrine",
+        "reference": "973099",
+        "debit": "135.28",
+        "balance": "5,381.65"
+      },
+      {
+        "date": "2026-01-27",
+        "description": "ATM Pellucid",
+        "reference": "697479",
+        "credit": "265.68",
+        "balance": "5,647.33"
+      },
+      {
+        "date": "2026-01-30",
+        "description": "SEPA direct debit Tarnwick",
+        "reference": "264634",
+        "debit": "125.68",
+        "balance": "5,521.65"
+      }
+    ]
+  }
+}

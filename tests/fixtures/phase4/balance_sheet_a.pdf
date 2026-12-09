@@ -1,0 +1,128 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 4822 >>
+stream
+BT
+/F1 16 Tf 1 0 0 1 60.0 752.0 Tm (Northwind Components Inc.) Tj
+/F1 12 Tf 1 0 0 1 60.0 732.0 Tm (Consolidated Balance Sheet) Tj
+/F1 10 Tf 1 0 0 1 60.0 716.0 Tm (As at December 31, 2026) Tj
+/F1 9 Tf 1 0 0 1 60.0 700.0 Tm (\(In thousands of US dollars\)) Tj
+/F1 10 Tf 1 0 0 1 400.0 672.0 Tm (2026) Tj
+/F1 10 Tf 1 0 0 1 480.0 672.0 Tm (2025) Tj
+/F1 10 Tf 1 0 0 1 60.0 657.0 Tm (ASSETS) Tj
+/F1 10 Tf 1 0 0 1 60.0 642.0 Tm (Current assets) Tj
+/F1 10 Tf 1 0 0 1 72.0 627.0 Tm (Cash and cash equivalents) Tj
+/F1 10 Tf 1 0 0 1 400.0 627.0 Tm (18,420) Tj
+/F1 10 Tf 1 0 0 1 480.0 627.0 Tm (15,100) Tj
+/F1 10 Tf 1 0 0 1 72.0 612.0 Tm (Accounts receivable, net) Tj
+/F1 10 Tf 1 0 0 1 400.0 612.0 Tm (24,310) Tj
+/F1 10 Tf 1 0 0 1 480.0 612.0 Tm (21,880) Tj
+/F1 10 Tf 1 0 0 1 72.0 597.0 Tm (Inventories) Tj
+/F1 10 Tf 1 0 0 1 400.0 597.0 Tm (16,950) Tj
+/F1 10 Tf 1 0 0 1 480.0 597.0 Tm (17,420) Tj
+/F1 10 Tf 1 0 0 1 72.0 582.0 Tm (Prepaid expenses) Tj
+/F1 10 Tf 1 0 0 1 400.0 582.0 Tm (2,120) Tj
+/F1 10 Tf 1 0 0 1 480.0 582.0 Tm (1,980) Tj
+/F1 10 Tf 1 0 0 1 60.0 567.0 Tm (Total current assets) Tj
+/F1 10 Tf 1 0 0 1 400.0 567.0 Tm (61,800) Tj
+/F1 10 Tf 1 0 0 1 480.0 567.0 Tm (56,380) Tj
+/F1 10 Tf 1 0 0 1 60.0 552.0 Tm (Non-current assets) Tj
+/F1 10 Tf 1 0 0 1 72.0 537.0 Tm (Property, plant and equipment) Tj
+/F1 10 Tf 1 0 0 1 400.0 537.0 Tm (72,400) Tj
+/F1 10 Tf 1 0 0 1 480.0 537.0 Tm (68,900) Tj
+/F1 10 Tf 1 0 0 1 72.0 522.0 Tm (Accumulated depreciation) Tj
+/F1 10 Tf 1 0 0 1 400.0 522.0 Tm (\(21,650\)) Tj
+/F1 10 Tf 1 0 0 1 480.0 522.0 Tm (\(18,200\)) Tj
+/F1 10 Tf 1 0 0 1 72.0 507.0 Tm (Intangible assets) Tj
+/F1 10 Tf 1 0 0 1 400.0 507.0 Tm (9,300) Tj
+/F1 10 Tf 1 0 0 1 480.0 507.0 Tm (10,100) Tj
+/F1 10 Tf 1 0 0 1 72.0 492.0 Tm (Deferred tax assets) Tj
+/F1 10 Tf 1 0 0 1 400.0 492.0 Tm (1,450) Tj
+/F1 10 Tf 1 0 0 1 480.0 492.0 Tm (1,320) Tj
+/F1 10 Tf 1 0 0 1 60.0 477.0 Tm (Total non-current assets) Tj
+/F1 10 Tf 1 0 0 1 400.0 477.0 Tm (61,500) Tj
+/F1 10 Tf 1 0 0 1 480.0 477.0 Tm (62,120) Tj
+/F1 10 Tf 1 0 0 1 60.0 462.0 Tm (Total assets) Tj
+/F1 10 Tf 1 0 0 1 400.0 462.0 Tm (123,300) Tj
+/F1 10 Tf 1 0 0 1 480.0 462.0 Tm (118,500) Tj
+/F1 10 Tf 1 0 0 1 60.0 437.0 Tm (LIABILITIES AND EQUITY) Tj
+/F1 10 Tf 1 0 0 1 60.0 422.0 Tm (Current liabilities) Tj
+/F1 10 Tf 1 0 0 1 72.0 407.0 Tm (Accounts payable) Tj
+/F1 10 Tf 1 0 0 1 400.0 407.0 Tm (14,280) Tj
+/F1 10 Tf 1 0 0 1 480.0 407.0 Tm (13,120) Tj
+/F1 10 Tf 1 0 0 1 72.0 392.0 Tm (Accrued liabilities) Tj
+/F1 10 Tf 1 0 0 1 400.0 392.0 Tm (6,940) Tj
+/F1 10 Tf 1 0 0 1 480.0 392.0 Tm (6,310) Tj
+/F1 10 Tf 1 0 0 1 72.0 377.0 Tm (Short-term borrowings) Tj
+/F1 10 Tf 1 0 0 1 400.0 377.0 Tm (5,000) Tj
+/F1 10 Tf 1 0 0 1 480.0 377.0 Tm (6,500) Tj
+/F1 10 Tf 1 0 0 1 72.0 362.0 Tm (Income taxes payable) Tj
+/F1 10 Tf 1 0 0 1 400.0 362.0 Tm (1,880) Tj
+/F1 10 Tf 1 0 0 1 480.0 362.0 Tm (1,490) Tj
+/F1 10 Tf 1 0 0 1 60.0 347.0 Tm (Total current liabilities) Tj
+/F1 10 Tf 1 0 0 1 400.0 347.0 Tm (28,100) Tj
+/F1 10 Tf 1 0 0 1 480.0 347.0 Tm (27,420) Tj
+/F1 10 Tf 1 0 0 1 60.0 332.0 Tm (Non-current liabilities) Tj
+/F1 10 Tf 1 0 0 1 72.0 317.0 Tm (Long-term debt) Tj
+/F1 10 Tf 1 0 0 1 400.0 317.0 Tm (32,500) Tj
+/F1 10 Tf 1 0 0 1 480.0 317.0 Tm (35,000) Tj
+/F1 10 Tf 1 0 0 1 72.0 302.0 Tm (Lease liabilities) Tj
+/F1 10 Tf 1 0 0 1 400.0 302.0 Tm (6,200) Tj
+/F1 10 Tf 1 0 0 1 480.0 302.0 Tm (6,800) Tj
+/F1 10 Tf 1 0 0 1 72.0 287.0 Tm (Deferred tax liabilities) Tj
+/F1 10 Tf 1 0 0 1 400.0 287.0 Tm (2,700) Tj
+/F1 10 Tf 1 0 0 1 480.0 287.0 Tm (2,410) Tj
+/F1 10 Tf 1 0 0 1 60.0 272.0 Tm (Total non-current liabilities) Tj
+/F1 10 Tf 1 0 0 1 400.0 272.0 Tm (41,400) Tj
+/F1 10 Tf 1 0 0 1 480.0 272.0 Tm (44,210) Tj
+/F1 10 Tf 1 0 0 1 60.0 257.0 Tm (Total liabilities) Tj
+/F1 10 Tf 1 0 0 1 400.0 257.0 Tm (69,500) Tj
+/F1 10 Tf 1 0 0 1 480.0 257.0 Tm (71,630) Tj
+/F1 10 Tf 1 0 0 1 60.0 242.0 Tm (Equity) Tj
+/F1 10 Tf 1 0 0 1 72.0 227.0 Tm (Common stock) Tj
+/F1 10 Tf 1 0 0 1 400.0 227.0 Tm (10,000) Tj
+/F1 10 Tf 1 0 0 1 480.0 227.0 Tm (10,000) Tj
+/F1 10 Tf 1 0 0 1 72.0 212.0 Tm (Additional paid-in capital) Tj
+/F1 10 Tf 1 0 0 1 400.0 212.0 Tm (14,200) Tj
+/F1 10 Tf 1 0 0 1 480.0 212.0 Tm (13,800) Tj
+/F1 10 Tf 1 0 0 1 72.0 197.0 Tm (Retained earnings) Tj
+/F1 10 Tf 1 0 0 1 400.0 197.0 Tm (32,600) Tj
+/F1 10 Tf 1 0 0 1 480.0 197.0 Tm (25,070) Tj
+/F1 10 Tf 1 0 0 1 72.0 182.0 Tm (Treasury stock) Tj
+/F1 10 Tf 1 0 0 1 400.0 182.0 Tm (\(3,000\)) Tj
+/F1 10 Tf 1 0 0 1 480.0 182.0 Tm (\(2,000\)) Tj
+/F1 10 Tf 1 0 0 1 60.0 167.0 Tm (Total equity) Tj
+/F1 10 Tf 1 0 0 1 400.0 167.0 Tm (53,800) Tj
+/F1 10 Tf 1 0 0 1 480.0 167.0 Tm (46,870) Tj
+/F1 10 Tf 1 0 0 1 60.0 152.0 Tm (Total liabilities and equity) Tj
+/F1 10 Tf 1 0 0 1 400.0 152.0 Tm (123,300) Tj
+/F1 10 Tf 1 0 0 1 480.0 152.0 Tm (118,500) Tj
+/F1 8 Tf 1 0 0 1 60.0 137.0 Tm (The accompanying notes are an integral part of these financial statements.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000005115 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+5212
+%%EOF

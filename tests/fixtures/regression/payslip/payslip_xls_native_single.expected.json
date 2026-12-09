@@ -1,0 +1,80 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Umberfield Dental Clinic Ltd",
+    "employee_name": "Talia Castellano",
+    "employee_id": "29175",
+    "department": "Sales",
+    "job_title": "Coordinator",
+    "pay_frequency": "Monthly",
+    "pay_period_start": "2026-03-01",
+    "pay_period_end": "2026-03-31",
+    "pay_date": "2026-04-03",
+    "currency": "GBP",
+    "gross_pay": "3,269.99",
+    "net_pay": "2,256.29",
+    "total_employer_contributions": "549.36",
+    "ytd_gross": "6,754.15",
+    "ytd_net": "4,726.75",
+    "ytd_employer_contributions": "1,098.72",
+    "ytd_taxes": "1,635.00",
+    "ytd_deductions": "392.40",
+    "payment_method": "BACS",
+    "bank_name": "Emberline Bank",
+    "payment_account": "****5673",
+    "tax_code": "1257L",
+    "total_withholdings": "1,013.70"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Basic Salary",
+        "amount": "3,082.25",
+        "ytd_amount": "6,164.50"
+      },
+      {
+        "description": "Overtime",
+        "amount": "187.74",
+        "ytd_amount": "589.65",
+        "hours": "9",
+        "rate": "20.86"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "PAYE Tax",
+        "amount": "555.90",
+        "ytd_amount": "1,111.80"
+      },
+      {
+        "description": "National Insurance",
+        "amount": "261.60",
+        "ytd_amount": "523.20"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Pension",
+        "amount": "163.50",
+        "ytd_amount": "327.00"
+      },
+      {
+        "description": "Cycle Scheme",
+        "amount": "32.70",
+        "ytd_amount": "65.40"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Employer NI",
+        "amount": "451.26",
+        "ytd_amount": "902.52"
+      },
+      {
+        "description": "Employer Pension",
+        "amount": "98.10",
+        "ytd_amount": "196.20"
+      }
+    ]
+  }
+}

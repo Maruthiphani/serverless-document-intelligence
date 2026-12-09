@@ -1,0 +1,47 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Ashcombe Print & Pack Pty Ltd",
+    "quote_number": "Q-15898",
+    "quote_date": "2026-07-11",
+    "valid_until": "2026-08-10",
+    "customer_name": "Fernhollow Dental Clinic Ltd",
+    "currency": "AUD",
+    "subtotal": "1,855.89",
+    "discount_amount": "185.59",
+    "tax_amount": "167.03",
+    "total_amount": "1,837.33"
+  },
+  "line_items": [
+    {
+      "description": "Desk organiser mesh",
+      "quantity": "3",
+      "unit_price": "19.13",
+      "amount": "57.39"
+    },
+    {
+      "description": "Envelopes C4 250",
+      "quantity": "21",
+      "unit_price": "27.47",
+      "amount": "576.87"
+    },
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "19",
+      "unit_price": "15.22",
+      "amount": "289.18"
+    },
+    {
+      "description": "Lever arch files",
+      "quantity": "15",
+      "unit_price": "15.67",
+      "amount": "235.05"
+    },
+    {
+      "description": "Archive boxes 10pk",
+      "quantity": "22",
+      "unit_price": "31.70",
+      "amount": "697.40"
+    }
+  ]
+}

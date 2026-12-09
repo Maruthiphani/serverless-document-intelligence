@@ -1,0 +1,54 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Larchmont Print & Pack DAC",
+    "vendor_address": "479 Harrow Street, Limerick V94 T9PX",
+    "invoice_number": "TI-2026-3788",
+    "invoice_date": "2026-08-05",
+    "due_date": "2026-08-19",
+    "purchase_order_number": "PO-67171",
+    "customer_name": "Upland Hospitality Group DAC",
+    "currency": "EUR",
+    "subtotal": "1,086.12",
+    "tax_amount": "249.81",
+    "total_amount": "1,335.93"
+  },
+  "line_items": [
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "10",
+      "unit_price": "7.68",
+      "amount": "76.80"
+    },
+    {
+      "description": "Lever arch files",
+      "quantity": "8",
+      "unit_price": "9.03",
+      "amount": "72.24"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "12",
+      "unit_price": "34.72",
+      "amount": "416.64"
+    },
+    {
+      "description": "Shredder bags 100pk",
+      "quantity": "20",
+      "unit_price": "14.57",
+      "amount": "291.40"
+    },
+    {
+      "description": "Whiteboard markers 4pk",
+      "quantity": "17",
+      "unit_price": "7.92",
+      "amount": "134.64"
+    },
+    {
+      "description": "Sticky notes 76x76 12pk",
+      "quantity": "10",
+      "unit_price": "9.44",
+      "amount": "94.40"
+    }
+  ]
+}

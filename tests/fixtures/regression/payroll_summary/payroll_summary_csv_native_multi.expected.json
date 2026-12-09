@@ -1,0 +1,482 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Glenmara Retail Corp.",
+    "payroll_number": "PR-2026-15",
+    "pay_period_start": "2026-05-01",
+    "pay_period_end": "2026-05-31",
+    "pay_date": "2026-05-29",
+    "currency": "CAD",
+    "employee_count": "46",
+    "total_gross": "282,986.14",
+    "total_taxes": "66,997.70",
+    "total_deductions": "11,319.45",
+    "total_net": "204,668.99",
+    "total_employer_contributions": "23,402.94",
+    "total_employer_cost": "306,389.08"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "P1000",
+        "employee_name": "Zara Quaresma",
+        "department": "Engineering",
+        "gross_pay": "9,927.98",
+        "taxes": "2,320.56",
+        "deductions": "397.12",
+        "net_pay": "7,210.30",
+        "employer_contributions": "821.04"
+      },
+      {
+        "employee_id": "E1003",
+        "employee_name": "Aoife Bellweather",
+        "department": "Support",
+        "gross_pay": "2,118.50",
+        "taxes": "460.16",
+        "deductions": "84.74",
+        "net_pay": "1,573.60",
+        "employer_contributions": "175.20"
+      },
+      {
+        "employee_id": "W1006",
+        "employee_name": "Esme Fairbrother",
+        "department": "Engineering",
+        "gross_pay": "6,155.90",
+        "taxes": "1,540.61",
+        "deductions": "246.24",
+        "net_pay": "4,369.05",
+        "employer_contributions": "509.09"
+      },
+      {
+        "employee_id": "E1009",
+        "employee_name": "Esme Fairbrother",
+        "department": "Finance",
+        "gross_pay": "4,378.74",
+        "taxes": "1,106.19",
+        "deductions": "175.15",
+        "net_pay": "3,097.40",
+        "employer_contributions": "362.12"
+      },
+      {
+        "employee_id": "P1012",
+        "employee_name": "Colm Sundqvist",
+        "department": "Sales",
+        "gross_pay": "2,366.97",
+        "taxes": "514.13",
+        "deductions": "94.68",
+        "net_pay": "1,758.16",
+        "employer_contributions": "195.75"
+      },
+      {
+        "employee_id": "W1015",
+        "employee_name": "Rosalind Thistlewood",
+        "department": "Finance",
+        "gross_pay": "7,240.51",
+        "taxes": "1,572.73",
+        "deductions": "289.62",
+        "net_pay": "5,378.16",
+        "employer_contributions": "598.79"
+      },
+      {
+        "employee_id": "W1018",
+        "employee_name": "Rosalind Thistlewood",
+        "department": "Finance",
+        "gross_pay": "10,575.24",
+        "taxes": "2,746.50",
+        "deductions": "423.01",
+        "net_pay": "7,405.73",
+        "employer_contributions": "874.57"
+      },
+      {
+        "employee_id": "E1021",
+        "employee_name": "Hugo Ilunga",
+        "department": "Finance",
+        "gross_pay": "5,181.09",
+        "taxes": "1,125.39",
+        "deductions": "207.24",
+        "net_pay": "3,848.46",
+        "employer_contributions": "428.48"
+      },
+      {
+        "employee_id": "W1024",
+        "employee_name": "Soren Ilunga",
+        "department": "Operations",
+        "gross_pay": "5,730.26",
+        "taxes": "1,298.80",
+        "deductions": "229.21",
+        "net_pay": "4,202.25",
+        "employer_contributions": "473.89"
+      },
+      {
+        "employee_id": "W1027",
+        "employee_name": "Farid Castellano",
+        "department": "Engineering",
+        "gross_pay": "4,280.16",
+        "taxes": "1,091.39",
+        "deductions": "171.21",
+        "net_pay": "3,017.56",
+        "employer_contributions": "353.97"
+      },
+      {
+        "employee_id": "E1030",
+        "employee_name": "Colm Thistlewood",
+        "department": "Engineering",
+        "gross_pay": "4,934.23",
+        "taxes": "1,199.92",
+        "deductions": "197.37",
+        "net_pay": "3,536.94",
+        "employer_contributions": "408.06"
+      },
+      {
+        "employee_id": "W1033",
+        "employee_name": "Dmitri Castellano",
+        "department": "Support",
+        "gross_pay": "4,053.92",
+        "taxes": "880.56",
+        "deductions": "162.16",
+        "net_pay": "3,011.20",
+        "employer_contributions": "335.26"
+      },
+      {
+        "employee_id": "W1036",
+        "employee_name": "Farid Varga",
+        "department": "Engineering",
+        "gross_pay": "7,671.88",
+        "taxes": "1,992.46",
+        "deductions": "306.88",
+        "net_pay": "5,372.54",
+        "employer_contributions": "634.46"
+      },
+      {
+        "employee_id": "P1039",
+        "employee_name": "Wanjiru Ostrowski",
+        "department": "Operations",
+        "gross_pay": "9,402.97",
+        "taxes": "2,175.64",
+        "deductions": "376.12",
+        "net_pay": "6,851.21",
+        "employer_contributions": "777.63"
+      },
+      {
+        "employee_id": "E1042",
+        "employee_name": "Dmitri Dunmore",
+        "department": "Sales",
+        "gross_pay": "5,029.49",
+        "taxes": "1,211.21",
+        "deductions": "201.18",
+        "net_pay": "3,617.10",
+        "employer_contributions": "415.94"
+      },
+      {
+        "employee_id": "W1045",
+        "employee_name": "Farid Varga",
+        "department": "Operations",
+        "gross_pay": "7,013.55",
+        "taxes": "1,705.58",
+        "deductions": "280.54",
+        "net_pay": "5,027.43",
+        "employer_contributions": "580.02"
+      },
+      {
+        "employee_id": "P1048",
+        "employee_name": "Yusuf Fairbrother",
+        "department": "Support",
+        "gross_pay": "5,168.08",
+        "taxes": "1,098.17",
+        "deductions": "206.72",
+        "net_pay": "3,863.19",
+        "employer_contributions": "427.40"
+      },
+      {
+        "employee_id": "E1051",
+        "employee_name": "Yusuf Quaresma",
+        "department": "Sales",
+        "gross_pay": "8,493.20",
+        "taxes": "2,205.77",
+        "deductions": "339.73",
+        "net_pay": "5,947.70",
+        "employer_contributions": "702.39"
+      },
+      {
+        "employee_id": "E1054",
+        "employee_name": "Celeste Eriksen",
+        "department": "Finance",
+        "gross_pay": "5,231.78",
+        "taxes": "1,259.93",
+        "deductions": "209.27",
+        "net_pay": "3,762.58",
+        "employer_contributions": "432.67"
+      },
+      {
+        "employee_id": "P1057",
+        "employee_name": "Pavel Varga",
+        "department": "Support",
+        "gross_pay": "10,033.89",
+        "taxes": "2,226.86",
+        "deductions": "401.36",
+        "net_pay": "7,405.67",
+        "employer_contributions": "829.80"
+      },
+      {
+        "employee_id": "E1060",
+        "employee_name": "Celeste Whitcombe",
+        "department": "Operations",
+        "gross_pay": "2,356.81",
+        "taxes": "523.06",
+        "deductions": "94.27",
+        "net_pay": "1,739.48",
+        "employer_contributions": "194.91"
+      },
+      {
+        "employee_id": "W1063",
+        "employee_name": "Dmitri Ilunga",
+        "department": "Support",
+        "gross_pay": "8,956.83",
+        "taxes": "2,262.74",
+        "deductions": "358.27",
+        "net_pay": "6,335.82",
+        "employer_contributions": "740.73"
+      },
+      {
+        "employee_id": "E1066",
+        "employee_name": "Aoife Rathbone",
+        "department": "Engineering",
+        "gross_pay": "2,919.10",
+        "taxes": "627.17",
+        "deductions": "116.76",
+        "net_pay": "2,175.17",
+        "employer_contributions": "241.41"
+      },
+      {
+        "employee_id": "E1069",
+        "employee_name": "Ines Ilunga",
+        "department": "Support",
+        "gross_pay": "6,576.01",
+        "taxes": "1,630.23",
+        "deductions": "263.04",
+        "net_pay": "4,682.74",
+        "employer_contributions": "543.84"
+      },
+      {
+        "employee_id": "W1072",
+        "employee_name": "Wanjiru Dunmore",
+        "department": "Support",
+        "gross_pay": "5,925.74",
+        "taxes": "1,469.02",
+        "deductions": "237.03",
+        "net_pay": "4,219.69",
+        "employer_contributions": "490.06"
+      },
+      {
+        "employee_id": "E1075",
+        "employee_name": "Bram Thistlewood",
+        "department": "Sales",
+        "gross_pay": "6,744.86",
+        "taxes": "1,480.99",
+        "deductions": "269.79",
+        "net_pay": "4,994.08",
+        "employer_contributions": "557.80"
+      },
+      {
+        "employee_id": "P1078",
+        "employee_name": "Soren Nakagawa",
+        "department": "Finance",
+        "gross_pay": "7,888.89",
+        "taxes": "1,806.69",
+        "deductions": "315.56",
+        "net_pay": "5,766.64",
+        "employer_contributions": "652.41"
+      },
+      {
+        "employee_id": "E1081",
+        "employee_name": "Jonah Dunmore",
+        "department": "Operations",
+        "gross_pay": "6,831.91",
+        "taxes": "1,758.19",
+        "deductions": "273.28",
+        "net_pay": "4,800.44",
+        "employer_contributions": "565.00"
+      },
+      {
+        "employee_id": "E1084",
+        "employee_name": "Pavel Ilunga",
+        "department": "Operations",
+        "gross_pay": "8,241.23",
+        "taxes": "1,790.09",
+        "deductions": "329.65",
+        "net_pay": "6,121.49",
+        "employer_contributions": "681.55"
+      },
+      {
+        "employee_id": "P1087",
+        "employee_name": "Colm Ostrowski",
+        "department": "Engineering",
+        "gross_pay": "3,784.70",
+        "taxes": "938.25",
+        "deductions": "151.39",
+        "net_pay": "2,695.06",
+        "employer_contributions": "312.99"
+      },
+      {
+        "employee_id": "W1090",
+        "employee_name": "Aoife Eriksen",
+        "department": "Sales",
+        "gross_pay": "4,878.75",
+        "taxes": "1,048.20",
+        "deductions": "195.15",
+        "net_pay": "3,635.40",
+        "employer_contributions": "403.47"
+      },
+      {
+        "employee_id": "P1093",
+        "employee_name": "Nikhil Eriksen",
+        "department": "Operations",
+        "gross_pay": "6,648.41",
+        "taxes": "1,475.51",
+        "deductions": "265.94",
+        "net_pay": "4,906.96",
+        "employer_contributions": "549.82"
+      },
+      {
+        "employee_id": "E1096",
+        "employee_name": "Anika Sundqvist",
+        "department": "Operations",
+        "gross_pay": "8,424.61",
+        "taxes": "2,128.28",
+        "deductions": "336.98",
+        "net_pay": "5,959.35",
+        "employer_contributions": "696.72"
+      },
+      {
+        "employee_id": "P1099",
+        "employee_name": "Yusuf Castellano",
+        "department": "Operations",
+        "gross_pay": "5,355.34",
+        "taxes": "1,201.18",
+        "deductions": "214.21",
+        "net_pay": "3,939.95",
+        "employer_contributions": "442.89"
+      },
+      {
+        "employee_id": "W1102",
+        "employee_name": "Anika Nakagawa",
+        "department": "Engineering",
+        "gross_pay": "3,871.91",
+        "taxes": "978.15",
+        "deductions": "154.88",
+        "net_pay": "2,738.88",
+        "employer_contributions": "320.21"
+      },
+      {
+        "employee_id": "E1105",
+        "employee_name": "Colm Haverford",
+        "department": "Finance",
+        "gross_pay": "6,645.37",
+        "taxes": "1,506.21",
+        "deductions": "265.81",
+        "net_pay": "4,873.35",
+        "employer_contributions": "549.57"
+      },
+      {
+        "employee_id": "W1108",
+        "employee_name": "Pavel Ostrowski",
+        "department": "Sales",
+        "gross_pay": "7,179.54",
+        "taxes": "1,627.29",
+        "deductions": "287.18",
+        "net_pay": "5,265.07",
+        "employer_contributions": "593.75"
+      },
+      {
+        "employee_id": "W1111",
+        "employee_name": "Esme Varga",
+        "department": "Sales",
+        "gross_pay": "3,204.59",
+        "taxes": "733.91",
+        "deductions": "128.18",
+        "net_pay": "2,342.50",
+        "employer_contributions": "265.02"
+      },
+      {
+        "employee_id": "P1114",
+        "employee_name": "Zara Ostrowski",
+        "department": "Sales",
+        "gross_pay": "7,468.62",
+        "taxes": "1,816.24",
+        "deductions": "298.74",
+        "net_pay": "5,353.64",
+        "employer_contributions": "617.65"
+      },
+      {
+        "employee_id": "W1117",
+        "employee_name": "Ines Achterberg",
+        "department": "Operations",
+        "gross_pay": "6,316.38",
+        "taxes": "1,386.91",
+        "deductions": "252.66",
+        "net_pay": "4,676.81",
+        "employer_contributions": "522.36"
+      },
+      {
+        "employee_id": "E1120",
+        "employee_name": "Zara Marchetti",
+        "department": "Support",
+        "gross_pay": "4,784.21",
+        "taxes": "1,186.03",
+        "deductions": "191.37",
+        "net_pay": "3,406.81",
+        "employer_contributions": "395.65"
+      },
+      {
+        "employee_id": "P1123",
+        "employee_name": "Keiko Marchetti",
+        "department": "Engineering",
+        "gross_pay": "5,151.20",
+        "taxes": "1,289.17",
+        "deductions": "206.05",
+        "net_pay": "3,655.98",
+        "employer_contributions": "426.00"
+      },
+      {
+        "employee_id": "W1126",
+        "employee_name": "Colm Ostrowski",
+        "department": "Engineering",
+        "gross_pay": "4,210.59",
+        "taxes": "1,053.77",
+        "deductions": "168.42",
+        "net_pay": "2,988.40",
+        "employer_contributions": "348.22"
+      },
+      {
+        "employee_id": "P1129",
+        "employee_name": "Viktor Haverford",
+        "department": "Support",
+        "gross_pay": "9,165.06",
+        "taxes": "1,990.76",
+        "deductions": "366.60",
+        "net_pay": "6,807.70",
+        "employer_contributions": "757.95"
+      },
+      {
+        "employee_id": "W1132",
+        "employee_name": "Wanjiru Kavanagh",
+        "department": "Operations",
+        "gross_pay": "5,159.64",
+        "taxes": "1,315.65",
+        "deductions": "206.39",
+        "net_pay": "3,637.60",
+        "employer_contributions": "426.70"
+      },
+      {
+        "employee_id": "P1135",
+        "employee_name": "Bram Lisowski",
+        "department": "Engineering",
+        "gross_pay": "9,307.50",
+        "taxes": "2,241.45",
+        "deductions": "372.30",
+        "net_pay": "6,693.75",
+        "employer_contributions": "769.73"
+      }
+    ]
+  }
+}

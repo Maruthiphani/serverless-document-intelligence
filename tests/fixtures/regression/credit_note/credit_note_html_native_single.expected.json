@@ -1,0 +1,47 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Zephyrine Stationers DAC",
+    "credit_note_number": "CN-2026-652",
+    "credit_note_date": "2026-07-21",
+    "original_invoice_number": "INV-2026-2066",
+    "customer_name": "Netherby Dental Clinic Ltd",
+    "reason": "Pricing error on original invoice",
+    "currency": "EUR",
+    "subtotal": "1,962.13",
+    "tax_amount": "451.29",
+    "total_amount": "2,413.42"
+  },
+  "line_items": [
+    {
+      "description": "Label tape 12mm",
+      "quantity": "5",
+      "unit_price": "18.95",
+      "amount": "94.75"
+    },
+    {
+      "description": "Monitor riser",
+      "quantity": "20",
+      "unit_price": "19.04",
+      "amount": "380.80"
+    },
+    {
+      "description": "Envelopes C4 250",
+      "quantity": "20",
+      "unit_price": "20.01",
+      "amount": "400.20"
+    },
+    {
+      "description": "Shredder bags 100pk",
+      "quantity": "20",
+      "unit_price": "16.96",
+      "amount": "339.20"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "21",
+      "unit_price": "35.58",
+      "amount": "747.18"
+    }
+  ]
+}

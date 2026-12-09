@@ -1,0 +1,27 @@
+Expense Report
+Employee,Dana Whitfield
+Employee ID,E-10482
+Report No,EXP-2026-0381
+Date Submitted,"Nov 9, 2026"
+Period From,"Nov 2, 2026"
+Period To,"Nov 6, 2026"
+Department,Solutions Engineering
+Approved By,Marcus Lee
+Currency,USD
+
+Date,Category,Description,Amount,Tax,Total,Reimbursable,Paid By
+02-Nov-2026,Airfare,Delta Air Lines,412.60,0.00,412.60,No,Company card
+03-Nov-2026,Lodging,Harbor View Hotel,537.00,64.44,601.44,Yes,Personal card
+03-Nov-2026,Meals,Blue Fin Grill,86.40,7.56,93.96,Yes,Personal card
+04-Nov-2026,Ground transport,Metro Cab Co,38.50,0.00,38.50,Yes,Cash
+04-Nov-2026,Meals,Corner Deli,21.75,1.90,23.65,Yes,Cash
+05-Nov-2026,Conference fee,DevSummit 2026,695.00,0.00,695.00,No,Company card
+06-Nov-2026,Lodging,Harbor View Hotel refund,-89.50,-10.74,-100.24,Yes,Personal card
+06-Nov-2026,Parking,Airport parking,54.00,0.00,54.00,Yes,Personal card
+
+Subtotal,,,"1,755.75"
+Tax,,,63.16
+Total Expenses,,,"1,818.91"
+Less company paid,,,"1,107.60"
+Less cash advance,,,300.00
+Amount Due to Employee,,,411.31

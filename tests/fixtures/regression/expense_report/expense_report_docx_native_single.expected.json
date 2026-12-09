@@ -1,0 +1,106 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Viktor Kavanagh",
+    "company_name": "Zephyrine Retail Pty Ltd",
+    "employee_id": "E19116",
+    "report_number": "EXP-8626",
+    "report_date": "2026-02-03",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "department": "Sales",
+    "approver": "Farid Lisowski",
+    "purpose": "Quarterly review travel",
+    "currency": "AUD",
+    "subtotal": "489.24",
+    "tax_total": "45.50",
+    "total_expenses": "534.74",
+    "non_reimbursable_total": "73.41",
+    "advance_amount": "115.33",
+    "amount_due": "346.00"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-01-05",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "55.40",
+        "tax": "5.54",
+        "total": "60.94",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-01-16",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "100.01",
+        "tax": "10.00",
+        "total": "110.01",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-01-21",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "89.41",
+        "tax": "8.94",
+        "total": "98.35",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-01-25",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "34.07",
+        "tax": "0.00",
+        "total": "34.07",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-01-27",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "104.23",
+        "tax": "10.42",
+        "total": "114.65",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-01-31",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "17.64",
+        "tax": "1.76",
+        "total": "19.40",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-01-31",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "66.74",
+        "tax": "6.67",
+        "total": "73.41",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-01-31",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "21.74",
+        "tax": "2.17",
+        "total": "23.91",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      }
+    ]
+  }
+}

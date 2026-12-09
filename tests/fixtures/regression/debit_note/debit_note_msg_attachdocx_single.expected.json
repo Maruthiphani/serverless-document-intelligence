@@ -1,0 +1,47 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Pellucid Healthcare Ltd",
+    "debit_note_number": "DN-2026-158",
+    "debit_note_date": "2026-05-01",
+    "original_invoice_number": "INV-2026-4609",
+    "recipient_name": "Wexcombe Property Services Ltd",
+    "reason": "Late payment interest",
+    "currency": "GBP",
+    "subtotal": "694.82",
+    "tax_amount": "138.96",
+    "total_amount": "833.78"
+  },
+  "line_items": [
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "10",
+      "unit_price": "5.41",
+      "amount": "54.10"
+    },
+    {
+      "description": "Nitrile exam gloves M 100",
+      "quantity": "16",
+      "unit_price": "6.46",
+      "amount": "103.36"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "13",
+      "unit_price": "22.67",
+      "amount": "294.71"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "23",
+      "unit_price": "4.47",
+      "amount": "102.81"
+    },
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "8",
+      "unit_price": "17.48",
+      "amount": "139.84"
+    }
+  ]
+}

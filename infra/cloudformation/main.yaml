@@ -1,0 +1,2559 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  Praj Document Intelligence — baseline platform stack. AWS Lambda
+  (container image) + API Gateway HTTP API + existing Step Functions,
+  VPC-attached for private RDS. BYO-RDS is the default. cfn-lint keeps
+  the template honest during CI.
+
+# W1030 is suppressed template-wide: the empty-string defaults for BYO-RDS
+# Existing* params fail type regexes, but the Rules block enforces non-empty
+# when BringYourOwnDb=true and the resources that consume them are gated on
+# !Not-CreateDbCluster.
+Metadata:
+  cfn-lint:
+    config:
+      ignore_checks:
+        - W1030
+
+# cfn-lint and ops tools both consume Parameters; the harness itself
+# stores no secrets.
+Parameters:
+  Env:
+    Type: String
+    AllowedValues: [dev, staging, prod]
+    Default: dev
+    Description: Environment name used in resource names and tags.
+  TenantId:
+    Type: String
+    Default: default
+    Description: Tenant id for the KMS CMK stub + cost-allocation tags.
+  VpcId:
+    Type: AWS::EC2::VPC::Id
+    Description: VPC for the Lambda ENIs + Aurora.
+  PrivateSubnetIds:
+    Type: List<AWS::EC2::Subnet::Id>
+    Description: >
+      Private subnets for the Lambda ENIs + Aurora. Use at least two
+      subnets in different AZs to avoid ENI-capacity starvation under
+      cold-start bursts; the Lambda service draws ENIs from this pool.
+  DbSecretArn:
+    Type: String
+    Description: ARN of a pre-created Secrets Manager secret holding Aurora credentials.
+  BedrockGuardrailId:
+    Type: String
+    Default: ""
+    Description: Optional Bedrock guardrail id attached to extraction calls.
+  # Spend-cap tunables surfaced as CFN params.
+  # Defaults mirror praj/config.py; operators can lower in staging and
+  # raise in prod without a code change.
+  PerDocSpendCapCents:
+    Type: Number
+    Default: 50
+    MinValue: 1
+    Description: Per-document spend cap (cents). D2 pre-flight gate.
+  MaxExtractCallCostCents:
+    Type: Number
+    Default: 20
+    MinValue: 1
+    Description: Pre-flight estimate for a single Bedrock extract call (cents).
+  # Bedrock model identifier surfaced as a CFN
+  # parameter so operators can rotate deprecated model versions without a
+  # Lambda-image redeploy. Pre-this, deploy.ps1 validated a BedrockModelId
+  # value in params.*.json but the template had no matching Parameter, so
+  # the operator's value was silently discarded and the Lambda used the
+  # hardcoded praj/config.py default. Default below = Haiku 4.5 via the
+  # cross-region ``us.*`` inference profile shape, consistent with the
+  # AppStageExecutionRole BedrockInvokeTenantScoped grant (line 1152-1159)
+  # which pins Resource to inference-profile ARNs tagged for the tenant.
+  BedrockModelId:
+    Type: String
+    Default: "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+    AllowedPattern: "^[A-Za-z0-9._\\-]+:[0-9]+$|^[A-Za-z0-9._\\-]+$|^arn:aws:bedrock:.+$"
+    Description: >
+      Bedrock model identifier or inference-profile id used by the extract
+      and recover stages. Exposed via PRAJ_BEDROCK_MODEL_ID on the Lambda.
+      Must be a model Bedrock is currently serving (deprecated versions
+      return ResourceNotFoundException with "end of its life").
+  # Durable tenant-to-inference-profile map.
+  # Pre-this, the tenant_inference_profiles value had to be stamped
+  # on the Lambda via a manual update-function-configuration call,
+  # which CFN overwrote on every apply. Now wired through a CFN
+  # parameter -> AppFunction env var, consumed by
+  # praj/config.py:258 (_get_json) -> praj/engines/bedrock_extractor.py:314
+  # (_resolve_model_id's H3 allowlist).
+  TenantInferenceProfiles:
+    Type: String
+    Default: "{}"
+    AllowedPattern: "^\\{.*\\}$"
+    Description: >
+      JSON object mapping tenant_id to Bedrock application
+      inference profile ARN. Example: {"t-alpha":"arn:aws:bedrock:<region>:<account>:application-inference-profile/<id>"}.
+      Each listed profile MUST be tagged prajai:tenant=<tenant_id> or
+      AppStageExecutionRole's BedrockInvokeTenantAppProfile condition
+      rejects the call. Exposed via PRAJ_TENANT_INFERENCE_PROFILES on
+      AppFunction.
+  AuroraMinCapacity:
+    Type: Number
+    Default: 0.5
+    Description: Aurora Serverless v2 min ACU.
+  AuroraMaxCapacity:
+    Type: Number
+    Default: 4
+    Description: Aurora Serverless v2 max ACU.
+  # ---- Lambda deployment parameters ---------------------------------
+  CreateVpcEndpoints:
+    Type: String
+    AllowedValues: ["true", "false"]
+    Default: "true"
+    Description: >
+      true = create the VPC endpoints this stack depends on (S3 gateway +
+      4 interface endpoints). Set false if the tenant already provides
+      them (saves ~$29/mo of fixed endpoint cost).
+  ImageUri:
+    Type: String
+    Description: >
+      Full ECR image URI (including tag) the Lambda function pulls on
+      cold start, e.g. 123456789012.dkr.ecr.us-east-1.amazonaws.com/praj-api:abc1234.
+      deploy.ps1 supplies the git short SHA as the tag.
+  # ---- BYO-RDS toggle (default = reuse existing cluster) ------------
+  # When "true" the template skips creating a new Aurora cluster and
+  # wires the Lambda function to an operator-managed RDS cluster instead.
+  # The four Existing* parameters MUST be supplied; the Rules block
+  # enforces this.
+  BringYourOwnDb:
+    Type: String
+    AllowedValues: ["true", "false"]
+    Default: "true"
+    Description: >
+      true = reuse an existing RDS cluster (default); false = create a new
+      Aurora Serverless v2 cluster from this template.
+  ExistingDbClusterEndpoint:
+    Type: String
+    Default: ""
+    Description: Hostname of the pre-provisioned RDS cluster writer endpoint.
+  ExistingDbPort:
+    Type: String
+    Default: "5432"
+    Description: Port of the pre-provisioned RDS cluster.
+  ExistingDbName:
+    Type: String
+    Default: "praj_staging"
+    Description: Logical database name inside the pre-provisioned cluster.
+  ExistingDbSecretArn:
+    # M-2 (2026-11-30): this ARN now points at the praj_app RUNTIME
+    # secret (NOT the master, NOT praj_migrator). AppFunction's IAM role
+    # is scoped to read only this ARN. See MigrateDbSecretArn below for
+    # the migration-credential path. cfn-lint W1030 is suppressed
+    # because the empty default is only used when BringYourOwnDb=false;
+    # the Rules block enforces non-empty when true.
+    Type: String
+    Default: ""
+    AllowedPattern: '^$|^arn:aws[A-Za-z-]*:secretsmanager:[a-z0-9-]+:[0-9]{12}:secret:.+$'
+    Description: >
+      Secrets Manager ARN for the praj_app RUNTIME credentials. JSON body
+      must carry {username, password, engine, host, port, dbname}. Must
+      NOT hold master or praj_migrator credentials. Consumed only by the
+      AppFunction Lambda execution role.
+  MigrateDbSecretArn:
+    # M-2 (2026-11-30): new ARN for the praj_migrator role consumed ONLY
+    # by MigrateFunction Lambda. AppFunction has NO GetSecretValue grant
+    # on this ARN -- runtime cannot read migration credentials.
+    Type: String
+    Default: ""
+    AllowedPattern: '^$|^arn:aws[A-Za-z-]*:secretsmanager:[a-z0-9-]+:[0-9]{12}:secret:.+$'
+    Description: >
+      Secrets Manager ARN for the praj_migrator role used by MigrateFunction
+      for Alembic migrations. JSON body: {username, password, engine, host,
+      port, dbname}. Required when BringYourOwnDb=true.
+  ExistingDbSecurityGroupId:
+    Type: String
+    Default: ""
+    AllowedPattern: '^$|^sg-[a-fA-F0-9]{8}(?:[a-fA-F0-9]{9})?$'
+    Description: >
+      SG id attached to the pre-provisioned RDS cluster. The operator adds
+      an ingress rule from LambdaSecurityGroup to this SG out-of-band — see
+      the DbIngressFromLambdaSgCommand stack output.
+  IngestDefaultKind:
+    Type: String
+    Default: "invoice"
+    Description: Default document kind the ingest Lambda stamps onto new StagePayloads when no kind hint is on the upload.
+  IngestDefaultSchemaVersion:
+    Type: String
+    Default: "1"
+    Description: Default schema_version the ingest Lambda stamps onto new StagePayloads.
+
+Conditions:
+  CreateDbCluster: !Equals [!Ref BringYourOwnDb, "false"]
+  CreateVpcEndpoints: !Equals [!Ref CreateVpcEndpoints, "true"]
+
+Rules:
+  BringYourOwnDbRequiresExistingParams:
+    RuleCondition: !Equals [!Ref BringYourOwnDb, "true"]
+    Assertions:
+      - Assert: !Not [!Equals [!Ref ExistingDbClusterEndpoint, ""]]
+        AssertDescription: ExistingDbClusterEndpoint is required when BringYourOwnDb=true.
+      - Assert: !Not [!Equals [!Ref ExistingDbSecretArn, ""]]
+        AssertDescription: ExistingDbSecretArn is required when BringYourOwnDb=true.
+      - Assert: !Not [!Equals [!Ref MigrateDbSecretArn, ""]]
+        AssertDescription: MigrateDbSecretArn is required when BringYourOwnDb=true (M-2).
+      - Assert: !Not [!Equals [!Ref MigrateDbSecretArn, !Ref ExistingDbSecretArn]]
+        AssertDescription: MigrateDbSecretArn and ExistingDbSecretArn must be distinct ARNs so runtime cannot read migration credentials (M-2).
+      - Assert: !Not [!Equals [!Ref ExistingDbSecurityGroupId, ""]]
+        AssertDescription: ExistingDbSecurityGroupId is required when BringYourOwnDb=true.
+      - Assert: !Not [!Equals [!Ref ExistingDbName, ""]]
+        AssertDescription: ExistingDbName is required when BringYourOwnDb=true.
+
+Mappings:
+  EnvConfig:
+    dev:
+      BucketRetentionDays: 30
+    staging:
+      BucketRetentionDays: 90
+    prod:
+      BucketRetentionDays: 365
+
+Resources:
+  # ---------- Tenant KMS CMK (stub — one per tenant in prod) ------------
+  TenantKmsKey:
+    Type: AWS::KMS::Key
+    Properties:
+      Description: !Sub "Praj per-tenant CMK (${TenantId})"
+      Enabled: true
+      EnableKeyRotation: true
+      KeySpec: SYMMETRIC_DEFAULT
+      KeyUsage: ENCRYPT_DECRYPT
+      KeyPolicy:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AllowRootAccountAdmin
+            Effect: Allow
+            Principal:
+              AWS: !Sub "arn:aws:iam::${AWS::AccountId}:root"
+            Action: "kms:*"
+            Resource: "*"
+          # CloudWatch Logs validates access at
+          # CreateLogGroup time by calling kms:Encrypt under its own
+          # regional service principal. Without this grant, the five
+          # log groups that reference KmsKeyId=!GetAtt TenantKmsKey.Arn
+          # (AppLogGroup, IngestLambdaLogGroup, DocumentPipelineLogGroup,
+          # OrphanSweeperLogGroup, TextractCompletionLogGroup) fail with
+          # KMS AccessDeniedException and roll the stack back. The
+          # ArnLike condition on kms:EncryptionContext:aws:logs:arn
+          # scopes the grant to log groups in this account+region only
+          # (CloudWatch Logs passes the log-group ARN as encryption
+          # context on every KMS call). Reference:
+          # https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html
+          - Sid: AllowCloudWatchLogsEncryption
+            Effect: Allow
+            Principal:
+              Service: !Sub "logs.${AWS::Region}.amazonaws.com"
+            Action:
+              - kms:Encrypt*
+              - kms:Decrypt*
+              - kms:ReEncrypt*
+              - kms:GenerateDataKey*
+              - kms:Describe*
+            Resource: "*"
+            Condition:
+              ArnLike:
+                kms:EncryptionContext:aws:logs:arn: !Sub "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:*"
+          # TextractCompletionTopic
+          # (AWS::SNS::Topic with KmsMasterKeyId=!GetAtt TenantKmsKey.Arn
+          # at line ~1498) must allow sns.amazonaws.com to decrypt +
+          # generate data keys so (a) SNS can accept Publish calls and
+          # (b) SNS can decrypt before delivering to the subscribed
+          # TextractCompletionFunction. aws:SourceAccount prevents a
+          # confused-deputy call from another account's SNS service.
+          # Reference:
+          # https://docs.aws.amazon.com/sns/latest/dg/sns-key-management.html
+          - Sid: AllowSnsEncryption
+            Effect: Allow
+            Principal:
+              Service: sns.amazonaws.com
+            Action:
+              - kms:Decrypt
+              - kms:GenerateDataKey*
+            Resource: "*"
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Sub "${AWS::AccountId}"
+          # S3 bucket notification destinations
+          # that are CMK-encrypted require the S3 service principal to
+          # call kms:GenerateDataKey + kms:Decrypt. IngestBucket's
+          # QueueConfigurations at line ~319 point at IngestQueue, which
+          # is SSE-KMS'd with this CMK (line ~378). Without this grant,
+          # the S3 CreateBucket call fails at destination-validation
+          # time with "Unable to validate the following destination
+          # configurations (Service: S3, Status Code: 400)" --
+          # observed in staging apply 2026-11-30T16:22. SourceAccount
+          # scopes the grant to this account's S3 service only.
+          # Reference:
+          # https://docs.aws.amazon.com/AmazonSQS/latest/developerguide/sqs-key-management.html
+          # https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-encryption.html
+          - Sid: AllowS3NotificationEncryption
+            Effect: Allow
+            Principal:
+              Service: s3.amazonaws.com
+            Action:
+              - kms:Decrypt
+              - kms:GenerateDataKey*
+            Resource: "*"
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Sub "${AWS::AccountId}"
+          # the earlier Textract-service
+          # grant (AllowTextractDecryption) was removed. The probe at
+          # scripts/probe_textract_outputconfig.ps1 proved the
+          # InvalidS3ObjectException symptom was caused by OutputConfig
+          # (Textract writing encrypted output to the ingest bucket
+          # under its own service identity), NOT by Textract reading
+          # the source PDF. The tenant-safe fix lives in parse.py:
+          # OutputConfig is removed, so Textract never needs a resource-
+          # based grant on this CMK. Caller-side kms:Decrypt on
+          # AppStageExecutionRole (line ~1174) remains sufficient for
+          # the synchronous S3 read during the StartDocumentAnalysis
+          # call. Keeping the CMK blast radius narrow.
+          # Deferred. The RDS AuroraCluster at
+          # line ~634 also references KmsKeyId=!GetAtt TenantKmsKey.Arn
+          # for StorageEncrypted, but its resource is behind the
+          # CreateDbCluster: !Equals [!Ref BringYourOwnDb, "false"]
+          # condition and is skipped in the current BYO-RDS deploy
+          # path. If BringYourOwnDb is ever set to "false", a third
+          # statement granting rds.amazonaws.com the
+          # Encrypt/Decrypt/ReEncrypt/GenerateDataKey*/CreateGrant/
+          # DescribeKey set (scoped via aws:SourceAccount) must be
+          # added here before that deploy.
+          # SQS (IngestDLQ + IngestQueue at ~305/317) uses IAM-delegated
+          # KMS: Lambda producers hold kms:Decrypt + kms:GenerateDataKey
+          # on this key via their execution-role inline policies
+          # (lines 408/799/1569/1670) + the root-admin statement above
+          # delegates; no sqs.amazonaws.com principal is required.
+      Tags:
+        - Key: prajai:tenant
+          Value: !Ref TenantId
+        - Key: prajai:env
+          Value: !Ref Env
+
+  # ---------- Evidence-pack signing key (asymmetric) --------------------
+  TenantSigningKey:
+    Type: AWS::KMS::Key
+    Properties:
+      Description: !Sub "Praj evidence-pack signing key (${TenantId})"
+      Enabled: true
+      KeySpec: RSA_2048
+      KeyUsage: SIGN_VERIFY
+      KeyPolicy:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AllowRootAccountAdmin
+            Effect: Allow
+            Principal:
+              AWS: !Sub "arn:aws:iam::${AWS::AccountId}:root"
+            Action: "kms:*"
+            Resource: "*"
+      Tags:
+        - Key: prajai:tenant
+          Value: !Ref TenantId
+        - Key: prajai:env
+          Value: !Ref Env
+
+  # ---------- Ingest bucket (originals) + evidence bucket -------------
+  IngestBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    # S3 validates NotificationConfiguration
+    # destinations (QueueConfigurations -> IngestQueue) at bucket
+    # creation by calling sqs:SendMessage on a test probe. The
+    # IngestQueuePolicy below must be attached BEFORE this probe.
+    # !Ref IngestQueue only orders the queue, not the policy;
+    # DependsOn: IngestQueuePolicy forces the serialisation.
+    DependsOn: IngestQueuePolicy
+    Properties:
+      BucketName: !Sub "praj-${Env}-${AWS::AccountId}-ingest"
+      VersioningConfiguration:
+        Status: Enabled
+      ObjectLockEnabled: true
+      ObjectLockConfiguration:
+        ObjectLockEnabled: Enabled
+        Rule:
+          DefaultRetention:
+            Mode: GOVERNANCE
+            Days: !FindInMap [EnvConfig, !Ref Env, BucketRetentionDays]
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: aws:kms
+              KMSMasterKeyID: !GetAtt TenantKmsKey.Arn
+            BucketKeyEnabled: true
+      # H3 — drifted-pipeline checkpoints expire after 90 days. Originals
+      # under other prefixes (uploads/, raw/) are not touched.
+      LifecycleConfiguration:
+        Rules:
+          - Id: ExpireDriftedCheckpointsH3
+            Status: Enabled
+            Prefix: checkpoints/
+            ExpirationInDays: 90
+            NoncurrentVersionExpirationInDays: 90
+            AbortIncompleteMultipartUpload:
+              DaysAfterInitiation: 7
+          - Id: AbortStaleMultipartUploadsAll
+            Status: Enabled
+            Prefix: ""
+            AbortIncompleteMultipartUpload:
+              DaysAfterInitiation: 7
+      NotificationConfiguration:
+        QueueConfigurations:
+          # Filter.S3Key.Rules scopes the
+          # notification to the uploads/ prefix. Pre-this, the
+          # notification fired on EVERY object creation in the bucket,
+          # including the pipeline's own checkpoint writes at
+          # checkpoints/<tenant>/<doc>/{arrival,parse,...}.json. Every
+          # stage write triggered a NEW IngestLambda invoke -> NEW SFN
+          # execution -> more writes -> exponential feedback loop. In
+          # staging 2026-12-02 this backed up the IngestQueue to 51,498
+          # messages before diagnose-e2e flagged it. The fix narrows
+          # the trigger to the one prefix operator uploads actually
+          # target. The IngestLambda handler also has a defense-in-
+          # depth `if not key.startswith("uploads/"): continue` guard
+          # so CFN drift or manual notification edits cannot re-open
+          # the loop.
+          - Event: s3:ObjectCreated:*
+            Queue: !GetAtt IngestQueue.Arn
+            Filter:
+              S3Key:
+                Rules:
+                  - Name: prefix
+                    Value: uploads/
+      Tags:
+        - Key: prajai:tenant
+          Value: !Ref TenantId
+        - Key: prajai:env
+          Value: !Ref Env
+
+  EvidenceBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketName: !Sub "praj-${Env}-${AWS::AccountId}-evidence"
+      VersioningConfiguration:
+        Status: Enabled
+      ObjectLockEnabled: true
+      ObjectLockConfiguration:
+        ObjectLockEnabled: Enabled
+        Rule:
+          DefaultRetention:
+            Mode: GOVERNANCE
+            Days: 2555
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: aws:kms
+              KMSMasterKeyID: !GetAtt TenantKmsKey.Arn
+            BucketKeyEnabled: true
+      Tags:
+        - Key: prajai:tenant
+          Value: !Ref TenantId
+        - Key: prajai:env
+          Value: !Ref Env
+
+  # ---------- SQS ingest queue + DLQ ------------------------------------
+  IngestDLQ:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub "praj-${Env}-ingest-dlq"
+      MessageRetentionPeriod: 1209600
+      KmsMasterKeyId: !GetAtt TenantKmsKey.Arn
+      KmsDataKeyReusePeriodSeconds: 300
+      Tags:
+        - Key: prajai:env
+          Value: !Ref Env
+
+  IngestQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub "praj-${Env}-ingest"
+      VisibilityTimeout: 900
+      MessageRetentionPeriod: 345600
+      KmsMasterKeyId: !GetAtt TenantKmsKey.Arn
+      KmsDataKeyReusePeriodSeconds: 300
+      RedrivePolicy:
+        deadLetterTargetArn: !GetAtt IngestDLQ.Arn
+        maxReceiveCount: 5
+      Tags:
+        - Key: prajai:env
+          Value: !Ref Env
+
+  # S3 can only put events to the queue when its SendMessage policy allows it.
+  IngestQueuePolicy:
+    Type: AWS::SQS::QueuePolicy
+    Properties:
+      Queues:
+        - !Ref IngestQueue
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AllowS3PutEvents
+            Effect: Allow
+            Principal:
+              Service: s3.amazonaws.com
+            Action: sqs:SendMessage
+            Resource: !GetAtt IngestQueue.Arn
+            Condition:
+              ArnLike:
+                aws:SourceArn: !Sub "arn:${AWS::Partition}:s3:::praj-${Env}-${AWS::AccountId}-ingest"
+
+  # ---------- Ingest Lambda trigger shell -------------------------------
+  IngestLambdaLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/praj-${Env}-ingest"
+      RetentionInDays: 30
+      KmsKeyId: !GetAtt TenantKmsKey.Arn
+
+  IngestLambdaRole:
+    Type: AWS::IAM::Role
+    Properties:
+      # Phase 9 — fixed name so SfnExecutionRole's trust can reference this
+      # role's ARN without creating a circular CFN dependency.
+      RoleName: !Sub "praj-${Env}-ingest-lambda"
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: ingest-lambda-inline
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !GetAtt IngestLambdaLogGroup.Arn
+              - Effect: Allow
+                Action:
+                  - sqs:ReceiveMessage
+                  - sqs:DeleteMessage
+                  - sqs:GetQueueAttributes
+                Resource: !GetAtt IngestQueue.Arn
+              - Effect: Allow
+                Action:
+                  - states:StartExecution
+                # Computed ARN instead of
+                # !Ref DocumentPipeline. The original !Ref was fine
+                # on its own, but once SfnExecutionRole gained
+                # DependsOn: IngestLambdaRole (needed to let IAM
+                # resolve the role's ARN in SfnExecutionRole's
+                # trust policy), the chain became:
+                #   SfnExecutionRole  ->  IngestLambdaRole (DependsOn)
+                #   IngestLambdaRole  ->  DocumentPipeline (!Ref)
+                #   DocumentPipeline  ->  SfnExecutionRole (RoleArn)
+                # -- a true CFN cycle. Breaking the IngestLambdaRole
+                # link via !Sub removes it (same technique used on
+                # AppFunction/LambdaExecutionRole in FP-C3). The
+                # StateMachineName is fixed at
+                # praj-${Env}-document-pipeline (see line ~1375).
+                Resource: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:praj-${Env}-document-pipeline"
+              # Phase 9 (SEC-H4) — IngestLambda assumes SfnExecutionRole with
+              # tenant_id as a (transitive) session tag, then starts the SFN
+              # execution under that session. The session's aws:PrincipalTag
+              # populates the S3 tag-match conditions in step-functions.json.
+              # The role ARN is computed from AccountId + fixed RoleName to
+              # break the CFN circular dep between the two roles.
+              - Effect: Allow
+                Action:
+                  - sts:AssumeRole
+                  - sts:TagSession
+                Resource: !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/praj-${Env}-sfn-execution"
+                Condition:
+                  # FP-C1 — only permit session-tag requests that carry
+                  # tenant_id and nothing else. A session that tries to
+                  # include extra tags (e.g. admin) is rejected on the
+                  # caller side as well as the trust side.
+                  ForAllValues:StringEquals:
+                    sts:TagKeys: ["tenant_id"]
+                  StringLike:
+                    aws:RequestTag/tenant_id: "*"
+              - Effect: Allow
+                Action:
+                  - kms:Decrypt
+                  - kms:GenerateDataKey
+                Resource: !GetAtt TenantKmsKey.Arn
+              # X13 — ingest Lambda resolves tenant_id from the object's
+              # prajai:tenant tag, computes the file hash (via ETag or
+              # GetObject stream for multipart uploads), and decides
+              # async/sync parse from the key suffix.
+              # s3:HeadObject is not a real IAM action — Head requests are
+              # authorised by s3:GetObject per the AWS IAM reference.
+              - Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:GetObjectTagging
+                Resource: !Sub "${IngestBucket.Arn}/*"
+
+  IngestLambda:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub "praj-${Env}-ingest"
+      Runtime: python3.13
+      Handler: index.handler
+      Role: !GetAtt IngestLambdaRole.Arn
+      Timeout: 60
+      MemorySize: 256
+      ReservedConcurrentExecutions: 10
+      TracingConfig:
+        Mode: Active
+      Environment:
+        Variables:
+          PRAJ_ENV: !Ref Env
+          PIPELINE_ARN: !Ref DocumentPipeline
+          PRAJ_INGEST_DEFAULT_KIND: !Ref IngestDefaultKind
+          PRAJ_INGEST_DEFAULT_SCHEMA_VERSION: !Ref IngestDefaultSchemaVersion
+          # Phase 9 (SEC-H4) — per-tenant SFN session tag; the lambda assumes
+          # this role with tenant_id as a session tag before start_execution.
+          PRAJ_SFN_EXECUTION_ROLE_ARN: !GetAtt SfnExecutionRole.Arn
+      Code:
+        ZipFile: |
+          # X13 — build a valid StagePayload before StartExecution. The SFN
+          # state machine expects the dispatcher's required scalars; the
+          # prior "dump SQS record as-is" shape failed the dispatcher's
+          # validator on arrival.
+          # Phase 9 (SEC-H4) — before start_execution, assume SfnExecutionRole
+          # with tenant_id as a transitive session tag; the resulting
+          # credentials are used for the SFN client so the execution runs
+          # under aws:PrincipalTag/tenant_id = <tenant_id>.
+          import boto3, hashlib, json, logging, os, re, uuid
+
+          logger = logging.getLogger()
+          logger.setLevel(logging.INFO)
+
+          # Lazy-build boto3 clients inside the
+          # handler instead of at module import. boto3.client("s3") +
+          # boto3.client("sts") at module-top adds ~400-800 ms of botocore
+          # loader cost to every Lambda INIT -- not acutely blocking for
+          # this SQS-triggered path (no API Gateway deadline), but the
+          # same anti-pattern caused the AppFunction 503 (see the earlier fix
+          # original design notes). Keep clients singleton-cached so warm
+          # invocations pay the cost once.
+          _s3 = None
+          _sts = None
+
+          def _get_s3():
+              global _s3
+              if _s3 is None:
+                  _s3 = boto3.client("s3")
+              return _s3
+
+          def _get_sts():
+              global _sts
+              if _sts is None:
+                  _sts = boto3.client("sts")
+              return _sts
+
+          PIPELINE_ARN = os.environ["PIPELINE_ARN"]
+          SFN_ROLE_ARN = os.environ["PRAJ_SFN_EXECUTION_ROLE_ARN"]
+          DEFAULT_KIND = os.environ.get("PRAJ_INGEST_DEFAULT_KIND", "invoice")
+          DEFAULT_SCHEMA_VERSION = os.environ.get(
+              "PRAJ_INGEST_DEFAULT_SCHEMA_VERSION", "1"
+          )
+
+          # FP-C1 — tenant_id must be a conservative, filesystem-safe token.
+          # Enforced before assume_role so a malicious prajai:tenant tag
+          # cannot inject metacharacters into IAM session names or session
+          # tags.
+          _TENANT_ID_RE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
+
+          def _resolve_tenant(bucket, key):
+              tagging = _get_s3().get_object_tagging(Bucket=bucket, Key=key)
+              for t in tagging.get("TagSet", []):
+                  if t["Key"] == "prajai:tenant":
+                      tid = t["Value"]
+                      if not _TENANT_ID_RE.fullmatch(tid):
+                          raise ValueError(
+                              "invalid tenant_id charset: {!r}".format(tid)
+                          )
+                      return tid
+              raise ValueError(
+                  "object {}/{} missing prajai:tenant tag".format(bucket, key)
+              )
+
+          def _resolve_file_hash(bucket, key):
+              head = _get_s3().head_object(Bucket=bucket, Key=key)
+              etag = head["ETag"].strip('"')
+              if "-" in etag:  # multipart upload; ETag is not sha256-compatible
+                  # Security-H — stream the body in 8 KiB chunks so a large
+                  # object does not pin all of Lambda's memory before hashing.
+                  obj = _get_s3().get_object(Bucket=bucket, Key=key)
+                  h = hashlib.sha256()
+                  for chunk in obj["Body"].iter_chunks(8192):
+                      h.update(chunk)
+                  return h.hexdigest()
+              return etag
+
+          # Every format Textract
+          # StartDocumentAnalysis accepts (JPEG, PNG, TIFF, PDF) goes to
+          # the async branch; the sync parsers are PDF-only.
+          _ASYNC_MIME = {
+              ".pdf": "application/pdf",
+              ".jpg": "image/jpeg",
+              ".jpeg": "image/jpeg",
+              ".png": "image/png",
+              ".tif": "image/tiff",
+              ".tiff": "image/tiff",
+          }
+
+          # Office, text and email formats are parsed
+          # natively by the stage Lambda (ParseSync), which re-checks the file
+          # content and rejects a mismatch. Unknown extensions also go sync
+          # (octet-stream) and are rejected there -> human review.
+          _SYNC_MIME = {
+              ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              ".doc": "application/msword",
+              ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+              ".xls": "application/vnd.ms-excel",
+              ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+              ".csv": "text/csv",
+              ".txt": "text/plain",
+              ".eml": "message/rfc822",
+              ".msg": "application/vnd.ms-outlook",
+              ".html": "text/html",
+              ".htm": "text/html",
+          }
+
+          def _route(key):
+              k = key.lower()
+              for table, is_async in ((_ASYNC_MIME, True), (_SYNC_MIME, False)):
+                  for ext, mime in table.items():
+                      if k.endswith(ext):
+                          return mime, is_async
+              return "application/octet-stream", False
+
+          def _mime_for(key):
+              return _route(key)[0]
+
+          def _resolve_async(key):
+              # shortcut: filename-based; upgrade when a page-count detector lands
+              return _route(key)[1]
+
+          def _tenant_tagged_sfn(tenant_id, document_id):
+              """Phase 9 — assume SfnExecutionRole with tenant_id session tag."""
+              session_name = "praj-{}-{}".format(tenant_id, document_id[:8])[:64]
+              resp = _get_sts().assume_role(
+                  RoleArn=SFN_ROLE_ARN,
+                  RoleSessionName=session_name,
+                  Tags=[{"Key": "tenant_id", "Value": tenant_id}],
+                  TransitiveTagKeys=["tenant_id"],
+              )
+              creds = resp["Credentials"]
+              return boto3.client(
+                  "stepfunctions",
+                  aws_access_key_id=creds["AccessKeyId"],
+                  aws_secret_access_key=creds["SecretAccessKey"],
+                  aws_session_token=creds["SessionToken"],
+              )
+
+          def handler(event, context):
+              processed = 0
+              for record in event.get("Records", []):
+                  body = record.get("body", {})
+                  if isinstance(body, str):
+                      body = json.loads(body)
+                  s3rec = body["Records"][0]["s3"] if "Records" in body else body
+                  bucket = s3rec["bucket"]["name"]
+                  key = s3rec["object"]["key"]
+                  # S3 notification
+                  # is Filter-scoped to uploads/ in CFN. If that filter ever
+                  # drifts or is disabled manually, THIS guard still refuses
+                  # to process the pipeline's own checkpoint / evidence
+                  # writes. Without it, a feedback loop ran in staging that
+                  # produced 51K queued messages before being detected.
+                  if not key.startswith("uploads/"):
+                      print("ingest: skipping non-uploads key " + key)
+                      continue
+                  tenant_id = None
+                  document_id = uuid.uuid4().hex
+                  try:
+                      tenant_id = _resolve_tenant(bucket, key)
+                      payload = {
+                          "document_id": document_id,
+                          "tenant_id": tenant_id,
+                          "schema_version": int(DEFAULT_SCHEMA_VERSION),
+                          "kind": DEFAULT_KIND,
+                          "attempt_no": 1,
+                          "recovery_attempted": [],
+                          "non_human_attempts": 0,
+                          "source_uri": "s3://{}/{}".format(bucket, key),
+                          "file_hash": _resolve_file_hash(bucket, key),
+                          "async_parse": _resolve_async(key),
+                          "mime_type": _mime_for(key),
+                          "cost_ledger_ref": "s3://{}/checkpoints/{}/{}/ledger.json".format(
+                              bucket, tenant_id, document_id
+                          ),
+                          "stage_result": {
+                              "status": "ok",
+                              "detail": "ingested",
+                              "needs_human": False,
+                          },
+                      }
+                      sfn = _tenant_tagged_sfn(tenant_id, document_id)
+                      sfn.start_execution(
+                          stateMachineArn=PIPELINE_ARN, input=json.dumps(payload)
+                      )
+                      processed += 1
+                  except Exception as exc:
+                      # IngestLambda-H — structured log + re-raise so SQS
+                      # redrive sees the failure; the IngestQueue's redrive
+                      # policy routes to IngestDLQ after maxReceiveCount=5.
+                      logger.error(json.dumps({
+                          "event": "ingest_failed",
+                          "tenant_id": tenant_id,
+                          "bucket": bucket,
+                          "key": key,
+                          "document_id": document_id,
+                          "error_type": type(exc).__name__,
+                      }))
+                      raise
+              return {"processed": processed}
+
+  IngestLambdaEventMapping:
+    Type: AWS::Lambda::EventSourceMapping
+    # AWS::Lambda::EventSourceMapping validates
+    # the function's inline SQS ReceiveMessage/DeleteMessage permissions
+    # at CREATE. !Ref IngestLambda orders the function but not the
+    # role's inline Policies attachment -- DependsOn: IngestLambdaRole
+    # forces the role (with Policies: inline) to commit first so the
+    # mapping does not fail intermittently with
+    # InvalidParameterValueException: role lacks ReceiveMessage.
+    DependsOn: IngestLambdaRole
+    Properties:
+      BatchSize: 1
+      EventSourceArn: !GetAtt IngestQueue.Arn
+      FunctionName: !Ref IngestLambda
+
+  # ---------- Aurora PostgreSQL + pgvector parameter group --------------
+  # All of these resources are gated on CreateDbCluster: when BringYourOwnDb
+  # is "true" (the default), the operator-owned RDS cluster is used and
+  # none of this section is provisioned.
+  AuroraParameterGroup:
+    Type: AWS::RDS::DBClusterParameterGroup
+    Condition: CreateDbCluster
+    Properties:
+      Description: !Sub "Praj ${Env} Aurora parameter group — pgvector + pg_stat_statements"
+      Family: aurora-postgresql16
+      Parameters:
+        shared_preload_libraries: "pg_stat_statements"
+        log_min_duration_statement: "1000"
+
+  AuroraSubnetGroup:
+    Type: AWS::RDS::DBSubnetGroup
+    Condition: CreateDbCluster
+    Properties:
+      DBSubnetGroupDescription: !Sub "Praj ${Env} Aurora subnet group"
+      SubnetIds: !Ref PrivateSubnetIds
+
+  AuroraSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Condition: CreateDbCluster
+    Properties:
+      GroupDescription: !Sub "Praj ${Env} Aurora security group"
+      VpcId: !Ref VpcId
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 5432
+          ToPort: 5432
+          SourceSecurityGroupId: !Ref LambdaSecurityGroup
+
+  AuroraCluster:
+    Type: AWS::RDS::DBCluster
+    Condition: CreateDbCluster
+    DeletionPolicy: Snapshot
+    UpdateReplacePolicy: Snapshot
+    Properties:
+      Engine: aurora-postgresql
+      # Keep in sync with the AWS "currently available" list; the CI cfn-lint
+      # version is pinned so this must be updated when the pin bumps.
+      EngineVersion: "17.4"
+      DatabaseName: praj
+      MasterUsername: !Sub "{{resolve:secretsmanager:${DbSecretArn}:SecretString:username}}"
+      MasterUserPassword: !Sub "{{resolve:secretsmanager:${DbSecretArn}:SecretString:password}}"
+      DBClusterParameterGroupName: !Ref AuroraParameterGroup
+      DBSubnetGroupName: !Ref AuroraSubnetGroup
+      VpcSecurityGroupIds:
+        - !GetAtt AuroraSecurityGroup.GroupId
+      StorageEncrypted: true
+      KmsKeyId: !GetAtt TenantKmsKey.Arn
+      BackupRetentionPeriod: 35
+      DeletionProtection: true
+      EnableCloudwatchLogsExports:
+        - postgresql
+      ServerlessV2ScalingConfiguration:
+        MinCapacity: !Ref AuroraMinCapacity
+        MaxCapacity: !Ref AuroraMaxCapacity
+      EnableIAMDatabaseAuthentication: true
+
+  AuroraPrimaryInstance:
+    Type: AWS::RDS::DBInstance
+    Condition: CreateDbCluster
+    Properties:
+      DBClusterIdentifier: !Ref AuroraCluster
+      DBInstanceClass: db.serverless
+      Engine: aurora-postgresql
+
+  # ---------- Dedicated secrets: JWT signing key + migrate auth token ----
+  # Split from the DB secret: write access to the DB secret alone must not
+  # grant the ability to forge JWTs or to run `alembic upgrade head`.
+  JwtSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub "praj-${Env}-jwt-secret"
+      Description: HS256 signing key for the local-jwt stub / Cognito fallback.
+      GenerateSecretString:
+        SecretStringTemplate: '{"jwt_secret":""}'
+        GenerateStringKey: jwt_secret
+        PasswordLength: 64
+        ExcludePunctuation: true
+      Tags:
+        - Key: prajai:env
+          Value: !Ref Env
+
+  MigrateTokenSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub "praj-${Env}-migrate-token"
+      Description: Shared secret the operator presents in the migrate payload.
+      GenerateSecretString:
+        SecretStringTemplate: '{"migrate_token":""}'
+        GenerateStringKey: migrate_token
+        PasswordLength: 48
+        ExcludePunctuation: true
+      Tags:
+        - Key: prajai:env
+          Value: !Ref Env
+
+  # ---------- Lambda (container image) + API Gateway app plane ----------
+  AppLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/praj-${Env}-app"
+      RetentionInDays: 30
+      KmsKeyId: !GetAtt TenantKmsKey.Arn
+
+  # K1 compliance-gap alarm. The earlier fix
+  # mitigation at praj/workflow/stage_deps.py emits a
+  # `k1_compliance_gap` WARNING whenever the export_evidence stage
+  # runs in Lambda with no KMS signer key. This filter + alarm turn
+  # that log signal into a paged incident so a misconfigured deploy
+  # (missing PRAJ_KMS_SIGNER_KEY_ARN, stack drift, parameter rollback)
+  # cannot silently produce unsigned evidence packs.
+  K1ComplianceGapMetricFilter:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref AppLogGroup
+      FilterPattern: "k1_compliance_gap"
+      MetricTransformations:
+        - MetricName: !Sub "praj-${Env}-k1-compliance-gap"
+          MetricNamespace: "Praj/Pipeline"
+          MetricValue: "1"
+          DefaultValue: 0
+          Unit: Count
+
+  K1ComplianceGapAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub "praj-${Env}-k1-compliance-gap"
+      AlarmDescription: >
+        K1 evidence-integrity compliance gap: the export_evidence
+        stage ran in Lambda with no KMS signer key configured.
+        Signed-evidence contract is NOT being enforced on affected
+        documents. Check PRAJ_KMS_SIGNER_KEY_ARN on AppFunction env
+        and re-deploy; replay affected documents from DLQ once fixed.
+      Namespace: "Praj/Pipeline"
+      MetricName: !Sub "praj-${Env}-k1-compliance-gap"
+      Statistic: Sum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertTopic
+
+  LambdaSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: !Sub "Praj ${Env} Lambda SG - egress 443 only"
+      VpcId: !Ref VpcId
+      SecurityGroupEgress:
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIp: 0.0.0.0/0
+          Description: HTTPS egress to AWS service endpoints / Bedrock / public mirrors
+        - IpProtocol: tcp
+          FromPort: !Ref ExistingDbPort
+          ToPort: !Ref ExistingDbPort
+          CidrIp: 0.0.0.0/0
+          Description: Postgres egress to private RDS (SG-to-SG filter is enforced on the DB side)
+
+  LambdaExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaVPCAccessExecutionRole
+      Policies:
+        - PolicyName: app-lambda-inline
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              # Secrets — DB + the dedicated jwt_secret + migrate token.
+              # Split so write access to the DB secret alone cannot forge
+              # JWTs or run migrations.
+              - Effect: Allow
+                Action:
+                  - secretsmanager:GetSecretValue
+                # M-2 (2026-11-30): intentionally does NOT include
+                # MigrateDbSecretArn. Runtime Lambda cannot GetSecretValue
+                # on the praj_migrator secret -- migrate action receives
+                # decoded credentials inline via the invoke event (see
+                # deploy.ps1 Invoke-Migrations + praj/lambda_handler.py
+                # migrate branch). Zero code path in the runtime context
+                # can reach migration credentials.
+                Resource:
+                  - !If [CreateDbCluster, !Ref DbSecretArn, !Ref ExistingDbSecretArn]
+                  - !Ref JwtSecret
+                  - !Ref MigrateTokenSecret
+              # S3 bucket listing (no object-tag condition because
+              # s3:ExistingObjectTag is not populated in the ListBucket
+              # request context). Bucket+prefix scoping already isolates.
+              # Added checkpoints/* so S3 returns
+              # NoSuchKey (not AccessDenied) when S3LedgerStore.load
+              # tries to GET the cost-ledger key on the first stage
+              # invocation (before any stage has written one). Without
+              # ListBucket on the prefix, S3 refuses to leak key
+              # existence and masks the NoSuchKey as AccessDenied --
+              # S3LedgerStore.load already handles NoSuchKey (returns []
+              # at ledger_store.py:73-75) but has no safe handling for
+              # AccessDenied. Checkpoints themselves never hit this
+              # because the pipeline always PUTs before GETs; the ledger
+              # uniquely GETs on the first stage with no prior write.
+              - Effect: Allow
+                Action:
+                  - s3:ListBucket
+                Resource:
+                  - !GetAtt IngestBucket.Arn
+                  - !GetAtt EvidenceBucket.Arn
+                Condition:
+                  StringLike:
+                    "s3:prefix":
+                      - "raw/*"
+                      - "evidence/*"
+                      - "checkpoints/*"
+              # Tenant-conditional S3/Bedrock/
+              # Textract/Comprehend/KMS-Sign perms moved OUT of this role
+              # into AppStageExecutionRole, which this role assumes with
+              # a tenant_id session tag per stage invoke. The move
+              # realigns IAM with the multi-tenant architecture (Lambda's
+              # own execution context has no session tag; AssumeRole
+              # populates aws:PrincipalTag/tenant_id so the tag-conditional
+              # checks in AppStageExecutionRole can actually fire). Keep
+              # here: secrets bootstrap, LogGroup write, control-plane
+              # states:StartExecution, CloudWatch metrics, the new
+              # AssumeRole/TagSession on AppStageExecutionRole, and
+              # iam:PassRole on TextractPublishRole (Textract assumes
+              # that role when the Lambda calls start_document_analysis
+              # with a NotificationChannel). SFN callback actions
+              # (states:SendTaskSuccess/Failure) are rewritten to
+              # Resource: "*" per AWS docs -- task-token actions do NOT
+              # support resource-level permissions, so a state-machine
+              # ARN there caused AccessDenied in the reviewer-callback
+              # path.
+              - Effect: Allow
+                Action:
+                  - sts:AssumeRole
+                  - sts:TagSession
+                # Literal ARN avoids the CFN circular dep between
+                # LambdaExecutionRole and AppStageExecutionRole (same
+                # technique as the SfnExecutionRole trust).
+                Resource: !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/praj-${Env}-app-stage-execution"
+                Condition:
+                  ForAllValues:StringEquals:
+                    sts:TagKeys: ["tenant_id"]
+                  StringLike:
+                    aws:RequestTag/tenant_id: "*"
+              # iam:PassRole on TextractPublishRole: Textract assumes
+              # the publish role to post async-parse completion events
+              # to SNS. Without this grant on the caller role, the
+              # start_document_analysis call fails with
+              # "User is not authorized to perform: iam:PassRole".
+              - Effect: Allow
+                Action: iam:PassRole
+                Resource: !GetAtt TextractPublishRole.Arn
+                Condition:
+                  StringEquals:
+                    "iam:PassedToService": "textract.amazonaws.com"
+              - Effect: Allow
+                Action:
+                  - cloudwatch:PutMetricData
+                Resource: "*"
+                Condition:
+                  StringEquals:
+                    "cloudwatch:namespace": "Praj/Pipeline"
+              # CloudWatch Logs — Lambda writes its own stream here.
+              - Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !GetAtt AppLogGroup.Arn
+              # Step Functions — the FastAPI app starts executions on upload.
+              # FP-C3 — reference the state machine by its computed ARN,
+              # not !Ref DocumentPipeline, to avoid the CFN circular
+              # dependency AppFunction -> DocumentPipeline ->
+              # AppFunctionStageAlias -> AppFunction introduced when the
+              # ASL gained DefinitionSubstitutions for the stage alias.
+              - Effect: Allow
+                Action:
+                  - states:StartExecution
+                Resource: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:praj-${Env}-document-pipeline"
+              # SendTaskSuccess/Failure/Heartbeat
+              # per the AWS IAM reference do NOT support resource-level
+              # permissions (they operate on opaque task tokens, not on
+              # state-machine ARNs). Prior scope to a state-machine ARN
+              # caused AccessDenied in the reviewer-callback path.
+              - Effect: Allow
+                Action:
+                  - states:SendTaskSuccess
+                  - states:SendTaskFailure
+                  - states:SendTaskHeartbeat
+                Resource: "*"
+
+  # AppStageExecutionRole -- the tenant-scoped
+  # execution role the AppFunction assumes per stage invoke. The
+  # AppFunction's own role (LambdaExecutionRole) has no tenant tag because
+  # SFN invokes Lambda via lambda:invoke (not sts:AssumeRole with a tag),
+  # so aws:PrincipalTag/tenant_id is always empty on that role's session.
+  # This new role is entered via sts:AssumeRole with a tenant_id session
+  # tag, which populates PrincipalTag correctly for every tenant-
+  # conditional permission below. The trust policy restricts the caller
+  # principal (LambdaExecutionRole) AND requires the session tag; without
+  # both, AssumeRole is denied. The stage_deps builder (code side) is
+  # responsible for setting the tag to payload["tenant_id"] -- same
+  # tenant that IngestLambda derived from the S3 object tag
+  # prajai:tenant at the ingest trust-boundary.
+  AppStageExecutionRole:
+    Type: AWS::IAM::Role
+    # Explicit `DependsOn:
+    # LambdaExecutionRole` was removed per cfn-lint W3005. The trust
+    # policy below uses `!GetAtt LambdaExecutionRole.Arn`, which CFN
+    # treats as an implicit dependency -- LambdaExecutionRole is
+    # created first regardless. The explicit DependsOn was redundant.
+    Properties:
+      RoleName: !Sub "praj-${Env}-app-stage-execution"
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: TrustAppLambdaWithTenantTag
+            Effect: Allow
+            Principal:
+              AWS: !GetAtt LambdaExecutionRole.Arn
+            Action:
+              - sts:AssumeRole
+              - sts:TagSession
+            # FP-C1 parity: only permit session-tag requests that carry
+            # exactly tenant_id (nothing else) and non-empty value.
+            Condition:
+              ForAllValues:StringEquals:
+                sts:TagKeys: ["tenant_id"]
+              StringLike:
+                aws:RequestTag/tenant_id: "*"
+      Policies:
+        - PolicyName: app-stage-execution-inline
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              # Tenant-tagged S3 reads. ListBucket is prefix-scoped so
+              # cross-prefix enumeration is refused; the tenant match is
+              # on the object tag for the GET path.
+              - Sid: S3ListBucketPrefixScoped
+                Effect: Allow
+                Action: s3:ListBucket
+                Resource:
+                  - !GetAtt IngestBucket.Arn
+                  - !GetAtt EvidenceBucket.Arn
+                Condition:
+                  StringLike:
+                    "s3:prefix":
+                      - "raw/*"
+                      - "evidence/*"
+                      - "checkpoints/*"
+              - Sid: S3ReadTenantTagged
+                Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:GetObjectTagging
+                Resource:
+                  - !Sub "${IngestBucket.Arn}/*"
+                  - !Sub "${EvidenceBucket.Arn}/*"
+                Condition:
+                  StringEquals:
+                    "s3:ExistingObjectTag/prajai:tenant": "${aws:PrincipalTag/tenant_id}"
+              # Tenant-tagged S3 writes. RequestObjectTag check prevents
+              # writing objects tagged for a different tenant.
+              - Sid: S3WriteRequireTenantTag
+                Effect: Allow
+                Action:
+                  - s3:PutObject
+                  - s3:PutObjectTagging
+                Resource:
+                  - !Sub "${IngestBucket.Arn}/*"
+                  - !Sub "${EvidenceBucket.Arn}/*"
+                Condition:
+                  StringEquals:
+                    "s3:RequestObjectTag/prajai:tenant": "${aws:PrincipalTag/tenant_id}"
+              # Bedrock Converse / InvokeModel
+              # on a tenant-scoped APPLICATION inference profile, with
+              # defence-in-depth on the underlying resources the profile
+              # fans out to. Three isolation axes:
+              #
+              #   (a) The application inference profile itself is tagged
+              #       prajai:tenant=<tenant> by the tenant-provisioning
+              #       runbook. StringEquals on aws:ResourceTag /
+              #       prajai:tenant vs. aws:PrincipalTag/tenant_id is
+              #       the tenant gate.
+              #
+              #   (b) When Bedrock routes the Converse call through the
+              #       app profile to a system cross-region inference
+              #       profile or a regional foundation model, the
+              #       bedrock:InferenceProfileArn condition key on the
+              #       underlying grant pins the call to an app profile
+              #       owned by this stack account -- a direct
+              #       foundation-model invocation (bypassing the app
+              #       profile) is rejected because the condition does
+              #       not evaluate.
+              #
+              #   (c) BedrockExtractor._resolve_model_id's H3 allowlist
+              #       is the in-handler defence-in-depth.
+              #
+              # Previously, the single BedrockInvokeTenantScoped
+              # statement covered inference-profile/* only (not
+              # application-inference-profile/*) and only
+              # bedrock:InvokeModel (our extractor calls converse()).
+              # Both gaps closed below.
+              # Bedrock:Converse is NOT a valid
+              # IAM action -- the Bedrock Converse API is authorised
+              # under bedrock:InvokeModel. An earlier fix added it in
+              # error; removed here. Our extractor's converse() call
+              # at praj/engines/bedrock_extractor.py:197-212 runs
+              # under the InvokeModel grant unchanged.
+              - Sid: BedrockInvokeTenantAppProfile
+                Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:application-inference-profile/*"
+                Condition:
+                  StringEquals:
+                    "aws:ResourceTag/prajai:tenant": "${aws:PrincipalTag/tenant_id}"
+              - Sid: BedrockInvokeUnderlyingModelsViaAppProfile
+                Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource:
+                  # System cross-region inference profiles (e.g. "us.*").
+                  - !Sub "arn:${AWS::Partition}:bedrock:*:*:inference-profile/*"
+                  # Foundation models the system / app profile fans out
+                  # to (account segment empty per AWS ARN format).
+                  - !Sub "arn:${AWS::Partition}:bedrock:*::foundation-model/*"
+                Condition:
+                  # The call must route through an application inference
+                  # profile owned by this stack account. The stack-local
+                  # app profile is the only path that satisfies statement
+                  # BedrockInvokeTenantAppProfile above, so this
+                  # condition transitively ties underlying-model calls
+                  # to the tenant tag without duplicating the tag check.
+                  StringLike:
+                    "bedrock:InferenceProfileArn":
+                      !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:application-inference-profile/*"
+              # Converse() calls that pass
+              # guardrailConfig (PRAJ_BEDROCK_GUARDRAIL_ID set) are also
+              # authorised against the guardrail via bedrock:ApplyGuardrail.
+              # Pre-fix only infra/iam/fargate-task.json granted it, so the
+              # extract and classify stages would be denied once a guardrail
+              # id is configured.
+              - Sid: BedrockApplyGuardrail
+                Effect: Allow
+                Action: bedrock:ApplyGuardrail
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:guardrail/*"
+              # KMS sign/verify on the evidence signing key (tagged
+              # prajai:purpose=evidence-sign). Tenant tag enforced by
+              # the key's own resource policy; this is the caller grant.
+              - Sid: KmsSignEvidencePack
+                Effect: Allow
+                Action:
+                  - kms:Sign
+                  - kms:GetPublicKey
+                Resource: !GetAtt TenantSigningKey.Arn
+              # KMS symmetric decrypt + data-key generate for S3 SSE
+              # and secret decryption during cold-start hydration.
+              - Sid: KmsDataKey
+                Effect: Allow
+                Action:
+                  - kms:Decrypt
+                  - kms:GenerateDataKey
+                Resource: !GetAtt TenantKmsKey.Arn
+              # Textract async parse. No resource-level perms per
+              # AWS IAM reference; tenant isolation via the in-handler
+              # ensure_tenant_match + the session_tag on this role.
+              - Sid: TextractAsyncParse
+                Effect: Allow
+                Action:
+                  - textract:StartDocumentAnalysis
+                  - textract:GetDocumentAnalysis
+                Resource: "*"
+              # Comprehend PII detection; similarly resource-level perms
+              # unsupported by the API.
+              - Sid: ComprehendDetectPii
+                Effect: Allow
+                Action: comprehend:DetectPiiEntities
+                Resource: "*"
+
+  AppFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub "praj-${Env}-app"
+      PackageType: Image
+      Architectures: [arm64]
+      Role: !GetAtt LambdaExecutionRole.Arn
+      Code:
+        ImageUri: !Ref ImageUri
+      # 300s to cover alembic cold-start + first-connection latency on a
+      # fresh RDS cluster. Lambda bills only during invocation; idle cost
+      # is zero. See README.md Lambda-timeout callout.
+      Timeout: 300
+      MemorySize: 1024
+      EphemeralStorage:
+        Size: 1024
+      TracingConfig:
+        Mode: Active
+      VpcConfig:
+        SecurityGroupIds:
+          - !GetAtt LambdaSecurityGroup.GroupId
+        SubnetIds: !Ref PrivateSubnetIds
+      Environment:
+        # Lambda does NOT auto-resolve Secrets Manager references at invoke
+        # time — the ARNs below are read by praj.config at cold start, which
+        # fetches the SecretString via boto3 and parses db_url + jwt_secret.
+        Variables:
+          PRAJ_ENV: !Ref Env
+          PRAJ_SERVICE_NAME: praj-document-intelligence
+          PRAJ_BEDROCK_GUARDRAIL_ID: !Ref BedrockGuardrailId
+          PRAJ_DB_SECRET_ARN: !If
+            - CreateDbCluster
+            - !Ref DbSecretArn
+            - !Ref ExistingDbSecretArn
+          PRAJ_JWT_SECRET_ARN: !Ref JwtSecret
+          PRAJ_MIGRATE_TOKEN_ARN: !Ref MigrateTokenSecret
+          PRAJ_DB_HOST: !If
+            - CreateDbCluster
+            - !GetAtt AuroraCluster.Endpoint.Address
+            - !Ref ExistingDbClusterEndpoint
+          PRAJ_DB_PORT: !If [CreateDbCluster, "5432", !Ref ExistingDbPort]
+          PRAJ_DB_NAME: !If [CreateDbCluster, "praj", !Ref ExistingDbName]
+          PRAJ_STATE_MACHINE_ARN: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:praj-${Env}-document-pipeline"
+          # X9 / X14 — parse stage's async branch reads these from env.
+          PRAJ_TEXTRACT_TOPIC_ARN: !Ref TextractCompletionTopic
+          PRAJ_TEXTRACT_ROLE_ARN: !GetAtt TextractPublishRole.Arn
+          PRAJ_INGEST_BUCKET: !Ref IngestBucket
+          # Export_evidence stage reads the
+          # signing key ARN from this env to construct a KmsSigner.
+          # Pre-this the stage wrote unsigned evidence packs -- K1
+          # evidence-integrity contract was dead on prod.
+          PRAJ_KMS_SIGNER_KEY_ARN: !GetAtt TenantSigningKey.Arn
+          # Stage_deps.build_deps assumes this
+          # role with the payload's tenant_id as a session tag, then
+          # uses the assumed-role credentials for every tenant-
+          # conditional boto3 client (S3, Bedrock, Textract, KMS Sign,
+          # Comprehend). The ARN is literal (!Sub with the fixed role
+          # name) to avoid a CFN dependency cycle between the two roles.
+          PRAJ_STAGE_ROLE_ARN: !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/praj-${Env}-app-stage-execution"
+          # Spend-cap tunables surfaced as
+          # CFN parameters so operators can adjust without a template
+          # deploy. Defaults mirror praj/config.py (50c per-doc,
+          # 20c per extract call). The extract stage reads the per-doc
+          # cap at D2 pre-flight; the max_extract_call_cost_cents is
+          # the pre-flight estimate against the cap.
+          PRAJ_PER_DOC_SPEND_CAP_CENTS: !Ref PerDocSpendCapCents
+          PRAJ_MAX_EXTRACT_CALL_COST_CENTS: !Ref MaxExtractCallCostCents
+          # Bedrock model id wired from the CFN
+          # parameter above. Lambda reads this at praj/config.py:233 and
+          # the extract/recover stages propagate it to Converse calls via
+          # BedrockExtractor._resolve_model_id.
+          PRAJ_BEDROCK_MODEL_ID: !Ref BedrockModelId
+          # Durable tenant-to-inference-profile
+          # map, consumed by praj/config.py:258 (_get_json) and
+          # praj/engines/bedrock_extractor.py:314 (_resolve_model_id's
+          # H3 allowlist). CFN parameter TenantInferenceProfiles above.
+          PRAJ_TENANT_INFERENCE_PROFILES: !Ref TenantInferenceProfiles
+      LoggingConfig:
+        LogFormat: JSON
+        LogGroup: !Ref AppLogGroup
+      Tags:
+        - Key: prajai:tenant
+          Value: !Ref TenantId
+        - Key: prajai:env
+          Value: !Ref Env
+
+  # NOTE: this template DOES NOT publish lambda versions. `deploy.ps1
+  # Invoke-Apply` is the single source of truth for publishing and for
+  # moving the `live` alias forward. The alias here points at $LATEST so
+  # the stack can CREATE successfully on first-time apply; deploy.ps1
+  # then moves it to the real published version every apply. On
+  # subsequent stack UPDATEs CFN will reset the alias back to $LATEST —
+  # which is fine because deploy.ps1 is invoked AFTER the CFN apply in
+  # the same Invoke-Apply flow and re-flips it to the just-published
+  # version. Operator MUST run deploy.ps1 (not just `aws cloudformation
+  # deploy`) to keep the alias aligned with the pushed image.
+  AppFunctionAlias:
+    Type: AWS::Lambda::Alias
+    Properties:
+      FunctionName: !Ref AppFunction
+      FunctionVersion: $LATEST
+      Name: live
+
+  # Step Functions targets this alias, NOT :live. IAM (step-functions.json)
+  # explicitly Denies :live so SFN cannot hit user-facing API traffic
+  # (H4). deploy.ps1 Invoke-Apply publishes it alongside :live on every
+  # apply; CFN resets it back to $LATEST on stack updates, same as :live.
+  AppFunctionStageAlias:
+    Type: AWS::Lambda::Alias
+    Properties:
+      FunctionName: !Ref AppFunction
+      FunctionVersion: $LATEST
+      Name: stage
+
+  # ---------- API Gateway HTTP API in front of the Lambda ---------------
+  HttpApi:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: !Sub "praj-${Env}"
+      ProtocolType: HTTP
+      Description: Praj Document Intelligence HTTP API (Lambda-backed)
+
+  HttpApiAuthorizer:
+    Type: AWS::ApiGatewayV2::Authorizer
+    Properties:
+      ApiId: !Ref HttpApi
+      Name: cognito-jwt
+      AuthorizerType: JWT
+      IdentitySource:
+        - "$request.header.Authorization"
+      JwtConfiguration:
+        Issuer: !Sub "https://cognito-idp.${AWS::Region}.amazonaws.com/${CognitoUserPool}"
+        Audience:
+          - !Ref CognitoUserPoolClient
+
+  HttpApiIntegration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref HttpApi
+      IntegrationType: AWS_PROXY
+      IntegrationUri: !Ref AppFunctionAlias
+      PayloadFormatVersion: "2.0"
+
+  # Default route — all paths flow through the FastAPI router behind Mangum.
+  # Every route except /health inherits the JWT authorizer.
+  HttpApiDefaultRoute:
+    Type: AWS::ApiGatewayV2::Route
+    # HTTP API routes activate immediately once
+    # the stage is deployed. DependsOn: AppFunctionInvokePermission
+    # prevents the first invocation after stack-create from 500ing on a
+    # missing lambda:InvokeFunction permission while the Permission
+    # resource is still propagating.
+    DependsOn: AppFunctionInvokePermission
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: "$default"
+      AuthorizationType: JWT
+      AuthorizerId: !Ref HttpApiAuthorizer
+      Target: !Sub "integrations/${HttpApiIntegration}"
+
+  # Explicit public /health route (no auth). The Mangum handler downstream
+  # returns {"status":"ok"} — used by the smoke test.
+  HttpApiHealthRoute:
+    Type: AWS::ApiGatewayV2::Route
+    DependsOn: AppFunctionInvokePermission  # DeployH-8c (same reason as DefaultRoute above)
+    Properties:
+      ApiId: !Ref HttpApi
+      RouteKey: "GET /health"
+      AuthorizationType: NONE
+      Target: !Sub "integrations/${HttpApiIntegration}"
+
+  HttpApiStage:
+    Type: AWS::ApiGatewayV2::Stage
+    Properties:
+      ApiId: !Ref HttpApi
+      StageName: "$default"
+      AutoDeploy: true
+      AccessLogSettings:
+        DestinationArn: !GetAtt AppLogGroup.Arn
+        Format: '{"t":"$context.requestTime","id":"$context.requestId","ip":"$context.identity.sourceIp","m":"$context.httpMethod","p":"$context.path","s":$context.status,"ms":$context.responseLatency,"ua":"$context.identity.userAgent"}'
+
+  AppFunctionInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref AppFunctionAlias
+      Action: lambda:InvokeFunction
+      Principal: apigateway.amazonaws.com
+      # HTTP API execute-api ARN is
+      # <api-id>/<stage>/<METHOD>/<path>. The prior pattern
+      # "/*/$default/*" set STAGE=* and METHOD=$default -- real
+      # invocations carry METHOD=GET/POST/etc., so every request would
+      # 403. Corrected to "/$default/*/*": stage=$default (only stage),
+      # METHOD=* (any), path=* (any). Still scoped to the $default
+      # stage so it remains minimum-privilege.
+      SourceArn: !Sub "arn:aws:execute-api:${AWS::Region}:${AWS::AccountId}:${HttpApi}/$default/*/*"
+
+  # ---------- VPC endpoints (gated) ------------------------------------
+  # Lambda-in-VPC still needs these for egress without NAT. Lambda service
+  # pulls container images via its own plane (no customer-side ECR endpoint
+  # required), so this set is narrower than the EC2 variant: 4 interface
+  # endpoints (secretsmanager, kms, logs, bedrock-runtime) + the free S3
+  # gateway. Operator sets CreateVpcEndpoints=false if the landing zone
+  # already ships org-wide endpoints.
+  InterfaceEndpointSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Condition: CreateVpcEndpoints
+    Properties:
+      GroupDescription: !Sub "Praj ${Env} VPC interface-endpoint SG - 443 from Lambda only"
+      VpcId: !Ref VpcId
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          SourceSecurityGroupId: !Ref LambdaSecurityGroup
+          Description: HTTPS from the Lambda SG to AWS-service interface endpoints.
+
+  VpcEndpointS3:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.s3"
+      VpcEndpointType: Gateway
+      # Gateway endpoints attach to route tables, not subnets. The route
+      # table lookup is the operator's responsibility for a BYO VPC; they
+      # pass the right subnets in PrivateSubnetIds so the main route table
+      # for those subnets receives the prefix list.
+      RouteTableIds: []
+
+  VpcEndpointSecretsManager:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.secretsmanager"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  VpcEndpointKms:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.kms"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  VpcEndpointLogs:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.logs"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  VpcEndpointBedrockRuntime:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.bedrock-runtime"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  # NAT-free architecture requires interface
+  # endpoints for every AWS API the AppFunction / IngestLambda / SFN
+  # call paths reach. Pre-this, Textract / STS / Step Functions /
+  # CloudWatch metrics / Comprehend calls would attempt egress through
+  # a NAT gateway that the approved architecture does not provision.
+  # Each endpoint sits in the same InterfaceEndpointSecurityGroup
+  # (HTTPS from the Lambda SG only) as the existing endpoints.
+
+  VpcEndpointTextract:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.textract"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  VpcEndpointStates:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.states"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  VpcEndpointSts:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.sts"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  VpcEndpointMonitoring:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      # CloudWatch metrics (PutMetricData) use the `monitoring` service name.
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.monitoring"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  VpcEndpointComprehend:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: CreateVpcEndpoints
+    Properties:
+      VpcId: !Ref VpcId
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.comprehend"
+      VpcEndpointType: Interface
+      PrivateDnsEnabled: true
+      SubnetIds: !Ref PrivateSubnetIds
+      SecurityGroupIds:
+        - !GetAtt InterfaceEndpointSecurityGroup.GroupId
+
+  # ---------- Cognito user pool ---------------------------------------
+  CognitoUserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: !Sub "praj-${Env}"
+      AdminCreateUserConfig:
+        AllowAdminCreateUserOnly: true
+      AutoVerifiedAttributes: [email]
+      MfaConfiguration: "ON"
+      EnabledMfas: [SOFTWARE_TOKEN_MFA]
+      Policies:
+        PasswordPolicy:
+          MinimumLength: 14
+          RequireLowercase: true
+          RequireNumbers: true
+          RequireSymbols: true
+          RequireUppercase: true
+          TemporaryPasswordValidityDays: 1
+      UserPoolAddOns:
+        AdvancedSecurityMode: ENFORCED
+      Schema:
+        - Name: tenant_id
+          AttributeDataType: String
+          Mutable: true
+          Required: false
+        - Name: role
+          AttributeDataType: String
+          Mutable: true
+          Required: false
+
+  CognitoUserPoolClient:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      ClientName: !Sub "praj-${Env}-web"
+      UserPoolId: !Ref CognitoUserPool
+      GenerateSecret: false
+      ExplicitAuthFlows:
+        - ALLOW_USER_SRP_AUTH
+        - ALLOW_REFRESH_TOKEN_AUTH
+      PreventUserExistenceErrors: ENABLED
+      AccessTokenValidity: 60
+      IdTokenValidity: 60
+      RefreshTokenValidity: 30
+      TokenValidityUnits:
+        AccessToken: minutes
+        IdToken: minutes
+        RefreshToken: days
+      EnableTokenRevocation: true
+
+  # ---------- Step Functions --------------------------------------------
+  DocumentPipelineLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/stepfunctions/praj-${Env}"
+      RetentionInDays: 30
+      KmsKeyId: !GetAtt TenantKmsKey.Arn
+
+  # Phase 9 (SEC-H4) — SfnExecutionRole is the single execution role the
+  # state machine runs under. Trust allows BOTH the SFN service itself and
+  # the IngestLambda role to assume it with sts:TagSession, so each
+  # execution carries aws:PrincipalTag/tenant_id = <tenant> (transitive).
+  # The S3 tag-match conditions in infra/iam/step-functions.json then
+  # resolve against a real principal tag rather than an empty one.
+  SfnExecutionRole:
+    Type: AWS::IAM::Role
+    # The AssumeRolePolicyDocument below
+    # references praj-${Env}-ingest-lambda by LITERAL ARN (via !Sub,
+    # not !Ref/!GetAtt). The hardcoded form is intentional -- it
+    # breaks the mutual IAM reference that would otherwise be a true
+    # CFN circular dependency (IngestLambdaRole's inline policy at
+    # line ~488 grants sts:AssumeRole on this role; if both sides
+    # used !GetAtt, CFN would reject the template at parse time).
+    # But because the reference is a string, CFN does NOT infer a
+    # creation-order dependency and provisions both roles in
+    # parallel; IAM's CreateRole for SfnExecutionRole then validates
+    # the trust Principal before IngestLambdaRole is visible in the
+    # IAM data plane and raises:
+    #   Invalid principal in policy: "arn:aws:iam::<acct>:role/praj-staging-ingest-lambda"
+    # Explicit DependsOn restores the ordering without re-introducing
+    # the circular dep: CFN creates IngestLambdaRole first (whose own
+    # trust is the pure Service: lambda.amazonaws.com), then
+    # SfnExecutionRole whose trust can resolve the already-propagated
+    # IngestLambdaRole ARN.
+    DependsOn: IngestLambdaRole
+    Properties:
+      RoleName: !Sub "praj-${Env}-sfn-execution"
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: TrustStatesService
+            Effect: Allow
+            Principal:
+              Service: states.amazonaws.com
+            Action: sts:AssumeRole
+          - Sid: TrustIngestLambdaWithTenantTag
+            Effect: Allow
+            Principal:
+              AWS: !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/praj-${Env}-ingest-lambda"
+            Action:
+              - sts:AssumeRole
+              - sts:TagSession
+            # FP-C1 — trust-boundary enforcement that the session tag is
+            # (a) exactly the tenant_id key and nothing else, (b) non-empty.
+            # Together these prevent a forged tag with an unsupported key
+            # (e.g. admin) or an empty tenant_id from flowing to the SFN
+            # execution.
+            Condition:
+              ForAllValues:StringEquals:
+                sts:TagKeys: ["tenant_id"]
+              StringLike:
+                aws:RequestTag/tenant_id: "*"
+      Policies:
+        # FP-C2 — the complete step-functions.json policy inlined. Keep
+        # infra/iam/step-functions.json in sync; it is the authoritative
+        # reference for operator audits.
+        - PolicyName: document-pipeline-inline
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: InvokeStageAlias
+                Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !Sub "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:praj-${Env}-app:stage"
+              - Sid: DenyLiveAliasH4
+                Effect: Deny
+                Action: lambda:InvokeFunction
+                Resource: !Sub "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:praj-${Env}-app:live"
+              - Sid: ReadCheckpointsTenantScopedC9
+                Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:GetObjectTagging
+                Resource: !Sub "${IngestBucket.Arn}/checkpoints/*"
+                Condition:
+                  StringEquals:
+                    "s3:ExistingObjectTag/prajai:tenant": "${aws:PrincipalTag/tenant_id}"
+              - Sid: WriteCheckpoints
+                Effect: Allow
+                Action:
+                  - s3:PutObject
+                  - s3:PutObjectTagging
+                Resource: !Sub "${IngestBucket.Arn}/checkpoints/*"
+                Condition:
+                  StringEquals:
+                    "s3:RequestObjectTag/prajai:tenant": "${aws:PrincipalTag/tenant_id}"
+              # IngestLambda assumes this role and
+              # then calls states:StartExecution under the assumed credentials.
+              # The grant on IngestLambdaRole (line ~476) is inert for that
+              # call -- the active role is SfnExecutionRole, so the permission
+              # must live here. Same literal-ARN pattern as line ~1380 to
+              # avoid the SfnExecutionRole <-> DocumentPipeline CFN cycle.
+              - Sid: StartSelfExecutionDeployH18
+                Effect: Allow
+                Action: states:StartExecution
+                Resource: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:praj-${Env}-document-pipeline"
+              - Sid: SendTaskResult
+                Effect: Allow
+                Action:
+                  - states:SendTaskSuccess
+                  - states:SendTaskFailure
+                  - states:SendTaskHeartbeat
+                Resource: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:praj-${Env}-document-pipeline"
+              - Sid: CloudWatchLogs
+                Effect: Allow
+                Action:
+                  - logs:CreateLogDelivery
+                  - logs:GetLogDelivery
+                  - logs:UpdateLogDelivery
+                  - logs:DeleteLogDelivery
+                  - logs:ListLogDeliveries
+                  - logs:PutResourcePolicy
+                  - logs:DescribeResourcePolicies
+                  - logs:DescribeLogGroups
+                  - logs:PutLogEvents
+                Resource: "*"
+              - Sid: XRayTracing
+                Effect: Allow
+                Action:
+                  - xray:PutTraceSegments
+                  - xray:PutTelemetryRecords
+                  - xray:GetSamplingRules
+                  - xray:GetSamplingTargets
+                Resource: "*"
+              - Sid: AlertOnFailure
+                Effect: Allow
+                Action: sns:Publish
+                Resource: !Ref AlertTopic
+
+  DocumentPipeline:
+    Type: AWS::StepFunctions::StateMachine
+    Properties:
+      StateMachineName: !Sub "praj-${Env}-document-pipeline"
+      StateMachineType: STANDARD
+      RoleArn: !GetAtt SfnExecutionRole.Arn
+      LoggingConfiguration:
+        Level: ALL
+        IncludeExecutionData: false
+        Destinations:
+          - CloudWatchLogsLogGroup:
+              LogGroupArn: !GetAtt DocumentPipelineLogGroup.Arn
+      TracingConfiguration:
+        Enabled: true
+      # FP-C3 — real ASL embedded. Source of truth is
+      # infra/stepfunctions/document-pipeline.asl.json; a test asserts
+      # this block stays byte-equivalent to the source after the single
+      # ${AppFunctionStageArn} substitution. DefinitionSubstitutions passes
+      # the stage-alias ARN into the ASL, so the state machine references
+      # :stage (never :live -- H4 Deny is in SfnExecutionRole).
+      DefinitionSubstitutions:
+        AppFunctionStageArn: !Ref AppFunctionStageAlias
+      DefinitionString: |
+        {
+          "Comment": "Praj Document Intelligence pipeline. Each Task invokes the Lambda stage-alias (:stage). See infra/stepfunctions/document-pipeline.asl.json for the authoritative source.",
+          "StartAt": "Arrival",
+          "TimeoutSeconds": 3600,
+          "States": {
+            "Arrival": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:arrival", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "ResultPath": "$",
+              "OutputPath": "$.payload",
+              "Retry": [
+                {
+                  "ErrorEquals": ["Lambda.ServiceException", "Lambda.AWSLambdaException", "Lambda.SdkClientException", "Lambda.TooManyRequestsException"],
+                  "IntervalSeconds": 2, "MaxAttempts": 3, "BackoffRate": 2.0
+                }
+              ],
+              "Next": "DedupeCheck"
+            },
+            "DedupeCheck": {
+              "Type": "Choice",
+              "Choices": [
+                {"Variable": "$.stage_result.status", "StringEquals": "dedup", "Next": "Done"},
+                {"Variable": "$.stage_result.status", "StringEquals": "export_pending", "Next": "ExportEvidence"}
+              ],
+              "Default": "ParseChoice"
+            },
+            "ParseChoice": {
+              "Type": "Choice",
+              "Choices": [
+                {"Variable": "$.async_parse", "BooleanEquals": true, "Next": "ParseAsync"}
+              ],
+              "Default": "ParseSync"
+            },
+            "ParseSync": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:parse", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "OutputPath": "$.payload",
+              "Catch": [
+                {"ErrorEquals": ["Praj.ParseFailed"], "Next": "EnqueueReview", "ResultPath": "$.error"}
+              ],
+              "Next": "Classify"
+            },
+            "ParseAsync": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke.waitForTaskToken",
+              "TimeoutSeconds": 900,
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:parse", "payload.$": "$", "task_token.$": "$$.Task.Token"}
+              },
+              "ResultSelector": {"payload.$": "$"},
+              "OutputPath": "$.payload",
+              "Catch": [
+                {"ErrorEquals": ["Praj.ParseFailed", "States.Timeout"], "Next": "EnqueueReview", "ResultPath": "$.error"}
+              ],
+              "Next": "Classify"
+            },
+            "Classify": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:classify", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "OutputPath": "$.payload",
+              "Retry": [
+                {"ErrorEquals": ["Praj.BedrockThrottled"], "IntervalSeconds": 5, "MaxAttempts": 3, "BackoffRate": 2.0}
+              ],
+              "Catch": [
+                {"ErrorEquals": ["Praj.NeedsHuman"], "Next": "EnqueueReview", "ResultPath": "$.error"},
+                {"ErrorEquals": ["Praj.BedrockThrottled"], "Next": "IncrementAttemptOnExtractRetry", "ResultPath": "$.error"}
+              ],
+              "Next": "Extract"
+            },
+            "Extract": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:extract", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "OutputPath": "$.payload",
+              "Retry": [
+                {"ErrorEquals": ["Praj.BedrockThrottled"], "IntervalSeconds": 5, "MaxAttempts": 3, "BackoffRate": 2.0}
+              ],
+              "Catch": [
+                {"ErrorEquals": ["Praj.SpendCapExceeded"], "Next": "EnqueueReview", "ResultPath": "$.error"},
+                {"ErrorEquals": ["Praj.BedrockThrottled"], "Next": "IncrementAttemptOnExtractRetry", "ResultPath": "$.error"}
+              ],
+              "Next": "Verify"
+            },
+            "IncrementAttemptOnExtractRetry": {
+              "Type": "Pass",
+              "Parameters": {
+                "document_id.$": "$.document_id",
+                "tenant_id.$": "$.tenant_id",
+                "schema_version.$": "$.schema_version",
+                "kind.$": "$.kind",
+                "attempt_no.$": "States.MathAdd($.attempt_no, 1)",
+                "recovery_attempted.$": "$.recovery_attempted",
+                "non_human_attempts.$": "$.non_human_attempts",
+                "stage_result.$": "$.stage_result",
+                "source_uri.$": "$.source_uri",
+                "file_hash.$": "$.file_hash",
+                "cost_ledger_ref.$": "$.cost_ledger_ref",
+                "async_parse.$": "$.async_parse"
+              },
+              "Next": "EnqueueReview"
+            },
+            "Verify": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:verify", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "OutputPath": "$.payload",
+              "Catch": [
+                {"ErrorEquals": ["Praj.EvidenceMismatch", "Praj.ValidationFailed"], "Next": "BumpNonHumanAttempts", "ResultPath": "$.error"},
+                {"ErrorEquals": ["Praj.SchemaVersionDrift"], "Next": "EnqueueReview", "ResultPath": "$.error"}
+              ],
+              "Next": "Persist"
+            },
+            "BumpNonHumanAttempts": {
+              "Type": "Pass",
+              "Parameters": {
+                "document_id.$": "$.document_id",
+                "tenant_id.$": "$.tenant_id",
+                "schema_version.$": "$.schema_version",
+                "kind.$": "$.kind",
+                "attempt_no.$": "$.attempt_no",
+                "recovery_attempted.$": "$.recovery_attempted",
+                "non_human_attempts.$": "States.MathAdd($.non_human_attempts, 1)",
+                "stage_result.$": "$.stage_result",
+                "source_uri.$": "$.source_uri",
+                "file_hash.$": "$.file_hash",
+                "cost_ledger_ref.$": "$.cost_ledger_ref",
+                "async_parse.$": "$.async_parse"
+              },
+              "Next": "CheckAttemptLimit"
+            },
+            "CheckAttemptLimit": {
+              "Type": "Choice",
+              "Choices": [
+                {"Variable": "$.non_human_attempts", "NumericGreaterThanEquals": 2, "Next": "EnqueueReview"}
+              ],
+              "Default": "Recover"
+            },
+            "Recover": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:recover", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "OutputPath": "$.payload",
+              "Catch": [
+                {"ErrorEquals": ["Praj.SpendCapExceeded", "Praj.NeedsHuman"], "Next": "EnqueueReview", "ResultPath": "$.error"}
+              ],
+              "Next": "IncrementAttemptOnRecover"
+            },
+            "IncrementAttemptOnRecover": {
+              "Type": "Pass",
+              "Parameters": {
+                "document_id.$": "$.document_id",
+                "tenant_id.$": "$.tenant_id",
+                "schema_version.$": "$.schema_version",
+                "kind.$": "$.kind",
+                "attempt_no.$": "States.MathAdd($.attempt_no, 1)",
+                "recovery_attempted.$": "$.recovery_attempted",
+                "non_human_attempts.$": "$.non_human_attempts",
+                "stage_result.$": "$.stage_result",
+                "source_uri.$": "$.source_uri",
+                "file_hash.$": "$.file_hash",
+                "cost_ledger_ref.$": "$.cost_ledger_ref",
+                "async_parse.$": "$.async_parse"
+              },
+              "Next": "Verify"
+            },
+            "Persist": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:persist", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "OutputPath": "$.payload",
+              "Catch": [
+                {"ErrorEquals": ["Praj.SchemaVersionDrift"], "Next": "EnqueueReview", "ResultPath": "$.error"}
+              ],
+              "Next": "ExportEvidence"
+            },
+            "ExportEvidence": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:export_evidence", "payload.$": "$"}
+              },
+              "ResultSelector": {"payload.$": "$.Payload"},
+              "OutputPath": "$.payload",
+              "Retry": [
+                {"ErrorEquals": ["Praj.EvidenceExportTransient", "Lambda.ServiceException", "Lambda.AWSLambdaException", "Lambda.SdkClientException", "Lambda.TooManyRequestsException"],
+                 "IntervalSeconds": 2, "MaxAttempts": 3, "BackoffRate": 2.0}
+              ],
+              "Next": "Done"
+            },
+            "EnqueueReview": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::lambda:invoke.waitForTaskToken",
+              "TimeoutSeconds": 86400,
+              "Parameters": {
+                "FunctionName": "${AppFunctionStageArn}",
+                "Payload": {"action": "stage:enqueue_review", "payload.$": "$", "callback_token.$": "$$.Task.Token"}
+              },
+              "Catch": [
+                {"ErrorEquals": ["Praj.ReviewRejected", "States.Timeout", "States.TaskFailed"], "Next": "ReviewFailed", "ResultPath": "$.error"}
+              ],
+              "End": true
+            },
+            "ReviewFailed": {
+              "Type": "Fail",
+              "Error": "Praj.ReviewRejected",
+              "Cause": "Reviewer rejected or review timed out"
+            },
+            "Done": {"Type": "Succeed"}
+          }
+        }
+
+  # ---------- Textract async wiring (X9) --------------------------------
+  # The parse stage's async branch calls Textract.StartDocumentAnalysis and
+  # returns pending; Textract fires SNS -> the completion Lambda, which
+  # pages GetDocumentAnalysis, writes the parse.json checkpoint, and calls
+  # SendTaskSuccess to resume the SFN waitForTaskToken.
+  TextractCompletionTopic:
+    Type: AWS::SNS::Topic
+    # The SNS topic name MUST begin with the
+    # literal prefix ``AmazonTextract`` or Amazon Textract silently drops
+    # every publish on async-job completion. Documented here:
+    #   https://docs.aws.amazon.com/textract/latest/dg/api-async.html
+    # Pre-rename the topic was ``praj-${Env}-textract-completion`` --
+    # Textract never published, the completion Lambda never fired, and
+    # the staging SFN waited at ``waitForTaskToken`` until SFN's own
+    # timeout kicked in. No error surfaced because SNS::Publish returns
+    # 200 OK to Textract even when the topic name is non-conforming.
+    # The replacement name keeps the project naming suffix (praj-
+    # <env>-completion) after the required prefix.
+    #
+    # Changing TopicName triggers a replace (ARN changes). Downstream
+    # references (TextractCompletionSubscription at line ~2097,
+    # TextractCompletionPermission at line ~2112, TextractPublishRole
+    # sns:Publish Resource at line ~2016, and the AppFunction env var
+    # PRAJ_TEXTRACT_TOPIC_ARN at line 1249 + 2090) all use
+    # !Ref TextractCompletionTopic so CFN updates them transparently
+    # during the replacement. Encryption (KmsMasterKeyId on TenantKmsKey,
+    # line 1993) and tagging (prajai:env below) are preserved.
+    Properties:
+      TopicName: !Sub "AmazonTextract-praj-${Env}-completion"
+      KmsMasterKeyId: !GetAtt TenantKmsKey.Arn
+      Tags:
+        - Key: prajai:env
+          Value: !Ref Env
+
+  TextractPublishRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: !Sub "praj-${Env}-textract-publish"
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: textract.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: textract-sns-publish
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: PublishToCompletionTopic
+                Effect: Allow
+                Action: sns:Publish
+                Resource: !Ref TextractCompletionTopic
+              # Textract assumes this role to
+              # publish the async-job completion notification. The target
+              # topic (TextractCompletionTopic) is SSE-KMS encrypted with
+              # TenantKmsKey (line 1993). Publishing to a CMK-encrypted
+              # SNS topic requires the publisher to generate a per-message
+              # data key under that CMK -- kms:GenerateDataKey -- and
+              # kms:Decrypt for the symmetric unwrap during the SNS write
+              # path. Without this grant, SNS Publish fails with
+              # KMSAccessDeniedException. The TenantKmsKey's existing
+              # AllowSnsEncryption statement (line 234-243) permits the
+              # sns service principal to use the key for delivery
+              # decryption but does NOT cover the publisher's encrypt
+              # path; the publisher's identity must carry the grant via
+              # its own IAM policy. Scoped to TenantKmsKey only -- no
+              # cross-key access, no wildcard.
+              - Sid: EncryptMessagesToCompletionTopic
+                Effect: Allow
+                Action:
+                  - kms:GenerateDataKey
+                  - kms:Decrypt
+                Resource: !GetAtt TenantKmsKey.Arn
+
+  TextractCompletionLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/praj-${Env}-textract-completion"
+      RetentionInDays: 30
+      KmsKeyId: !GetAtt TenantKmsKey.Arn
+
+  TextractCompletionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: !Sub "praj-${Env}-textract-completion"
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaVPCAccessExecutionRole
+      Policies:
+        - PolicyName: textract-completion-inline
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !GetAtt TextractCompletionLogGroup.Arn
+              - Effect: Allow
+                Action: textract:GetDocumentAnalysis
+                Resource: "*"
+              - Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:PutObject
+                  - s3:PutObjectTagging
+                  - s3:DeleteObject
+                Resource: !Sub "${IngestBucket.Arn}/checkpoints/*"
+              - Effect: Allow
+                Action:
+                  - states:SendTaskSuccess
+                  - states:SendTaskFailure
+                Resource: !Ref DocumentPipeline
+              - Effect: Allow
+                Action: kms:Decrypt
+                Resource: !GetAtt TenantKmsKey.Arn
+              - Effect: Allow
+                Action:
+                  - kms:GenerateDataKey
+                Resource: !GetAtt TenantKmsKey.Arn
+
+  TextractCompletionFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub "praj-${Env}-textract-completion"
+      Role: !GetAtt TextractCompletionRole.Arn
+      PackageType: Image
+      Code:
+        ImageUri: !Ref ImageUri
+      ImageConfig:
+        Command: ["praj.workflow.textract_completion_handler.handler"]
+      Architectures: [arm64]
+      MemorySize: 1024
+      Timeout: 300
+      VpcConfig:
+        SubnetIds: !Ref PrivateSubnetIds
+        SecurityGroupIds:
+          - !GetAtt LambdaSecurityGroup.GroupId
+      Environment:
+        Variables:
+          PRAJ_TEXTRACT_TOPIC_ARN: !Ref TextractCompletionTopic
+          PRAJ_INGEST_BUCKET: !Ref IngestBucket
+          PRAJ_PIPELINE_ARN: !Ref DocumentPipeline
+      Tags:
+        - Key: prajai:env
+          Value: !Ref Env
+
+  TextractCompletionSubscription:
+    Type: AWS::SNS::Subscription
+    # SNS Lambda-protocol subscriptions are
+    # auto-confirmed and SNS can invoke the subscribed function
+    # immediately after creation. DependsOn:
+    # TextractCompletionPermission guarantees the Lambda::Permission
+    # resource (Principal: sns.amazonaws.com, SourceArn:
+    # !Ref TextractCompletionTopic) is committed before the first
+    # publish from Textract arrives.
+    DependsOn: TextractCompletionPermission
+    Properties:
+      Protocol: lambda
+      TopicArn: !Ref TextractCompletionTopic
+      Endpoint: !GetAtt TextractCompletionFunction.Arn
+
+  TextractCompletionPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref TextractCompletionFunction
+      Action: lambda:InvokeFunction
+      Principal: sns.amazonaws.com
+      SourceArn: !Ref TextractCompletionTopic
+
+  # ---------- Orphan sweeper (reviewer-callback resiliency) ------------
+  # Hourly EventBridge-driven Lambda that re-fires SendTaskSuccess for
+  # ReviewTask rows whose callback failed (callback_retries>0) and are
+  # still inside their 48h expiry window. See praj/workflow/orphan_sweeper.py.
+  OrphanSweeperLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/praj-${Env}-orphan-sweeper"
+      RetentionInDays: 30
+      KmsKeyId: !GetAtt TenantKmsKey.Arn
+
+  OrphanSweeperRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaVPCAccessExecutionRole
+      Policies:
+        - PolicyName: orphan-sweeper-inline
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !GetAtt OrphanSweeperLogGroup.Arn
+              - Effect: Allow
+                Action:
+                  - states:SendTaskSuccess
+                  - states:SendTaskFailure
+                Resource: !Ref DocumentPipeline
+              - Effect: Allow
+                Action:
+                  - secretsmanager:GetSecretValue
+                # M-2 (2026-11-30): intentionally does NOT include
+                # MigrateDbSecretArn. Runtime Lambda cannot GetSecretValue
+                # on the praj_migrator secret -- migrate action receives
+                # decoded credentials inline via the invoke event (see
+                # deploy.ps1 Invoke-Migrations + praj/lambda_handler.py
+                # migrate branch). Zero code path in the runtime context
+                # can reach migration credentials.
+                Resource:
+                  - !If [CreateDbCluster, !Ref DbSecretArn, !Ref ExistingDbSecretArn]
+                  - !Ref JwtSecret
+              - Effect: Allow
+                Action:
+                  - kms:Decrypt
+                  - kms:GenerateDataKey
+                Resource: !GetAtt TenantKmsKey.Arn
+              # Infra-H — sweeper opens PG connections via IAM auth to the
+              # praj_app role. Without this grant the Aurora cluster refuses
+              # the IAM-signed connection and the sweeper can never enumerate
+              # orphan rows.
+              - Effect: Allow
+                Action:
+                  - rds-db:connect
+                Resource: !Sub "arn:${AWS::Partition}:rds-db:${AWS::Region}:${AWS::AccountId}:dbuser:*/praj_app"
+
+  OrphanSweeperFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: !Sub "praj-${Env}-orphan-sweeper"
+      Role: !GetAtt OrphanSweeperRole.Arn
+      PackageType: Image
+      Code:
+        ImageUri: !Ref ImageUri
+      ImageConfig:
+        Command: ["praj.workflow.orphan_sweeper.handler"]
+      Architectures: [arm64]
+      MemorySize: 512
+      Timeout: 120
+      VpcConfig:
+        SubnetIds: !Ref PrivateSubnetIds
+        SecurityGroupIds:
+          - !GetAtt LambdaSecurityGroup.GroupId
+      Environment:
+        Variables:
+          PRAJ_ENV: !Ref Env
+          PRAJ_STATE_MACHINE_ARN: !Ref DocumentPipeline
+          PRAJ_DB_SECRET_ARN: !If
+            - CreateDbCluster
+            - !Ref DbSecretArn
+            - !Ref ExistingDbSecretArn
+          PRAJ_DB_HOST: !If
+            - CreateDbCluster
+            - !GetAtt AuroraCluster.Endpoint.Address
+            - !Ref ExistingDbClusterEndpoint
+          PRAJ_DB_PORT: !If [CreateDbCluster, "5432", !Ref ExistingDbPort]
+          PRAJ_DB_NAME: !If [CreateDbCluster, "praj", !Ref ExistingDbName]
+      Tags:
+        - Key: prajai:env
+          Value: !Ref Env
+
+  OrphanSweeperSchedule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: !Sub "praj-${Env}-orphan-sweeper"
+      Description: Hourly ReviewTask callback re-fire sweep.
+      ScheduleExpression: rate(1 hour)
+      State: ENABLED
+      Targets:
+        - Id: OrphanSweeperTarget
+          Arn: !GetAtt OrphanSweeperFunction.Arn
+
+  OrphanSweeperInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref OrphanSweeperFunction
+      Action: lambda:InvokeFunction
+      Principal: events.amazonaws.com
+      SourceArn: !GetAtt OrphanSweeperSchedule.Arn
+
+  # Sweeper-H — on-demand replay path. Operator publishes
+  # {"on_demand": true} to AlertTopic to trigger an off-schedule sweep.
+  OrphanSweeperSnsSubscription:
+    Type: AWS::SNS::Subscription
+    # Same race as TextractCompletionSubscription
+    # above -- SNS Lambda-protocol subscriptions invoke the Lambda
+    # before the sibling Lambda::Permission commits if ordering is
+    # left to CFN's implicit graph.
+    DependsOn: OrphanSweeperSnsInvokePermission
+    Properties:
+      Protocol: lambda
+      TopicArn: !Ref AlertTopic
+      Endpoint: !GetAtt OrphanSweeperFunction.Arn
+
+  OrphanSweeperSnsInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref OrphanSweeperFunction
+      Action: lambda:InvokeFunction
+      Principal: sns.amazonaws.com
+      SourceArn: !Ref AlertTopic
+
+  # ---------- Alerts ---------------------------------------------------
+  AlertTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: !Sub "praj-${Env}-alerts"
+      KmsMasterKeyId: alias/aws/sns
+
+Outputs:
+  MigrateDbSecretArnEcho:
+    # M-2 (2026-11-30): echoes the migrate secret ARN so the operator
+    # can confirm from CFN describe-stacks which secret deploy.ps1 will
+    # fetch at migrate time. The AppFunction role has NO GetSecretValue
+    # grant on this ARN -- see the inline comment at AppFunction role.
+    Value: !Ref MigrateDbSecretArn
+    Description: >
+      Migrate-credential ARN (praj_migrator). Consumed only by
+      deploy.ps1 Invoke-Migrations under the operator's AWS identity;
+      passed inline to the Lambda invoke event. Runtime Lambda role
+      has no GetSecretValue grant on this ARN.
+  IngestBucketName:
+    Value: !Ref IngestBucket
+    Export:
+      Name: !Sub "${AWS::StackName}-IngestBucket"
+  EvidenceBucketName:
+    Value: !Ref EvidenceBucket
+    Export:
+      Name: !Sub "${AWS::StackName}-EvidenceBucket"
+  IngestQueueUrl:
+    Value: !Ref IngestQueue
+  TenantKmsKeyArn:
+    Value: !GetAtt TenantKmsKey.Arn
+  TenantSigningKeyArn:
+    Value: !GetAtt TenantSigningKey.Arn
+  DocumentPipelineArn:
+    Value: !Ref DocumentPipeline
+  CognitoUserPoolId:
+    Value: !Ref CognitoUserPool
+  FunctionName:
+    Description: Lambda function name the deploy orchestrator calls update-function-code against.
+    Value: !Ref AppFunction
+  FunctionArn:
+    Description: Lambda function ARN.
+    Value: !GetAtt AppFunction.Arn
+  ApiEndpoint:
+    Description: Base HTTPS URL for the API Gateway HTTP API ($default stage).
+    Value: !Sub "https://${HttpApi}.execute-api.${AWS::Region}.amazonaws.com"
+  LambdaSecurityGroupId:
+    Description: SG attached to the Lambda ENIs. The DB SG needs an ingress rule from this.
+    Value: !GetAtt LambdaSecurityGroup.GroupId
+  DbIngressFromLambdaSgCommand:
+    Description: >
+      Paste-and-run command the operator executes ONCE against the BYO DB
+      SG to allow Postgres traffic from the Lambda ENIs.
+    Value: !Sub
+      - "aws ec2 authorize-security-group-ingress --group-id ${DbSg} --protocol tcp --port ${DbPort} --source-group ${LambdaSg} --region ${AWS::Region}"
+      - DbSg: !If [CreateDbCluster, !GetAtt AuroraSecurityGroup.GroupId, !Ref ExistingDbSecurityGroupId]
+        DbPort: !If [CreateDbCluster, "5432", !Ref ExistingDbPort]
+        LambdaSg: !GetAtt LambdaSecurityGroup.GroupId
+  # VpcEndpointS3 is created with RouteTableIds=[]
+  # because CFN cannot infer which route tables serve the operator-supplied
+  # PrivateSubnetIds without a custom resource. Without this manual attach,
+  # Lambda-to-S3 calls time out at runtime (no NAT in the stack). This
+  # output emits the paste-and-run PowerShell snippet the operator runs
+  # ONCE after apply completes. Condition is attached so the output is
+  # suppressed when CreateVpcEndpoints=false.
+  S3EndpointRouteTableAttachCommand:
+    Condition: CreateVpcEndpoints
+    Description: >
+      Run ONCE after apply: attach the S3 gateway endpoint to the private-
+      subnet route tables. The empty RouteTableIds on VpcEndpointS3 means
+      the endpoint routes zero S3 traffic until this executes.
+    Value: !Sub
+      - "$Rtbs = (aws ec2 describe-route-tables --region ${AWS::Region} --filters Name=association.subnet-id,Values=${Subnets} --query 'RouteTables[].RouteTableId' --output text) -split '\\s+' | Where-Object { $_ }; foreach ($R in $Rtbs) { aws ec2 modify-vpc-endpoint --region ${AWS::Region} --vpc-endpoint-id ${VpcEpS3} --add-route-table-ids $R }"
+      - Subnets: !Join [",", !Ref PrivateSubnetIds]
+        VpcEpS3: !Ref VpcEndpointS3
+  DbEndpointInUse:
+    Description: Writer endpoint hostname the Lambda app will connect to.
+    Value: !If
+      - CreateDbCluster
+      - !GetAtt AuroraCluster.Endpoint.Address
+      - !Ref ExistingDbClusterEndpoint
+  DbSecretArnInUse:
+    Description: Secrets Manager ARN the app reads PRAJ_DB_URL + PRAJ_JWT_SECRET from.
+    Value: !If
+      - CreateDbCluster
+      - !Ref DbSecretArn
+      - !Ref ExistingDbSecretArn
+  JwtSecretArn:
+    Description: Secrets Manager ARN of the dedicated JWT signing key. Read via PRAJ_JWT_SECRET_ARN.
+    Value: !Ref JwtSecret
+  MigrateTokenSecretArn:
+    Description: Secrets Manager ARN of the migrate action token. Operator fetches this and passes auth_token in the invoke payload.
+    Value: !Ref MigrateTokenSecret
+  TextractCompletionTopicArn:
+    Description: SNS topic Textract publishes job-complete messages to.
+    Value: !Ref TextractCompletionTopic
+  TextractPublishRoleArn:
+    Description: Role Textract assumes when publishing to the completion topic (passed as RoleArn on StartDocumentAnalysis.NotificationChannel).
+    Value: !GetAtt TextractPublishRole.Arn

@@ -1,0 +1,47 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Jessamine Medical Supplies Pty Ltd",
+    "quote_number": "Q-34846",
+    "quote_date": "2026-07-04",
+    "valid_until": "2026-08-03",
+    "customer_name": "Kilnmoor Construction Pty Ltd",
+    "currency": "AUD",
+    "subtotal": "1,054.48",
+    "discount_amount": "105.45",
+    "tax_amount": "94.90",
+    "total_amount": "1,043.93"
+  },
+  "line_items": [
+    {
+      "description": "Surgical masks IIR 50",
+      "quantity": "16",
+      "unit_price": "9.68",
+      "amount": "154.88"
+    },
+    {
+      "description": "Sterile gauze 10x10 100",
+      "quantity": "6",
+      "unit_price": "15.28",
+      "amount": "91.68"
+    },
+    {
+      "description": "Examination couch roll",
+      "quantity": "14",
+      "unit_price": "6.68",
+      "amount": "93.52"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "15",
+      "unit_price": "43.96",
+      "amount": "659.40"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "4",
+      "unit_price": "13.75",
+      "amount": "55.00"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Tarnwick Retail Ltd.",
+    "currency": "CAD",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "877,327",
+    "net_cash_investing": "-171,115",
+    "net_cash_financing": "-92,009",
+    "fx_effect": "-5,726",
+    "net_change_in_cash": "608,477",
+    "cash_beginning": "468,845",
+    "cash_end": "1,077,322"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "739,832",
+        "prior_amount": "813,815"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "230,331",
+        "prior_amount": "211,904"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-46,610",
+        "prior_amount": "-45,677"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "43,834",
+        "prior_amount": "44,272"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "21,610",
+        "prior_amount": "18,368"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-111,670",
+        "prior_amount": "-116,136"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-189,636",
+        "prior_amount": "-214,288"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "13,339",
+        "prior_amount": "11,738"
+      },
+      {
+        "description": "Interest received",
+        "amount": "5,182",
+        "prior_amount": "4,145"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "240,067",
+        "prior_amount": "271,275"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-132,799",
+        "prior_amount": "-139,438"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-139,126",
+        "prior_amount": "-153,038"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-60,151",
+        "prior_amount": "-57,143"
+      }
+    ]
+  }
+}

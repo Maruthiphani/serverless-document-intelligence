@@ -1,0 +1,64 @@
+TAX INVOICE
+Orchardine Data Systems Pty Ltd
+"479 Mercer Road, Brisbane QLD 4000"
+ABN: 87 157 885 743
+Invoice No,SI-2026-2193
+Invoice Date,29 Apr 2026
+Due Date,13 Jun 2026
+PO Number,PO-61674
+Bill To,Emberline Hospitality Group Pty Ltd
+Currency,AUD
+
+Item,Description,Qty,Unit Price,Amount
+IT-6521,Rack UPS 1500VA - large,11,877.17,"9,648.87"
+IT-9478,SSD 1TB NVMe - grade A,4,142.39,569.56
+IT-3753,Network cabling install - large,14,111.47,"1,560.58"
+IT-4081,Managed switch 24-port - twin pack,6,436.91,"2,621.46"
+IT-2977,Helpdesk support - bulk,2,116.15,232.30
+IT-9758,USB-C travel adapter - large,24,70.13,"1,683.12"
+IT-8933,Rack UPS 1500VA - twin pack,15,965.46,"14,481.90"
+IT-2996,Cloud backup 500GB monthly - grade A,10,44.41,444.10
+IT-1144,Cloud backup 500GB monthly - small,3,28.62,85.86
+IT-2900,Headset noise cancelling - grey,2,275.03,550.06
+IT-1451,Endpoint security licence 12m - blue,21,77.88,"1,635.48"
+IT-4973,USB-C travel adapter - blue,21,48.97,"1,028.37"
+IT-5683,Network cabling install - blue,8,160.67,"1,285.36"
+IT-2978,Laser printer toner - grade A,19,112.64,"2,140.16"
+IT-5083,Helpdesk support - twin pack,5,153.48,767.40
+IT-2958,Laptop docking station,8,202.47,"1,619.76"
+IT-9682,Cloud backup 500GB monthly,5,26.77,133.85
+IT-7800,Endpoint security licence 12m - large,6,69.84,419.04
+IT-5683,Laptop docking station - bulk,20,188.34,"3,766.80"
+IT-3189,27in IPS monitor,11,413.21,"4,545.31"
+IT-7189,USB-C travel adapter - small,3,70.48,211.44
+IT-4105,Laser printer toner - large,6,91.41,548.46
+IT-6867,Rack UPS 1500VA - small,4,"1,050.22","4,200.88"
+IT-8270,Endpoint security licence 12m - grey,19,54.47,"1,034.93"
+IT-3447,Endpoint security licence 12m - bulk,17,55.66,946.22
+IT-2249,27in IPS monitor - twin pack,13,374.92,"4,873.96"
+IT-5761,Laptop docking station - large,8,206.57,"1,652.56"
+IT-7949,Rack UPS 1500VA - grey,1,"1,237.01","1,237.01"
+IT-6311,Cloud backup 500GB monthly - large,16,32.19,515.04
+IT-3468,SSD 1TB NVMe - blue,4,219.59,878.36
+IT-4815,Wireless access point - grade A,5,395.23,"1,976.15"
+IT-7489,Helpdesk support - small,15,189.96,"2,849.40"
+IT-2362,Network cabling install - bulk,6,143.39,860.34
+IT-3459,Headset noise cancelling,23,131.37,"3,021.51"
+IT-8693,Laser printer toner - grey,8,111.29,890.32
+IT-9394,Managed switch 24-port - blue,8,811.43,"6,491.44"
+IT-6702,USB-C travel adapter - grade A,1,54.44,54.44
+IT-1763,Managed switch 24-port - large,14,923.29,"12,926.06"
+IT-9552,Wireless access point - small,8,245.11,"1,960.88"
+IT-4631,Wireless access point - twin pack,14,391.76,"5,484.64"
+IT-9420,Wireless access point - blue,14,332.49,"4,654.86"
+IT-4221,Wireless access point - large,12,440.96,"5,291.52"
+IT-7756,Wireless keyboard and mouse - grey,19,88.66,"1,684.54"
+IT-9639,Wireless keyboard and mouse - small,21,65.63,"1,378.23"
+IT-9224,Headset noise cancelling - small,9,275.21,"2,476.89"
+IT-3720,USB-C travel adapter,10,37.96,379.60
+IT-9504,SSD 1TB NVMe - grey,15,206.67,"3,100.05"
+IT-9284,Endpoint security licence 12m - grade A,8,77.90,623.20
+
+Subtotal,"121,422.27"
+GST 10%,"12,142.23"
+Total Due,"133,564.50"

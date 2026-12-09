@@ -1,0 +1,178 @@
+{
+ "note": "staging extraction of e2e_invoice_a.msg (doc 16645761306b4f60abaf4c0bf01c1bbd, 52aafc6); values/pointers/normalized only",
+ "values": {
+  "invoice_number": "Invoice #: INV-E2E-001",
+  "invoice_date": "Date: 2026-12-01",
+  "vendor_name": "Acme Widgets LLC",
+  "vendor_address": "123 Main St Springfield, IL 62701",
+  "customer_name": "Bill To: Beta Corp",
+  "due_date": "Due Date: 2026-12-31",
+  "subtotal": "$500.00",
+  "tax_amount": "$36.25",
+  "total_amount": "$536.25",
+  "line_items[0].description": "Widget Model A",
+  "line_items[0].quantity": "10",
+  "line_items[0].unit_price": "$15.00",
+  "line_items[0].amount": "$150.00",
+  "line_items[1].description": "Widget Model B",
+  "line_items[1].quantity": "5",
+  "line_items[1].unit_price": "$32.00",
+  "line_items[1].amount": "$160.00",
+  "line_items[2].description": "Support (1 hour)",
+  "line_items[2].quantity": "2",
+  "line_items[2].unit_price": "$95.00",
+  "line_items[2].amount": "$190.00"
+ },
+ "pointers": {
+  "invoice_number": {
+   "block_ids": [
+    "b14"
+   ],
+   "join": null
+  },
+  "invoice_date": {
+   "block_ids": [
+    "b15"
+   ],
+   "join": null
+  },
+  "vendor_name": {
+   "block_ids": [
+    "b11"
+   ],
+   "join": null
+  },
+  "vendor_address": {
+   "block_ids": [
+    "b12",
+    "b13"
+   ],
+   "join": "concat_whitespace"
+  },
+  "customer_name": {
+   "block_ids": [
+    "b17"
+   ],
+   "join": null
+  },
+  "due_date": {
+   "block_ids": [
+    "b16"
+   ],
+   "join": null
+  },
+  "subtotal": {
+   "block_ids": [
+    "b35"
+   ],
+   "join": null
+  },
+  "tax_amount": {
+   "block_ids": [
+    "b37"
+   ],
+   "join": null
+  },
+  "total_amount": {
+   "block_ids": [
+    "b39"
+   ],
+   "join": null
+  },
+  "line_items[0].description": {
+   "block_ids": [
+    "b22"
+   ],
+   "join": null
+  },
+  "line_items[0].quantity": {
+   "block_ids": [
+    "b23"
+   ],
+   "join": null
+  },
+  "line_items[0].unit_price": {
+   "block_ids": [
+    "b24"
+   ],
+   "join": null
+  },
+  "line_items[0].amount": {
+   "block_ids": [
+    "b25"
+   ],
+   "join": null
+  },
+  "line_items[1].description": {
+   "block_ids": [
+    "b26"
+   ],
+   "join": null
+  },
+  "line_items[1].quantity": {
+   "block_ids": [
+    "b27"
+   ],
+   "join": null
+  },
+  "line_items[1].unit_price": {
+   "block_ids": [
+    "b28"
+   ],
+   "join": null
+  },
+  "line_items[1].amount": {
+   "block_ids": [
+    "b29"
+   ],
+   "join": null
+  },
+  "line_items[2].description": {
+   "block_ids": [
+    "b30"
+   ],
+   "join": null
+  },
+  "line_items[2].quantity": {
+   "block_ids": [
+    "b31"
+   ],
+   "join": null
+  },
+  "line_items[2].unit_price": {
+   "block_ids": [
+    "b32"
+   ],
+   "join": null
+  },
+  "line_items[2].amount": {
+   "block_ids": [
+    "b33"
+   ],
+   "join": null
+  }
+ },
+ "normalized": {
+  "invoice_number": "INV-E2E-001",
+  "invoice_date": null,
+  "vendor_name": "Acme Widgets LLC",
+  "vendor_address": "123 Main St Springfield, IL 62701",
+  "customer_name": "Beta Corp",
+  "due_date": null,
+  "subtotal": "500.00",
+  "tax_amount": "36.25",
+  "total_amount": "536.25",
+  "line_items[0].description": "Widget Model A",
+  "line_items[0].quantity": "10",
+  "line_items[0].unit_price": "15.00",
+  "line_items[0].amount": "150.00",
+  "line_items[1].description": "Widget Model B",
+  "line_items[1].quantity": "5",
+  "line_items[1].unit_price": "32.00",
+  "line_items[1].amount": "160.00",
+  "line_items[2].description": "Support (1 hour)",
+  "line_items[2].quantity": "2",
+  "line_items[2].unit_price": "95.00",
+  "line_items[2].amount": "190.00"
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Yarrowby Fine Foods Limited",
+    "merchant_address": "675 Harrow Road, Cork T12 R2NC",
+    "receipt_number": "09-63895",
+    "transaction_date": "2026-01-17",
+    "currency": "EUR",
+    "subtotal": "952.93",
+    "discount_amount": "47.65",
+    "tax_amount": "208.21",
+    "total_amount": "1,113.49",
+    "payment_method": "Amex"
+  },
+  "line_items": [
+    {
+      "description": "Frozen peas 2.5kg",
+      "quantity": "14",
+      "unit_price": "5.48",
+      "amount": "76.72"
+    },
+    {
+      "description": "Oat milk 1L",
+      "quantity": "12",
+      "unit_price": "1.70",
+      "amount": "20.40"
+    },
+    {
+      "description": "Sea salt flakes 1kg",
+      "quantity": "4",
+      "unit_price": "5.80",
+      "amount": "23.20"
+    },
+    {
+      "description": "Unsalted butter 250g",
+      "quantity": "20",
+      "unit_price": "2.87",
+      "amount": "57.40"
+    },
+    {
+      "description": "Free-range eggs 30",
+      "quantity": "1",
+      "unit_price": "7.55",
+      "amount": "7.55"
+    },
+    {
+      "description": "Arborio rice 5kg",
+      "quantity": "17",
+      "unit_price": "11.56",
+      "amount": "196.52"
+    },
+    {
+      "description": "Olive oil extra virgin 5L",
+      "quantity": "19",
+      "unit_price": "30.06",
+      "amount": "571.14"
+    }
+  ]
+}

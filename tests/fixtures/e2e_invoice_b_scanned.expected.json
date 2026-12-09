@@ -1,0 +1,18 @@
+﻿{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Globex Fabrication Co",
+    "vendor_address": "789 Market Pkwy, Austin, TX 78701",
+    "invoice_number": "INV-E2E-002",
+    "invoice_date": "2026-12-05",
+    "due_date": "2027-01-04",
+    "customer_name": "Delta Industries",
+    "subtotal": "1200.00",
+    "tax_amount": "99.00",
+    "total_amount": "1299.00"
+  },
+  "line_items": [
+    {"description": "Steel Bracket (B-200)", "quantity": "25", "unit_price": "40.00", "amount": "1000.00"},
+    {"description": "Mounting Kit", "quantity": "25", "unit_price": "8.00", "amount": "200.00"}
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Thornbury Construction Ltd",
+    "payroll_number": "PR-2026-11",
+    "pay_period_start": "2026-05-01",
+    "pay_period_end": "2026-05-31",
+    "pay_date": "2026-05-29",
+    "currency": "AUD",
+    "employee_count": "7",
+    "total_gross": "44,790.49",
+    "total_taxes": "9,370.16",
+    "total_deductions": "1,343.71",
+    "total_net": "34,076.62",
+    "total_employer_contributions": "5,150.92",
+    "total_employer_cost": "49,941.41"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "E1000",
+        "employee_name": "Yusuf Sundqvist",
+        "department": "Operations",
+        "gross_pay": "6,683.47",
+        "taxes": "1,403.53",
+        "deductions": "200.50",
+        "net_pay": "5,079.44",
+        "employer_contributions": "768.60"
+      },
+      {
+        "employee_id": "E1003",
+        "employee_name": "Rosalind Haverford",
+        "department": "Engineering",
+        "gross_pay": "5,285.18",
+        "taxes": "1,154.28",
+        "deductions": "158.56",
+        "net_pay": "3,972.34",
+        "employer_contributions": "607.80"
+      },
+      {
+        "employee_id": "E1006",
+        "employee_name": "Esme Haverford",
+        "department": "Sales",
+        "gross_pay": "8,798.44",
+        "taxes": "1,718.34",
+        "deductions": "263.95",
+        "net_pay": "6,816.15",
+        "employer_contributions": "1,011.82"
+      },
+      {
+        "employee_id": "P1009",
+        "employee_name": "Nikhil Achterberg",
+        "department": "Engineering",
+        "gross_pay": "9,116.92",
+        "taxes": "1,933.70",
+        "deductions": "273.51",
+        "net_pay": "6,909.71",
+        "employer_contributions": "1,048.45"
+      },
+      {
+        "employee_id": "P1012",
+        "employee_name": "Farid Eriksen",
+        "department": "Operations",
+        "gross_pay": "8,050.44",
+        "taxes": "1,673.69",
+        "deductions": "241.51",
+        "net_pay": "6,135.24",
+        "employer_contributions": "925.80"
+      },
+      {
+        "employee_id": "W1015",
+        "employee_name": "Odette Whitcombe",
+        "department": "Sales",
+        "gross_pay": "3,991.11",
+        "taxes": "854.90",
+        "deductions": "119.73",
+        "net_pay": "3,016.48",
+        "employer_contributions": "458.98"
+      },
+      {
+        "employee_id": "W1018",
+        "employee_name": "Bram Jarrow",
+        "department": "Sales",
+        "gross_pay": "2,864.93",
+        "taxes": "631.72",
+        "deductions": "85.95",
+        "net_pay": "2,147.26",
+        "employer_contributions": "329.47"
+      }
+    ]
+  }
+}

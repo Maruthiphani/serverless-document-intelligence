@@ -1,0 +1,38 @@
+STATEMENT OF CASH FLOWS
+Corrowan Logistics Inc.
+For the year ended Dec 31, 2025
+Amounts in USD
+
+
+Cash flows from operating activities
+|  | 2025 | 2024 |
+|---|---|---|
+| Profit before tax | 776,739 | 629,158 |
+| Depreciation and amortisation | 177,774 | 170,663 |
+| Increase in trade receivables | (42,037) | (39,514) |
+| Decrease in inventories | 58,614 | 57,441 |
+| Increase in trade payables | 31,504 | 28,038 |
+| Income taxes paid | (135,405) | (153,007) |
+| Net cash from operating activities | 867,189 | 692,779 |
+
+Cash flows from investing activities
+|  | 2025 | 2024 |
+|---|---|---|
+| Purchase of property, plant and equipment | (265,454) | (230,944) |
+| Proceeds from sale of equipment | 29,988 | 33,286 |
+| Interest received | 2,172 | 1,802 |
+| Net cash used in investing activities | (233,294) | -195,856 |
+
+Cash flows from financing activities
+|  | 2025 | 2024 |
+|---|---|---|
+| Proceeds from borrowings | 69,821 | 56,555 |
+| Repayment of borrowings | (250,876) | (210,735) |
+| Dividends paid | (86,353) | (76,854) |
+| Lease payments | (20,435) | (16,552) |
+| Net cash from financing activities | (287,843) | -247,586 |
+
+| Effect of exchange rate changes | (1,233) | 0 |
+| Net change in cash | 344,819 | 249,337 |
+| Cash at beginning of year | 243,602 | 219,241 |
+| Cash at end of year | 588,421 | 468,578 |

@@ -1,0 +1,73 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Harbourside Building Society",
+    "account_holder": "Elm Street Bakery Ltd",
+    "account_number": "****4417",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "opening_balance": "1,820.40",
+    "total_debits": "3,330.67",
+    "total_credits": "3,792.45",
+    "closing_balance": "2,282.18",
+    "currency": "GBP"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-11-02",
+        "description": "Flour Mill Supplies",
+        "debit": "412.75",
+        "balance": "1,407.65"
+      },
+      {
+        "date": "2026-11-03",
+        "description": "Card Takings",
+        "credit": "1,268.40",
+        "balance": "2,676.05"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Business Rates",
+        "debit": "310.00",
+        "balance": "2,366.05"
+      },
+      {
+        "date": "2026-11-09",
+        "description": "Card Takings",
+        "credit": "1,104.95",
+        "balance": "3,471.00"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Dairy Direct",
+        "debit": "268.30",
+        "balance": "3,202.70"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Electricity",
+        "debit": "189.62",
+        "balance": "3,013.08"
+      },
+      {
+        "date": "2026-11-20",
+        "description": "Card Takings",
+        "credit": "1,377.10",
+        "balance": "4,390.18"
+      },
+      {
+        "date": "2026-11-24",
+        "description": "Wages",
+        "debit": "2,150.00",
+        "balance": "2,240.18"
+      },
+      {
+        "date": "2026-11-27",
+        "description": "Refund Dairy Direct",
+        "credit": "42.00",
+        "balance": "2,282.18"
+      }
+    ]
+  }
+}

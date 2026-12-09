@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Thornbury Property Services Ltd",
+    "currency": "GBP",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "1,664,297",
+    "total_non_current_assets": "2,552,977",
+    "total_assets": "4,217,274",
+    "total_current_liabilities": "704,957",
+    "total_non_current_liabilities": "300,056",
+    "total_liabilities": "1,005,013",
+    "total_equity": "3,212,261",
+    "total_liabilities_and_equity": "4,217,274"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "361,413",
+        "prior_amount": "321,657"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "258,782",
+        "prior_amount": "227,728"
+      },
+      {
+        "description": "Inventories",
+        "amount": "490,185",
+        "prior_amount": "475,479"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "553,917",
+        "prior_amount": "620,387"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "662,715",
+        "prior_amount": "649,460"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "696,622",
+        "prior_amount": "599,094"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "1,193,640",
+        "prior_amount": "1,122,021"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "302,701",
+        "prior_amount": "335,998"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "138,246",
+        "prior_amount": "138,246"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "39,646",
+        "prior_amount": "34,492"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "224,364",
+        "prior_amount": "206,414"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "145,399",
+        "prior_amount": "146,852"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "154,657",
+        "prior_amount": "154,657"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "80,000",
+        "prior_amount": "80,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "3,132,261",
+        "prior_amount": "2,919,167"
+      }
+    ]
+  }
+}

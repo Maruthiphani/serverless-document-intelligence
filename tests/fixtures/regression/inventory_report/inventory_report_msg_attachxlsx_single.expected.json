@@ -1,0 +1,162 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Ashcombe Medical Supplies Inc.",
+    "location": "Warehouse E - Hamilton, ON L8P 4R5",
+    "report_date": "2026-03-31",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "report_number": "INV-202603-24",
+    "valuation_method": "Weighted average",
+    "currency": "CAD",
+    "total_inventory_value": "35,700.30"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "MED-1000",
+        "description": "Cotton swabs sterile 100",
+        "unit": "pk",
+        "opening_qty": "34",
+        "received_qty": "191",
+        "issued_qty": "224",
+        "adjustment_qty": "0",
+        "closing_qty": "1",
+        "unit_cost": "4.88",
+        "inventory_value": "4.88"
+      },
+      {
+        "sku": "MED-1007",
+        "description": "Alcohol wipes 200 - bulk",
+        "unit": "box",
+        "opening_qty": "181",
+        "received_qty": "88",
+        "issued_qty": "14",
+        "adjustment_qty": "0",
+        "closing_qty": "255",
+        "unit_cost": "7.03",
+        "inventory_value": "1,792.65"
+      },
+      {
+        "sku": "MED-1014",
+        "description": "Saline ampoules 20x10ml - large",
+        "unit": "pk",
+        "opening_qty": "17",
+        "received_qty": "268",
+        "issued_qty": "152",
+        "adjustment_qty": "0",
+        "closing_qty": "133",
+        "unit_cost": "11.11",
+        "inventory_value": "1,477.63"
+      },
+      {
+        "sku": "MED-1021",
+        "description": "Cotton swabs sterile 100 - small",
+        "unit": "pk",
+        "opening_qty": "15",
+        "received_qty": "86",
+        "issued_qty": "101",
+        "adjustment_qty": "0",
+        "closing_qty": "0",
+        "unit_cost": "4.21",
+        "inventory_value": "0.00"
+      },
+      {
+        "sku": "MED-1028",
+        "description": "Surgical masks IIR 50 - bulk",
+        "unit": "box",
+        "opening_qty": "384",
+        "received_qty": "44",
+        "issued_qty": "185",
+        "adjustment_qty": "-1",
+        "closing_qty": "242",
+        "unit_cost": "9.29",
+        "inventory_value": "2,248.18"
+      },
+      {
+        "sku": "MED-1035",
+        "description": "Cotton swabs sterile 100 - large",
+        "unit": "pk",
+        "opening_qty": "227",
+        "received_qty": "237",
+        "issued_qty": "34",
+        "adjustment_qty": "0",
+        "closing_qty": "430",
+        "unit_cost": "5.64",
+        "inventory_value": "2,425.20"
+      },
+      {
+        "sku": "MED-1042",
+        "description": "Blood pressure cuff adult - grey",
+        "unit": "ea",
+        "opening_qty": "236",
+        "received_qty": "118",
+        "issued_qty": "32",
+        "adjustment_qty": "0",
+        "closing_qty": "322",
+        "unit_cost": "30.90",
+        "inventory_value": "9,949.80"
+      },
+      {
+        "sku": "MED-1049",
+        "description": "Hand sanitiser 5L - small",
+        "unit": "ea",
+        "opening_qty": "168",
+        "received_qty": "107",
+        "issued_qty": "204",
+        "adjustment_qty": "3",
+        "closing_qty": "74",
+        "unit_cost": "21.64",
+        "inventory_value": "1,601.36"
+      },
+      {
+        "sku": "MED-1056",
+        "description": "Surgical masks IIR 50 - twin pack",
+        "unit": "box",
+        "opening_qty": "101",
+        "received_qty": "152",
+        "issued_qty": "22",
+        "adjustment_qty": "-1",
+        "closing_qty": "230",
+        "unit_cost": "9.92",
+        "inventory_value": "2,281.60"
+      },
+      {
+        "sku": "MED-1063",
+        "description": "Sterile gauze 10x10 100",
+        "unit": "pk",
+        "opening_qty": "350",
+        "received_qty": "51",
+        "issued_qty": "58",
+        "adjustment_qty": "0",
+        "closing_qty": "343",
+        "unit_cost": "6.79",
+        "inventory_value": "2,328.97"
+      },
+      {
+        "sku": "MED-1070",
+        "description": "Alcohol wipes 200 - grey",
+        "unit": "box",
+        "opening_qty": "223",
+        "received_qty": "126",
+        "issued_qty": "41",
+        "adjustment_qty": "0",
+        "closing_qty": "308",
+        "unit_cost": "5.71",
+        "inventory_value": "1,758.68"
+      },
+      {
+        "sku": "MED-1077",
+        "description": "Pulse oximeter - bulk",
+        "unit": "ea",
+        "opening_qty": "347",
+        "received_qty": "199",
+        "issued_qty": "31",
+        "adjustment_qty": "0",
+        "closing_qty": "515",
+        "unit_cost": "19.09",
+        "inventory_value": "9,831.35"
+      }
+    ]
+  }
+}

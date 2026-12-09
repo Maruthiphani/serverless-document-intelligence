@@ -1,0 +1,68 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Thornbury Catering Supplies Inc.",
+    "report_date": "2026-09-01",
+    "report_number": "Z-2877",
+    "terminal_id": "T04",
+    "gross_sales": "6,136.06",
+    "discounts_total": "122.72",
+    "refunds_total": "39.22",
+    "net_sales": "5,974.12",
+    "tax_total": "776.64",
+    "total_collected": "6,750.76",
+    "currency": "CAD",
+    "transaction_count": "182"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Hot drinks",
+        "quantity": "200",
+        "amount": "846.14"
+      },
+      {
+        "category": "Desserts",
+        "quantity": "141",
+        "amount": "662.04"
+      },
+      {
+        "category": "Cold drinks",
+        "quantity": "86",
+        "amount": "903.46"
+      },
+      {
+        "category": "Breakfast",
+        "quantity": "173",
+        "amount": "1,600.27"
+      },
+      {
+        "category": "Gift cards",
+        "quantity": "54",
+        "amount": "679.32"
+      },
+      {
+        "category": "Salads",
+        "quantity": "237",
+        "amount": "1,444.83"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "52",
+        "amount": "2,244.91"
+      },
+      {
+        "method": "Debit",
+        "count": "67",
+        "amount": "1,905.72"
+      },
+      {
+        "method": "Credit",
+        "count": "63",
+        "amount": "2,600.13"
+      }
+    ]
+  }
+}

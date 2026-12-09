@@ -1,0 +1,116 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Delphine Fairbrother",
+    "company_name": "Bellmere Logistics Ltd",
+    "employee_id": "E68572",
+    "report_number": "EXP-2771",
+    "report_date": "2026-06-03",
+    "period_start": "2026-05-01",
+    "period_end": "2026-05-31",
+    "department": "Finance",
+    "approver": "Wanjiru Penhaligon",
+    "purpose": "Customer visits",
+    "currency": "EUR",
+    "subtotal": "456.06",
+    "tax_total": "104.90",
+    "total_expenses": "560.96",
+    "non_reimbursable_total": "256.02",
+    "advance_amount": "121.98",
+    "amount_due": "182.96"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-05-02",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "37.34",
+        "tax": "8.59",
+        "total": "45.93",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-05-05",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "40.53",
+        "tax": "9.32",
+        "total": "49.85",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-05-05",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "53.66",
+        "tax": "12.34",
+        "total": "66.00",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-05-07",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "56.67",
+        "tax": "13.03",
+        "total": "69.70",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-05-12",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "59.22",
+        "tax": "13.62",
+        "total": "72.84",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-05-14",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "81.55",
+        "tax": "18.76",
+        "total": "100.31",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-05-17",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "14.56",
+        "tax": "3.35",
+        "total": "17.91",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-05-24",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "59.72",
+        "tax": "13.74",
+        "total": "73.46",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-05-29",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "52.81",
+        "tax": "12.15",
+        "total": "64.96",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      }
+    ]
+  }
+}

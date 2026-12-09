@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Bellmere Logistics Ltd.",
+    "currency": "CAD",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "1,810,117",
+    "total_non_current_assets": "5,091,811",
+    "total_assets": "6,901,928",
+    "total_current_liabilities": "1,227,092",
+    "total_non_current_liabilities": "883,540",
+    "total_liabilities": "2,110,632",
+    "total_equity": "4,791,296",
+    "total_liabilities_and_equity": "6,901,928"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "427,851",
+        "prior_amount": "436,408"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "195,790",
+        "prior_amount": "193,832"
+      },
+      {
+        "description": "Inventories",
+        "amount": "344,648",
+        "prior_amount": "358,433"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "841,828",
+        "prior_amount": "690,298"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "2,019,747",
+        "prior_amount": "1,898,562"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "1,998,661",
+        "prior_amount": "2,038,634"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "1,073,403",
+        "prior_amount": "1,116,339"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "197,745",
+        "prior_amount": "183,902"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "193,845",
+        "prior_amount": "213,229"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "425,930",
+        "prior_amount": "366,299"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "409,572",
+        "prior_amount": "462,816"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "694,748",
+        "prior_amount": "771,170"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "188,792",
+        "prior_amount": "215,222"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "342,500",
+        "prior_amount": "342,500"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "4,448,796",
+        "prior_amount": "4,177,368"
+      }
+    ]
+  }
+}

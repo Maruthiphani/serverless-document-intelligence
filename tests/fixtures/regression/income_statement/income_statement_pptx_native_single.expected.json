@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Zephyrine Logistics Pty Ltd",
+    "currency": "AUD",
+    "period_end": "2026-06-30",
+    "revenue": "4,655,596",
+    "cost_of_sales": "2,514,021",
+    "gross_profit": "2,141,575",
+    "total_operating_expenses": "894,127",
+    "operating_income": "1,247,448",
+    "other_income": "41,005",
+    "interest_expense": "37,735",
+    "income_before_tax": "1,250,718",
+    "income_tax": "312,679",
+    "net_income": "938,039"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "2,527,405",
+        "prior_amount": "2,173,568"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "2,128,191",
+        "prior_amount": "2,404,855"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Subscriptions",
+        "amount": "161,220",
+        "prior_amount": "156,383"
+      },
+      {
+        "description": "IT and software",
+        "amount": "123,181",
+        "prior_amount": "140,426"
+      },
+      {
+        "description": "Travel",
+        "amount": "145,437",
+        "prior_amount": "158,526"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "120,579",
+        "prior_amount": "100,080"
+      },
+      {
+        "description": "Training",
+        "amount": "165,453",
+        "prior_amount": "140,635"
+      },
+      {
+        "description": "Utilities",
+        "amount": "178,257",
+        "prior_amount": "142,605"
+      }
+    ]
+  }
+}

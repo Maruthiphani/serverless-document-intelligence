@@ -1,0 +1,53 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Tarnwick Fasteners Inc.",
+    "quote_number": "Q-83917",
+    "quote_date": "2026-02-22",
+    "valid_until": "2026-03-24",
+    "customer_name": "Wolfridge Retail LLC",
+    "currency": "USD",
+    "subtotal": "3,137.33",
+    "discount_amount": "313.73",
+    "tax_amount": "232.95",
+    "total_amount": "3,056.55"
+  },
+  "line_items": [
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "19",
+      "unit_price": "142.96",
+      "amount": "2,716.24"
+    },
+    {
+      "description": "Hydraulic hose 3/8in",
+      "quantity": "22",
+      "unit_price": "7.35",
+      "amount": "161.70"
+    },
+    {
+      "description": "V-belt A42",
+      "quantity": "7",
+      "unit_price": "8.57",
+      "amount": "59.99"
+    },
+    {
+      "description": "Lubricant spray 400ml",
+      "quantity": "10",
+      "unit_price": "11.81",
+      "amount": "118.10"
+    },
+    {
+      "description": "Pipe clamp 50mm",
+      "quantity": "20",
+      "unit_price": "2.64",
+      "amount": "52.80"
+    },
+    {
+      "description": "Cable ties 300mm 100pk",
+      "quantity": "5",
+      "unit_price": "5.70",
+      "amount": "28.50"
+    }
+  ]
+}

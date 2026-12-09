@@ -1,0 +1,54 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Yarrowby Property Services Ltd",
+    "po_number": "PO-106826",
+    "order_date": "2026-08-30",
+    "delivery_date": "2026-09-18",
+    "supplier_name": "Kilnmoor Catering Supplies Pty Ltd",
+    "currency": "AUD",
+    "subtotal": "1,734.87",
+    "discount_amount": "86.74",
+    "tax_amount": "164.81",
+    "shipping_amount": "155.34",
+    "total_amount": "1,968.28"
+  },
+  "line_items": [
+    {
+      "description": "Basmati rice 10kg",
+      "quantity": "15",
+      "unit_price": "29.51",
+      "amount": "442.65"
+    },
+    {
+      "description": "Tinned tomatoes 2.5kg",
+      "quantity": "17",
+      "unit_price": "9.00",
+      "amount": "153.00"
+    },
+    {
+      "description": "Frozen peas 2.5kg",
+      "quantity": "23",
+      "unit_price": "10.72",
+      "amount": "246.56"
+    },
+    {
+      "description": "Dark chocolate 70% 2.5kg",
+      "quantity": "2",
+      "unit_price": "58.76",
+      "amount": "117.52"
+    },
+    {
+      "description": "Maple syrup 1L",
+      "quantity": "21",
+      "unit_price": "29.62",
+      "amount": "622.02"
+    },
+    {
+      "description": "Free-range eggs 30",
+      "quantity": "12",
+      "unit_price": "12.76",
+      "amount": "153.12"
+    }
+  ]
+}

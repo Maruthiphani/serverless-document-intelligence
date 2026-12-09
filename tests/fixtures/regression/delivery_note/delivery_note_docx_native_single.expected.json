@@ -1,0 +1,83 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Emberline Provisions LLP",
+    "delivery_note_number": "DN908502",
+    "delivery_date": "2026-08-23",
+    "po_number": "PO-51402",
+    "customer_name": "Bellmere Logistics Private Limited",
+    "delivery_address": "687 Ropewalk Avenue, Chennai 600002",
+    "carrier": "Blue Dart",
+    "tracking_number": "J62616021110",
+    "total_packages": "3",
+    "total_quantity": "454",
+    "received_by": "Aarav Menon"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "FO13602",
+        "description": "Arborio rice 5kg - large",
+        "unit": "bag",
+        "ordered_qty": "10",
+        "delivered_qty": "2",
+        "backordered_qty": "8",
+        "batch_number": "B2682-71"
+      },
+      {
+        "item_code": "FO17082",
+        "description": "Olive oil extra virgin 5L",
+        "unit": "tin",
+        "ordered_qty": "111",
+        "delivered_qty": "111",
+        "backordered_qty": "0",
+        "batch_number": "B2657-26"
+      },
+      {
+        "item_code": "FO31078",
+        "description": "Free-range eggs 30 - twin pack",
+        "unit": "tray",
+        "ordered_qty": "6",
+        "delivered_qty": "6",
+        "backordered_qty": "0",
+        "batch_number": "B2637-87"
+      },
+      {
+        "item_code": "FO81850",
+        "description": "Smoked paprika 500g - grade A",
+        "unit": "tub",
+        "ordered_qty": "81",
+        "delivered_qty": "81",
+        "backordered_qty": "0",
+        "batch_number": "B2644-24"
+      },
+      {
+        "item_code": "FO81111",
+        "description": "Olive oil extra virgin 5L - blue",
+        "unit": "tin",
+        "ordered_qty": "103",
+        "delivered_qty": "103",
+        "backordered_qty": "0",
+        "batch_number": "B2632-40"
+      },
+      {
+        "item_code": "FO28054",
+        "description": "Maple syrup 1L - blue",
+        "unit": "btl",
+        "ordered_qty": "49",
+        "delivered_qty": "49",
+        "backordered_qty": "0",
+        "batch_number": "B2643-93"
+      },
+      {
+        "item_code": "FO92582",
+        "description": "Olive oil extra virgin 5L - bulk",
+        "unit": "tin",
+        "ordered_qty": "102",
+        "delivered_qty": "102",
+        "backordered_qty": "0",
+        "batch_number": "B2679-99"
+      }
+    ]
+  }
+}

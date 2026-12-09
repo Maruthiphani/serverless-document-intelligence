@@ -1,0 +1,23 @@
+Weekly Payroll Register
+Employer,Sunline Hospitality Group
+Pay Run,WK-48
+Period From,"Nov 23, 2026"
+Period To,"Nov 29, 2026"
+Pay Date,"Dec 4, 2026"
+Currency,USD
+
+Employee ID,Employee,SSN,Department,Gross Pay,Taxes,Deductions,Net Pay,Employer Taxes,Deposit Account
+W1001,Avery Abbott,XXX-XX-3071,Engineering,"6,467.62","1,210.74",44.09,"5,212.79",494.77,****5531
+W1002,Blake Holt,XXX-XX-3184,Sales,"4,452.17",841.46,74.05,"3,536.66",340.59,40872211
+W1003,Casey Okafor,XXX-XX-3297,Operations,"2,712.74",498.06,81.43,"2,133.25",207.52,****5531
+W1004,Dana Fischer,XXX-XX-3410,Support,"2,623.46",434.44,74.01,"2,115.01",200.69,40874165
+W1005,Emerson Moreau,XXX-XX-3523,Finance,"3,923.42",699.15,26.05,"3,198.22",300.14,****5531
+W1006,Finley Duarte,XXX-XX-3636,Engineering,"5,018.56",984.64,24.92,"4,009.00",383.92,40876119
+
+Employees,6
+Total Gross Pay,"25,197.97"
+Total Taxes,"4,668.49"
+Total Deductions,324.55
+Total Net Pay,"20,204.93"
+Total Employer Taxes,"1,927.63"
+Total Employer Cost,"27,125.60"

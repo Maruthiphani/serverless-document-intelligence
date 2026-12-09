@@ -1,0 +1,87 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Kilnmoor Card Services",
+    "cardholder_name": "Delphine Haverford",
+    "card_number": "XXXX XXXX XXXX 7381",
+    "statement_date": "2026-10-31",
+    "payment_due_date": "2026-11-21",
+    "currency": "EUR",
+    "previous_balance": "1,298.14",
+    "payments_credits": "1,298.14",
+    "purchases_total": "598.07",
+    "fees_total": "3.48",
+    "interest_total": "0.00",
+    "new_balance": "601.55",
+    "minimum_payment": "23.00",
+    "credit_limit": "7,360.00",
+    "available_credit": "6,758.45"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-10-05",
+        "description": "Payment received - thank you",
+        "amount": "-1,298.14",
+        "posting_date": "2026-10-06",
+        "reference": "TX49800395"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Zephyrine Hotels",
+        "amount": "22.49",
+        "posting_date": "2026-10-07",
+        "reference": "TX45486211"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Kilnmoor Market",
+        "amount": "57.60",
+        "posting_date": "2026-10-11",
+        "reference": "TX96028240"
+      },
+      {
+        "date": "2026-10-14",
+        "description": "Tarnwick Pharmacy",
+        "amount": "201.55",
+        "posting_date": "2026-10-15",
+        "reference": "TX65543283"
+      },
+      {
+        "date": "2026-10-15",
+        "description": "Hollinbrook Books",
+        "amount": "46.17",
+        "posting_date": "2026-10-16",
+        "reference": "TX89636688"
+      },
+      {
+        "date": "2026-10-15",
+        "description": "Tarnwick Hardware",
+        "amount": "36.97",
+        "posting_date": "2026-10-16",
+        "reference": "TX10585747"
+      },
+      {
+        "date": "2026-10-15",
+        "description": "Pellucid Cafe",
+        "amount": "157.46",
+        "posting_date": "2026-10-16",
+        "reference": "TX62200622"
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Duskvale Pharmacy",
+        "amount": "75.83",
+        "posting_date": "2026-10-26",
+        "reference": "TX65180803"
+      },
+      {
+        "date": "2026-10-31",
+        "description": "Foreign transaction fee",
+        "amount": "3.48",
+        "posting_date": "2026-11-01",
+        "reference": "TX41608288"
+      }
+    ]
+  }
+}

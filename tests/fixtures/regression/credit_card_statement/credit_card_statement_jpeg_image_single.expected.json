@@ -1,0 +1,108 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Umberfield Card Services",
+    "cardholder_name": "Xander Bellweather",
+    "card_number": "XXXX XXXX XXXX 2456",
+    "statement_date": "2026-10-31",
+    "payment_due_date": "2026-11-21",
+    "currency": "CAD",
+    "previous_balance": "2,258.32",
+    "payments_credits": "903.33",
+    "purchases_total": "1,325.82",
+    "fees_total": "3.60",
+    "interest_total": "25.74",
+    "new_balance": "2,710.15",
+    "minimum_payment": "81.30",
+    "credit_limit": "16,440.00",
+    "available_credit": "13,729.85"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-10-01",
+        "description": "Emberline Cafe",
+        "amount": "86.03",
+        "posting_date": "2026-10-02",
+        "reference": "TX19438352"
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Zephyrine Hardware",
+        "amount": "49.11",
+        "posting_date": "2026-10-04",
+        "reference": "TX25248577"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "Payment received - thank you",
+        "amount": "-903.33",
+        "posting_date": "2026-10-05",
+        "reference": "TX10066736"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Ivorydale Air",
+        "amount": "219.91",
+        "posting_date": "2026-10-07",
+        "reference": "TX72167445"
+      },
+      {
+        "date": "2026-10-08",
+        "description": "Duskvale Hardware",
+        "amount": "83.91",
+        "posting_date": "2026-10-09",
+        "reference": "TX35114203"
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Hollinbrook Hardware",
+        "amount": "102.42",
+        "posting_date": "2026-10-14",
+        "reference": "TX36531888"
+      },
+      {
+        "date": "2026-10-16",
+        "description": "Marrowgate Pharmacy",
+        "amount": "276.71",
+        "posting_date": "2026-10-17",
+        "reference": "TX86914779"
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Fernhollow Fuel",
+        "amount": "40.90",
+        "posting_date": "2026-10-19",
+        "reference": "TX30483089"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "Netherby Hardware",
+        "amount": "183.73",
+        "posting_date": "2026-10-29",
+        "reference": "TX30314838"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "Pellucid Hardware",
+        "amount": "283.10",
+        "posting_date": "2026-10-29",
+        "reference": "TX44293661"
+      },
+      {
+        "date": "2026-10-31",
+        "description": "Foreign transaction fee",
+        "amount": "3.60",
+        "posting_date": "2026-11-01",
+        "reference": "TX57850422"
+      },
+      {
+        "date": "2026-10-31",
+        "description": "Interest charge on purchases",
+        "amount": "25.74",
+        "posting_date": "2026-11-01",
+        "reference": "TX10823538"
+      }
+    ]
+  }
+}

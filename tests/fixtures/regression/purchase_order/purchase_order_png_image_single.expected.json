@@ -1,0 +1,53 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Marrowgate Construction Pty Ltd",
+    "po_number": "PO-863972",
+    "order_date": "2026-02-18",
+    "delivery_date": "2026-03-12",
+    "supplier_name": "Marrowgate Medical Supplies Ltd",
+    "currency": "AUD",
+    "subtotal": "1,086.36",
+    "tax_amount": "108.64",
+    "shipping_amount": "58.71",
+    "total_amount": "1,253.71"
+  },
+  "line_items": [
+    {
+      "description": "Examination couch roll",
+      "quantity": "23",
+      "unit_price": "9.38",
+      "amount": "215.74"
+    },
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "6",
+      "unit_price": "16.51",
+      "amount": "99.06"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "14",
+      "unit_price": "13.29",
+      "amount": "186.06"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "22",
+      "unit_price": "20.61",
+      "amount": "453.42"
+    },
+    {
+      "description": "Cotton swabs sterile 100",
+      "quantity": "7",
+      "unit_price": "7.41",
+      "amount": "51.87"
+    },
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "13",
+      "unit_price": "6.17",
+      "amount": "80.21"
+    }
+  ]
+}

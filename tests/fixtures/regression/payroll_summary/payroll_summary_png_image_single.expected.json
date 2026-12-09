@@ -1,0 +1,122 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Marrowgate Construction Private Limited",
+    "payroll_number": "PR-2026-40",
+    "pay_period_start": "2026-01-01",
+    "pay_period_end": "2026-01-31",
+    "pay_date": "2026-01-29",
+    "currency": "INR",
+    "employee_count": "10",
+    "total_gross": "74,43,657.72",
+    "total_taxes": "7,47,690.40",
+    "total_deductions": "4,46,619.46",
+    "total_net": "62,49,347.86",
+    "total_employer_contributions": "6,26,011.62",
+    "total_employer_cost": "80,69,669.34"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "W1000",
+        "employee_name": "Kavya Reddy",
+        "department": "Finance",
+        "gross_pay": "11,03,111.34",
+        "taxes": "1,01,265.62",
+        "deductions": "66,186.68",
+        "net_pay": "9,35,659.04",
+        "employer_contributions": "92,771.66"
+      },
+      {
+        "employee_id": "P1003",
+        "employee_name": "Vihaan Menon",
+        "department": "Sales",
+        "gross_pay": "4,59,736.46",
+        "taxes": "46,424.19",
+        "deductions": "27,584.19",
+        "net_pay": "3,85,728.08",
+        "employer_contributions": "38,663.84"
+      },
+      {
+        "employee_id": "E1006",
+        "employee_name": "Ananya Chatterjee",
+        "department": "Engineering",
+        "gross_pay": "6,45,628.72",
+        "taxes": "60,585.80",
+        "deductions": "38,737.72",
+        "net_pay": "5,46,305.20",
+        "employer_contributions": "54,297.38"
+      },
+      {
+        "employee_id": "E1009",
+        "employee_name": "Saanvi Joshi",
+        "department": "Sales",
+        "gross_pay": "8,44,588.98",
+        "taxes": "80,117.71",
+        "deductions": "50,675.34",
+        "net_pay": "7,13,795.93",
+        "employer_contributions": "71,029.93"
+      },
+      {
+        "employee_id": "P1012",
+        "employee_name": "Rohan Reddy",
+        "department": "Support",
+        "gross_pay": "3,27,468.04",
+        "taxes": "30,061.57",
+        "deductions": "19,648.08",
+        "net_pay": "2,77,758.39",
+        "employer_contributions": "27,540.06"
+      },
+      {
+        "employee_id": "P1015",
+        "employee_name": "Aarav Deshpande",
+        "department": "Finance",
+        "gross_pay": "10,73,098.42",
+        "taxes": "1,19,307.08",
+        "deductions": "64,385.91",
+        "net_pay": "8,89,405.43",
+        "employer_contributions": "90,247.58"
+      },
+      {
+        "employee_id": "P1018",
+        "employee_name": "Meera Joshi",
+        "department": "Engineering",
+        "gross_pay": "12,87,279.88",
+        "taxes": "1,32,615.57",
+        "deductions": "77,236.79",
+        "net_pay": "10,77,427.52",
+        "employer_contributions": "1,08,260.24"
+      },
+      {
+        "employee_id": "W1021",
+        "employee_name": "Ananya Deshpande",
+        "department": "Sales",
+        "gross_pay": "6,32,637.52",
+        "taxes": "63,238.45",
+        "deductions": "37,958.25",
+        "net_pay": "5,31,440.82",
+        "employer_contributions": "53,204.82"
+      },
+      {
+        "employee_id": "E1024",
+        "employee_name": "Rohan Bhatt",
+        "department": "Support",
+        "gross_pay": "3,98,457.12",
+        "taxes": "41,455.48",
+        "deductions": "23,907.43",
+        "net_pay": "3,33,094.21",
+        "employer_contributions": "33,510.24"
+      },
+      {
+        "employee_id": "E1027",
+        "employee_name": "Diya Reddy",
+        "department": "Engineering",
+        "gross_pay": "6,71,651.24",
+        "taxes": "72,618.93",
+        "deductions": "40,299.07",
+        "net_pay": "5,58,733.24",
+        "employer_contributions": "56,485.87"
+      }
+    ]
+  }
+}

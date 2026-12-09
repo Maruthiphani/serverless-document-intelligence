@@ -1,0 +1,254 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Vantor Hospitality Group Ltd.",
+    "currency": "CAD",
+    "period_end": "2025-12-31",
+    "revenue": "12,648,781",
+    "cost_of_sales": "7,209,805",
+    "gross_profit": "5,438,976",
+    "total_operating_expenses": "2,868,507",
+    "operating_income": "2,570,469",
+    "other_income": "21,514",
+    "interest_expense": "38,868",
+    "income_before_tax": "2,553,115",
+    "income_tax": "638,278",
+    "net_income": "1,914,837"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "1,927,880",
+        "prior_amount": "1,638,698"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "2,910,470",
+        "prior_amount": "2,619,423"
+      },
+      {
+        "description": "Licence income",
+        "amount": "3,420,673",
+        "prior_amount": "3,796,947"
+      },
+      {
+        "description": "Maintenance contracts",
+        "amount": "4,389,758",
+        "prior_amount": "3,687,396"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Salaries and wages",
+        "amount": "58,157",
+        "prior_amount": "62,809"
+      },
+      {
+        "description": "Rent and occupancy",
+        "amount": "52,051",
+        "prior_amount": "43,202"
+      },
+      {
+        "description": "Marketing",
+        "amount": "83,175",
+        "prior_amount": "80,679"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "69,406",
+        "prior_amount": "61,077"
+      },
+      {
+        "description": "IT and software",
+        "amount": "84,670",
+        "prior_amount": "77,896"
+      },
+      {
+        "description": "Professional fees",
+        "amount": "52,257",
+        "prior_amount": "52,257"
+      },
+      {
+        "description": "Travel",
+        "amount": "78,617",
+        "prior_amount": "79,403"
+      },
+      {
+        "description": "Insurance",
+        "amount": "79,375",
+        "prior_amount": "91,281"
+      },
+      {
+        "description": "Utilities",
+        "amount": "56,379",
+        "prior_amount": "52,996"
+      },
+      {
+        "description": "Repairs and maintenance",
+        "amount": "79,225",
+        "prior_amount": "79,225"
+      },
+      {
+        "description": "Training",
+        "amount": "76,184",
+        "prior_amount": "78,469"
+      },
+      {
+        "description": "Telephone and internet",
+        "amount": "77,880",
+        "prior_amount": "72,428"
+      },
+      {
+        "description": "Bank charges",
+        "amount": "88,055",
+        "prior_amount": "81,010"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "51,570",
+        "prior_amount": "45,897"
+      },
+      {
+        "description": "Recruitment",
+        "amount": "52,128",
+        "prior_amount": "45,872"
+      },
+      {
+        "description": "Office supplies",
+        "amount": "66,169",
+        "prior_amount": "68,815"
+      },
+      {
+        "description": "Freight outwards",
+        "amount": "58,434",
+        "prior_amount": "49,668"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "75,659",
+        "prior_amount": "66,579"
+      },
+      {
+        "description": "Entertainment",
+        "amount": "70,635",
+        "prior_amount": "67,809"
+      },
+      {
+        "description": "Research and development",
+        "amount": "60,560",
+        "prior_amount": "63,588"
+      },
+      {
+        "description": "Security",
+        "amount": "53,884",
+        "prior_amount": "45,262"
+      },
+      {
+        "description": "Cleaning",
+        "amount": "68,590",
+        "prior_amount": "56,243"
+      },
+      {
+        "description": "Licences and permits",
+        "amount": "76,809",
+        "prior_amount": "66,823"
+      },
+      {
+        "description": "Postage",
+        "amount": "78,750",
+        "prior_amount": "77,175"
+      },
+      {
+        "description": "Consultancy",
+        "amount": "74,347",
+        "prior_amount": "72,116"
+      },
+      {
+        "description": "Audit fees",
+        "amount": "74,092",
+        "prior_amount": "68,164"
+      },
+      {
+        "description": "Legal fees",
+        "amount": "61,532",
+        "prior_amount": "55,378"
+      },
+      {
+        "description": "Staff welfare",
+        "amount": "78,743",
+        "prior_amount": "85,042"
+      },
+      {
+        "description": "Sales commissions",
+        "amount": "69,324",
+        "prior_amount": "56,845"
+      },
+      {
+        "description": "Warranty costs",
+        "amount": "55,860",
+        "prior_amount": "51,391"
+      },
+      {
+        "description": "Amortisation",
+        "amount": "66,851",
+        "prior_amount": "65,513"
+      },
+      {
+        "description": "Bad debts written off",
+        "amount": "56,800",
+        "prior_amount": "58,504"
+      },
+      {
+        "description": "Donations",
+        "amount": "81,510",
+        "prior_amount": "79,064"
+      },
+      {
+        "description": "Printing",
+        "amount": "72,212",
+        "prior_amount": "58,491"
+      },
+      {
+        "description": "Equipment hire",
+        "amount": "49,373",
+        "prior_amount": "40,979"
+      },
+      {
+        "description": "Software licences",
+        "amount": "60,460",
+        "prior_amount": "53,809"
+      },
+      {
+        "description": "Contract labour",
+        "amount": "61,392",
+        "prior_amount": "61,392"
+      },
+      {
+        "description": "Pension costs",
+        "amount": "68,946",
+        "prior_amount": "70,324"
+      },
+      {
+        "description": "Payroll taxes",
+        "amount": "53,023",
+        "prior_amount": "55,143"
+      },
+      {
+        "description": "Directors fees",
+        "amount": "78,770",
+        "prior_amount": "75,619"
+      },
+      {
+        "description": "Sundry expenses",
+        "amount": "77,122",
+        "prior_amount": "78,664"
+      },
+      {
+        "description": "Website hosting",
+        "amount": "79,531",
+        "prior_amount": "72,373"
+      }
+    ]
+  }
+}

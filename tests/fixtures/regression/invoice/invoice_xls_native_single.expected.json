@@ -1,0 +1,36 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Silverbirch Fine Foods Private Limited",
+    "vendor_address": "671 Cooper Lane, Chennai 600002",
+    "invoice_number": "SI-2026-6090",
+    "invoice_date": "2026-07-15",
+    "due_date": "2026-07-29",
+    "purchase_order_number": "PO-78102",
+    "customer_name": "Rookwell Architects LLP",
+    "currency": "INR",
+    "subtotal": "96,639.14",
+    "tax_amount": "17,395.05",
+    "total_amount": "1,14,034.19"
+  },
+  "line_items": [
+    {
+      "description": "Dark chocolate 70% 2.5kg",
+      "quantity": "17",
+      "unit_price": "3,442.16",
+      "amount": "58,516.72"
+    },
+    {
+      "description": "Parmesan wedge 1kg",
+      "quantity": "5",
+      "unit_price": "2,544.26",
+      "amount": "12,721.30"
+    },
+    {
+      "description": "Plain flour 16kg",
+      "quantity": "16",
+      "unit_price": "1,587.57",
+      "amount": "25,401.12"
+    }
+  ]
+}

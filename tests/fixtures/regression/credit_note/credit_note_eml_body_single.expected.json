@@ -1,0 +1,41 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Jessamine Network Solutions Corp.",
+    "credit_note_number": "CN-2026-456",
+    "credit_note_date": "2026-03-16",
+    "original_invoice_number": "INV-2026-3948",
+    "customer_name": "Wolfridge Hospitality Group Ltd.",
+    "reason": "Short delivery credited",
+    "currency": "CAD",
+    "subtotal": "12,421.14",
+    "tax_amount": "1,614.75",
+    "total_amount": "14,035.89"
+  },
+  "line_items": [
+    {
+      "description": "Headset noise cancelling",
+      "quantity": "21",
+      "unit_price": "184.32",
+      "amount": "3,870.72"
+    },
+    {
+      "description": "SSD 1TB NVMe",
+      "quantity": "1",
+      "unit_price": "199.30",
+      "amount": "199.30"
+    },
+    {
+      "description": "USB-C travel adapter",
+      "quantity": "4",
+      "unit_price": "62.34",
+      "amount": "249.36"
+    },
+    {
+      "description": "27in IPS monitor",
+      "quantity": "16",
+      "unit_price": "506.36",
+      "amount": "8,101.76"
+    }
+  ]
+}

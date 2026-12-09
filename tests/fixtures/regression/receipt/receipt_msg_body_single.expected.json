@@ -1,0 +1,52 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Ashcombe Retail Ltd",
+    "merchant_address": "798 Quarry Street, Hobart TAS 7000",
+    "receipt_number": "07-58553",
+    "transaction_date": "2026-09-30",
+    "currency": "AUD",
+    "subtotal": "1,329.09",
+    "tax_amount": "132.91",
+    "total_amount": "1,462.00",
+    "payment_method": "Amex"
+  },
+  "line_items": [
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "3",
+      "unit_price": "20.68",
+      "amount": "62.04"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "10",
+      "unit_price": "16.70",
+      "amount": "167.00"
+    },
+    {
+      "description": "Sterile gauze 10x10 100",
+      "quantity": "22",
+      "unit_price": "14.77",
+      "amount": "324.94"
+    },
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "6",
+      "unit_price": "8.30",
+      "amount": "49.80"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "19",
+      "unit_price": "26.63",
+      "amount": "505.97"
+    },
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "11",
+      "unit_price": "19.94",
+      "amount": "219.34"
+    }
+  ]
+}

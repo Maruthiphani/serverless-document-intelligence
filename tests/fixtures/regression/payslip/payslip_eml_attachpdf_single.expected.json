@@ -1,0 +1,83 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Vantor Architects Pvt Ltd",
+    "employee_name": "Vihaan Nair",
+    "employee_id": "76512",
+    "department": "Warehouse",
+    "job_title": "Coordinator",
+    "pay_frequency": "Monthly",
+    "pay_period_start": "2026-02-01",
+    "pay_period_end": "2026-02-28",
+    "pay_date": "2026-03-03",
+    "currency": "INR",
+    "gross_pay": "1,12,304.22",
+    "net_pay": "94,110.94",
+    "total_employer_contributions": "9,444.78",
+    "ytd_gross": "2,05,077.43",
+    "ytd_net": "1,86,884.15",
+    "ytd_employer_contributions": "9,444.78",
+    "ytd_taxes": "11,455.03",
+    "ytd_deductions": "6,738.25",
+    "payment_method": "NEFT",
+    "bank_name": "Kilnmoor Bank",
+    "payment_account": "****6337",
+    "total_taxes": "11,455.03",
+    "total_deductions": "6,738.25"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Basic",
+        "amount": "65,120.13",
+        "ytd_amount": "87,930.42"
+      },
+      {
+        "description": "HRA",
+        "amount": "26,048.05",
+        "ytd_amount": "50,526.64"
+      },
+      {
+        "description": "Special Allowance",
+        "amount": "19,536.04",
+        "ytd_amount": "41,956.32"
+      },
+      {
+        "description": "Conveyance",
+        "amount": "1,600.00",
+        "ytd_amount": "24,664.05"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "Income Tax (TDS)",
+        "amount": "11,230.42",
+        "ytd_amount": "11,230.42"
+      },
+      {
+        "description": "Professional Tax",
+        "amount": "224.61",
+        "ytd_amount": "224.61"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Provident Fund",
+        "amount": "6,738.25",
+        "ytd_amount": "6,738.25"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Employer PF",
+        "amount": "6,738.25",
+        "ytd_amount": "6,738.25"
+      },
+      {
+        "description": "Gratuity",
+        "amount": "2,706.53",
+        "ytd_amount": "2,706.53"
+      }
+    ]
+  }
+}

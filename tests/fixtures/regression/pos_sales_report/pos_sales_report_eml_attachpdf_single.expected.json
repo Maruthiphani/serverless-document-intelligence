@@ -1,0 +1,68 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Jessamine Provisions Pty Ltd",
+    "report_date": "2026-10-21",
+    "report_number": "Z-9330",
+    "terminal_id": "T05",
+    "gross_sales": "9,334.82",
+    "discounts_total": "186.70",
+    "refunds_total": "78.87",
+    "net_sales": "9,069.25",
+    "tax_total": "906.93",
+    "total_collected": "9,976.18",
+    "currency": "AUD",
+    "transaction_count": "138"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Merchandise",
+        "quantity": "15",
+        "amount": "1,536.13"
+      },
+      {
+        "category": "Sandwiches",
+        "quantity": "131",
+        "amount": "1,628.89"
+      },
+      {
+        "category": "Hot drinks",
+        "quantity": "85",
+        "amount": "923.78"
+      },
+      {
+        "category": "Salads",
+        "quantity": "68",
+        "amount": "1,856.10"
+      },
+      {
+        "category": "Snacks",
+        "quantity": "231",
+        "amount": "1,352.97"
+      },
+      {
+        "category": "Desserts",
+        "quantity": "179",
+        "amount": "2,036.95"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "59",
+        "amount": "6,995.40"
+      },
+      {
+        "method": "EFTPOS",
+        "count": "66",
+        "amount": "237.30"
+      },
+      {
+        "method": "Credit",
+        "count": "13",
+        "amount": "2,743.48"
+      }
+    ]
+  }
+}

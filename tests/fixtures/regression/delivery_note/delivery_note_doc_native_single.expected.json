@@ -1,0 +1,108 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Fernhollow Fasteners Pty Ltd",
+    "delivery_note_number": "DN360930",
+    "delivery_date": "2026-03-12",
+    "po_number": "PO-74085",
+    "customer_name": "Glenmara Retail Pty Ltd",
+    "delivery_address": "951 Linden Road, Brisbane QLD 4000",
+    "carrier": "StarTrack",
+    "tracking_number": "X16690351105",
+    "total_packages": "2",
+    "total_quantity": "552",
+    "received_by": "Bruno Quaresma"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "IN18102",
+        "description": "Cable ties 300mm 100pk",
+        "unit": "pk",
+        "ordered_qty": "92",
+        "delivered_qty": "92",
+        "backordered_qty": "0",
+        "batch_number": "B2601-29",
+        "rejected_qty": "2",
+        "accepted_qty": "90"
+      },
+      {
+        "item_code": "IN51685",
+        "description": "Steel shims assorted - large",
+        "unit": "pk",
+        "ordered_qty": "73",
+        "delivered_qty": "46",
+        "backordered_qty": "27",
+        "batch_number": "B2661-37",
+        "rejected_qty": "2",
+        "accepted_qty": "44"
+      },
+      {
+        "item_code": "IN71099",
+        "description": "V-belt A42 - twin pack",
+        "unit": "ea",
+        "ordered_qty": "53",
+        "delivered_qty": "46",
+        "backordered_qty": "7",
+        "batch_number": "B2673-47",
+        "rejected_qty": "1",
+        "accepted_qty": "45"
+      },
+      {
+        "item_code": "IN22237",
+        "description": "Pallet stretch film",
+        "unit": "roll",
+        "ordered_qty": "108",
+        "delivered_qty": "83",
+        "backordered_qty": "25",
+        "batch_number": "B2656-96",
+        "rejected_qty": "0",
+        "accepted_qty": "83"
+      },
+      {
+        "item_code": "IN69046",
+        "description": "Cable ties 300mm 100pk - small",
+        "unit": "pk",
+        "ordered_qty": "92",
+        "delivered_qty": "82",
+        "backordered_qty": "10",
+        "batch_number": "B2606-14",
+        "rejected_qty": "0",
+        "accepted_qty": "82"
+      },
+      {
+        "item_code": "IN31301",
+        "description": "Cutting disc 115mm - twin pack",
+        "unit": "ea",
+        "ordered_qty": "30",
+        "delivered_qty": "30",
+        "backordered_qty": "0",
+        "batch_number": "B2632-11",
+        "rejected_qty": "1",
+        "accepted_qty": "29"
+      },
+      {
+        "item_code": "IN15375",
+        "description": "Lubricant spray 400ml",
+        "unit": "ea",
+        "ordered_qty": "119",
+        "delivered_qty": "119",
+        "backordered_qty": "0",
+        "batch_number": "B2697-97",
+        "rejected_qty": "0",
+        "accepted_qty": "119"
+      },
+      {
+        "item_code": "IN70194",
+        "description": "Bearing 6204-2RS - large",
+        "unit": "ea",
+        "ordered_qty": "112",
+        "delivered_qty": "54",
+        "backordered_qty": "58",
+        "batch_number": "B2600-47",
+        "rejected_qty": "0",
+        "accepted_qty": "54"
+      }
+    ]
+  }
+}

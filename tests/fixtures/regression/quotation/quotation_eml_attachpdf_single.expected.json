@@ -1,0 +1,41 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Umberfield Medical Supplies Ltd",
+    "quote_number": "Q-91311",
+    "quote_date": "2026-01-14",
+    "valid_until": "2026-02-13",
+    "customer_name": "Saltmarsh Hospitality Group Ltd",
+    "currency": "GBP",
+    "subtotal": "321.30",
+    "discount_amount": "9.64",
+    "tax_amount": "62.33",
+    "total_amount": "373.99"
+  },
+  "line_items": [
+    {
+      "description": "Nitrile exam gloves M 100",
+      "quantity": "22",
+      "unit_price": "6.91",
+      "amount": "152.02"
+    },
+    {
+      "description": "Cotton swabs sterile 100",
+      "quantity": "10",
+      "unit_price": "5.21",
+      "amount": "52.10"
+    },
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "3",
+      "unit_price": "27.55",
+      "amount": "82.65"
+    },
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "3",
+      "unit_price": "11.51",
+      "amount": "34.53"
+    }
+  ]
+}

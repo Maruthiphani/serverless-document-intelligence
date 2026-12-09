@@ -1,0 +1,42 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Vantor Stationers plc",
+    "merchant_address": "238 Chapel Road, Glasgow G2 3BZ",
+    "receipt_number": "01-72138",
+    "transaction_date": "2026-10-02",
+    "currency": "GBP",
+    "subtotal": "856.07",
+    "tax_amount": "171.21",
+    "total_amount": "1,027.28",
+    "payment_method": "Cash",
+    "amount_tendered": "1,032.00",
+    "change_due": "4.72"
+  },
+  "line_items": [
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "17",
+      "unit_price": "23.35",
+      "amount": "396.95"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "8",
+      "unit_price": "30.91",
+      "amount": "247.28"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "1",
+      "unit_price": "30.01",
+      "amount": "30.01"
+    },
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "19",
+      "unit_price": "9.57",
+      "amount": "181.83"
+    }
+  ]
+}

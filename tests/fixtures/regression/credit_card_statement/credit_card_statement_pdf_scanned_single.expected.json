@@ -1,0 +1,80 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Upland Card Services",
+    "cardholder_name": "Bram Haverford",
+    "card_number": "XXXX XXXX XXXX 7362",
+    "statement_date": "2026-05-31",
+    "payment_due_date": "2026-06-21",
+    "currency": "AUD",
+    "previous_balance": "2,290.97",
+    "payments_credits": "916.39",
+    "purchases_total": "1,110.03",
+    "fees_total": "10.98",
+    "interest_total": "26.12",
+    "new_balance": "2,521.71",
+    "minimum_payment": "75.65",
+    "credit_limit": "7,500.00",
+    "available_credit": "4,978.29"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-05-03",
+        "description": "Payment received - thank you",
+        "amount": "-916.39",
+        "posting_date": "2026-05-04",
+        "reference": "TX87255395"
+      },
+      {
+        "date": "2026-05-03",
+        "description": "Ashcombe Pharmacy",
+        "amount": "374.07",
+        "posting_date": "2026-05-04",
+        "reference": "TX26157032"
+      },
+      {
+        "date": "2026-05-04",
+        "description": "Quillfeather Pharmacy",
+        "amount": "34.16",
+        "posting_date": "2026-05-05",
+        "reference": "TX12448594"
+      },
+      {
+        "date": "2026-05-15",
+        "description": "Wolfridge Hotels",
+        "amount": "201.93",
+        "posting_date": "2026-05-16",
+        "reference": "TX12380485"
+      },
+      {
+        "date": "2026-05-20",
+        "description": "Silverbirch Hardware",
+        "amount": "264.77",
+        "posting_date": "2026-05-21",
+        "reference": "TX56837919"
+      },
+      {
+        "date": "2026-05-24",
+        "description": "Kilnmoor Air",
+        "amount": "235.10",
+        "posting_date": "2026-05-25",
+        "reference": "TX89389352"
+      },
+      {
+        "date": "2026-05-31",
+        "description": "Foreign transaction fee",
+        "amount": "10.98",
+        "posting_date": "2026-06-01",
+        "reference": "TX27759288"
+      },
+      {
+        "date": "2026-05-31",
+        "description": "Interest charge on purchases",
+        "amount": "26.12",
+        "posting_date": "2026-06-01",
+        "reference": "TX86247020"
+      }
+    ]
+  }
+}

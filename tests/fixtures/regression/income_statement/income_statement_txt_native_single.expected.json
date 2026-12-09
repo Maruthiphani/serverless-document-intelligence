@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Bellmere Architects Ltd",
+    "currency": "GBP",
+    "period_end": "2025-12-31",
+    "revenue": "2,448,561",
+    "cost_of_sales": "1,322,222",
+    "gross_profit": "1,126,339",
+    "total_operating_expenses": "545,682",
+    "operating_income": "580,657",
+    "other_income": "4,076",
+    "interest_expense": "13,973",
+    "income_before_tax": "570,760",
+    "income_tax": "142,690",
+    "net_income": "428,070"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "802,983",
+        "prior_amount": "915,400"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "1,645,578",
+        "prior_amount": "1,513,931"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Telephone and internet",
+        "amount": "93,487",
+        "prior_amount": "90,682"
+      },
+      {
+        "description": "IT and software",
+        "amount": "102,863",
+        "prior_amount": "102,863"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "98,782",
+        "prior_amount": "93,842"
+      },
+      {
+        "description": "Professional fees",
+        "amount": "110,828",
+        "prior_amount": "119,694"
+      },
+      {
+        "description": "Insurance",
+        "amount": "70,218",
+        "prior_amount": "67,409"
+      },
+      {
+        "description": "Salaries and wages",
+        "amount": "69,504",
+        "prior_amount": "66,028"
+      }
+    ]
+  }
+}

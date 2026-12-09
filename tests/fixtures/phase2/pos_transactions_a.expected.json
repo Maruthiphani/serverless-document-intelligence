@@ -1,0 +1,85 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Northgate Books",
+    "report_date": "2026-12-04",
+    "total_sales": "425.93",
+    "total_refunds": "-31.49",
+    "net_total": "394.44",
+    "transaction_count": "10"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "09:14",
+        "receipt_number": "R-50211",
+        "type": "Sale",
+        "payment_method": "Card",
+        "amount": "42.50"
+      },
+      {
+        "time": "09:31",
+        "receipt_number": "R-50212",
+        "type": "Sale",
+        "payment_method": "Cash",
+        "amount": "12.99"
+      },
+      {
+        "time": "10:02",
+        "receipt_number": "R-50213",
+        "type": "Sale",
+        "payment_method": "Card",
+        "amount": "89.97"
+      },
+      {
+        "time": "10:45",
+        "receipt_number": "R-50214",
+        "type": "Refund",
+        "payment_method": "Card",
+        "amount": "-18.99"
+      },
+      {
+        "time": "11:20",
+        "receipt_number": "R-50215",
+        "type": "Sale",
+        "payment_method": "Card",
+        "amount": "24.00"
+      },
+      {
+        "time": "12:05",
+        "receipt_number": "R-50216",
+        "type": "Sale",
+        "payment_method": "Mobile",
+        "amount": "56.48"
+      },
+      {
+        "time": "13:40",
+        "receipt_number": "R-50217",
+        "type": "Refund",
+        "payment_method": "Cash",
+        "amount": "-12.50"
+      },
+      {
+        "time": "14:12",
+        "receipt_number": "R-50218",
+        "type": "Sale",
+        "payment_method": "Card",
+        "amount": "130.25"
+      },
+      {
+        "time": "15:33",
+        "receipt_number": "R-50219",
+        "type": "Sale",
+        "payment_method": "Cash",
+        "amount": "7.99"
+      },
+      {
+        "time": "16:50",
+        "receipt_number": "R-50220",
+        "type": "Sale",
+        "payment_method": "Card",
+        "amount": "61.75"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Kilnmoor Property Services Inc.",
+    "currency": "CAD",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "2,487,615",
+    "total_non_current_assets": "2,583,984",
+    "total_assets": "5,071,599",
+    "total_current_liabilities": "1,357,081",
+    "total_non_current_liabilities": "634,575",
+    "total_liabilities": "1,991,656",
+    "total_equity": "3,079,943",
+    "total_liabilities_and_equity": "5,071,599"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "481,670",
+        "prior_amount": "491,303"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "544,424",
+        "prior_amount": "620,643"
+      },
+      {
+        "description": "Inventories",
+        "amount": "935,315",
+        "prior_amount": "916,608"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "526,206",
+        "prior_amount": "505,157"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "1,945,132",
+        "prior_amount": "1,711,716"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "368,334",
+        "prior_amount": "412,534"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "270,518",
+        "prior_amount": "278,633"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "407,199",
+        "prior_amount": "415,342"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "178,294",
+        "prior_amount": "185,425"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "448,199",
+        "prior_amount": "403,379"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "323,389",
+        "prior_amount": "326,622"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "430,807",
+        "prior_amount": "370,494"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "203,768",
+        "prior_amount": "232,295"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "137,000",
+        "prior_amount": "137,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "2,942,943",
+        "prior_amount": "2,866,037"
+      }
+    ]
+  }
+}

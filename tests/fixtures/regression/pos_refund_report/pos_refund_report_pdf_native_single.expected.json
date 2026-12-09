@@ -1,0 +1,70 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Pellucid Stationers Limited",
+    "report_date": "2026-04-27",
+    "currency": "EUR",
+    "total_refunds": "629.59",
+    "refund_count": "8"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-04-22",
+        "receipt_number": "814-20886",
+        "item": "Whiteboard markers 4pk",
+        "reason": "Changed mind",
+        "amount": "7.62"
+      },
+      {
+        "date": "2026-04-22",
+        "receipt_number": "148-37815",
+        "item": "A4 copier paper 80gsm",
+        "reason": "Faulty",
+        "amount": "48.79"
+      },
+      {
+        "date": "2026-04-22",
+        "receipt_number": "617-38003",
+        "item": "Stapler heavy duty",
+        "reason": "Changed mind",
+        "amount": "88.38"
+      },
+      {
+        "date": "2026-04-23",
+        "receipt_number": "827-31397",
+        "item": "Sticky notes 76x76 12pk",
+        "reason": "Wrong size",
+        "amount": "50.18"
+      },
+      {
+        "date": "2026-04-24",
+        "receipt_number": "996-79790",
+        "item": "Document wallets 50pk",
+        "reason": "Faulty",
+        "amount": "50.70"
+      },
+      {
+        "date": "2026-04-24",
+        "receipt_number": "124-83722",
+        "item": "Label tape 12mm",
+        "reason": "Wrong size",
+        "amount": "120.19"
+      },
+      {
+        "date": "2026-04-26",
+        "receipt_number": "912-81660",
+        "item": "Archive boxes 10pk",
+        "reason": "Changed mind",
+        "amount": "137.18"
+      },
+      {
+        "date": "2026-04-27",
+        "receipt_number": "516-65095",
+        "item": "Shredder bags 100pk",
+        "reason": "Faulty",
+        "amount": "126.55"
+      }
+    ]
+  }
+}

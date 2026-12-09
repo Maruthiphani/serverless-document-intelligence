@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Larchmont Hospitality Group Limited",
+    "currency": "EUR",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "356,665",
+    "net_cash_investing": "-337,203",
+    "net_cash_financing": "6,869",
+    "fx_effect": "6,667",
+    "net_change_in_cash": "32,998",
+    "cash_beginning": "538,158",
+    "cash_end": "571,156"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "294,884",
+        "prior_amount": "250,651"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "89,531",
+        "prior_amount": "99,379"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-24,619",
+        "prior_amount": "-20,433"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "25,254",
+        "prior_amount": "24,748"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "19,011",
+        "prior_amount": "19,201"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-47,396",
+        "prior_amount": "-37,916"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-346,393",
+        "prior_amount": "-325,609"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "5,331",
+        "prior_amount": "6,183"
+      },
+      {
+        "description": "Interest received",
+        "amount": "3,859",
+        "prior_amount": "3,087"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "156,624",
+        "prior_amount": "158,190"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-78,743",
+        "prior_amount": "-81,105"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-45,969",
+        "prior_amount": "-49,646"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-25,043",
+        "prior_amount": "-26,796"
+      }
+    ]
+  }
+}

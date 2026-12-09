@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Bellmere Holdings Limited",
+    "currency": "EUR",
+    "period_end": "2025-12-31",
+    "revenue": "4,855,281",
+    "cost_of_sales": "2,233,429",
+    "gross_profit": "2,621,852",
+    "total_operating_expenses": "1,036,076",
+    "operating_income": "1,585,776",
+    "other_income": "24,102",
+    "interest_expense": "39,652",
+    "income_before_tax": "1,570,226",
+    "income_tax": "392,556",
+    "net_income": "1,177,670"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "2,612,385",
+        "prior_amount": "2,272,774"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "2,242,896",
+        "prior_amount": "2,377,469"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Subscriptions",
+        "amount": "212,933",
+        "prior_amount": "208,674"
+      },
+      {
+        "description": "Freight outwards",
+        "amount": "173,413",
+        "prior_amount": "156,071"
+      },
+      {
+        "description": "Training",
+        "amount": "133,481",
+        "prior_amount": "137,485"
+      },
+      {
+        "description": "Telephone and internet",
+        "amount": "169,893",
+        "prior_amount": "178,387"
+      },
+      {
+        "description": "Salaries and wages",
+        "amount": "133,857",
+        "prior_amount": "112,439"
+      },
+      {
+        "description": "Rent and occupancy",
+        "amount": "212,499",
+        "prior_amount": "214,623"
+      }
+    ]
+  }
+}

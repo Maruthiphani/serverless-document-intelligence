@@ -1,0 +1,122 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Northwind Components Inc.",
+    "statement_date": "2026-12-31",
+    "total_current_assets": "61,800",
+    "total_non_current_assets": "61,500",
+    "total_assets": "123,300",
+    "total_current_liabilities": "28,100",
+    "total_non_current_liabilities": "41,400",
+    "total_liabilities": "69,500",
+    "total_equity": "53,800",
+    "total_liabilities_and_equity": "123,300"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "18,420",
+        "prior_amount": "15,100"
+      },
+      {
+        "description": "Accounts receivable, net",
+        "amount": "24,310",
+        "prior_amount": "21,880"
+      },
+      {
+        "description": "Inventories",
+        "amount": "16,950",
+        "prior_amount": "17,420"
+      },
+      {
+        "description": "Prepaid expenses",
+        "amount": "2,120",
+        "prior_amount": "1,980"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "72,400",
+        "prior_amount": "68,900"
+      },
+      {
+        "description": "Accumulated depreciation",
+        "amount": "(21,650)",
+        "prior_amount": "(18,200)"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "9,300",
+        "prior_amount": "10,100"
+      },
+      {
+        "description": "Deferred tax assets",
+        "amount": "1,450",
+        "prior_amount": "1,320"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Accounts payable",
+        "amount": "14,280",
+        "prior_amount": "13,120"
+      },
+      {
+        "description": "Accrued liabilities",
+        "amount": "6,940",
+        "prior_amount": "6,310"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "5,000",
+        "prior_amount": "6,500"
+      },
+      {
+        "description": "Income taxes payable",
+        "amount": "1,880",
+        "prior_amount": "1,490"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term debt",
+        "amount": "32,500",
+        "prior_amount": "35,000"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "6,200",
+        "prior_amount": "6,800"
+      },
+      {
+        "description": "Deferred tax liabilities",
+        "amount": "2,700",
+        "prior_amount": "2,410"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Common stock",
+        "amount": "10,000",
+        "prior_amount": "10,000"
+      },
+      {
+        "description": "Additional paid-in capital",
+        "amount": "14,200",
+        "prior_amount": "13,800"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "32,600",
+        "prior_amount": "25,070"
+      },
+      {
+        "description": "Treasury stock",
+        "amount": "(3,000)",
+        "prior_amount": "(2,000)"
+      }
+    ]
+  }
+}

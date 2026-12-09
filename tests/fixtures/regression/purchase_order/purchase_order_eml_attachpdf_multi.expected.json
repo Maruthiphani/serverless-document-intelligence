@@ -1,0 +1,293 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Bellmere Retail Pvt Ltd",
+    "po_number": "PO-626920",
+    "order_date": "2026-08-20",
+    "delivery_date": "2026-08-28",
+    "supplier_name": "Netherby Fasteners LLP",
+    "currency": "INR",
+    "subtotal": "7,07,113.46",
+    "tax_amount": "1,27,280.42",
+    "shipping_amount": "9,021.28",
+    "total_amount": "8,43,415.16"
+  },
+  "line_items": [
+    {
+      "description": "Nitrile safety gloves L",
+      "quantity": "6",
+      "unit_price": "1,121.64",
+      "amount": "6,729.84"
+    },
+    {
+      "description": "Nitrile safety gloves L - large",
+      "quantity": "14",
+      "unit_price": "1,402.79",
+      "amount": "19,639.06"
+    },
+    {
+      "description": "Pipe clamp 50mm - twin pack",
+      "quantity": "1",
+      "unit_price": "200.82",
+      "amount": "200.82"
+    },
+    {
+      "description": "Cutting disc 115mm - large",
+      "quantity": "10",
+      "unit_price": "108.17",
+      "amount": "1,081.70"
+    },
+    {
+      "description": "Cable ties 300mm 100pk - twin pack",
+      "quantity": "20",
+      "unit_price": "392.37",
+      "amount": "7,847.40"
+    },
+    {
+      "description": "Pallet stretch film - blue",
+      "quantity": "18",
+      "unit_price": "2,087.91",
+      "amount": "37,582.38"
+    },
+    {
+      "description": "Ear defenders SNR 30 - large",
+      "quantity": "11",
+      "unit_price": "1,282.54",
+      "amount": "14,107.94"
+    },
+    {
+      "description": "Hex bolt M10x40 zinc - blue",
+      "quantity": "14",
+      "unit_price": "1,511.51",
+      "amount": "21,161.14"
+    },
+    {
+      "description": "V-belt A42 - grade A",
+      "quantity": "15",
+      "unit_price": "764.24",
+      "amount": "11,463.60"
+    },
+    {
+      "description": "Nitrile safety gloves L - bulk",
+      "quantity": "6",
+      "unit_price": "1,584.60",
+      "amount": "9,507.60"
+    },
+    {
+      "description": "Pipe clamp 50mm - blue",
+      "quantity": "19",
+      "unit_price": "205.91",
+      "amount": "3,912.29"
+    },
+    {
+      "description": "Lubricant spray 400ml - grade A",
+      "quantity": "9",
+      "unit_price": "556.03",
+      "amount": "5,004.27"
+    },
+    {
+      "description": "Hi-vis vest class 2 - grey",
+      "quantity": "3",
+      "unit_price": "545.98",
+      "amount": "1,637.94"
+    },
+    {
+      "description": "Hydraulic hose 3/8in - small",
+      "quantity": "4",
+      "unit_price": "899.60",
+      "amount": "3,598.40"
+    },
+    {
+      "description": "Ear defenders SNR 30 - grey",
+      "quantity": "22",
+      "unit_price": "860.78",
+      "amount": "18,937.16"
+    },
+    {
+      "description": "Ear defenders SNR 30",
+      "quantity": "24",
+      "unit_price": "1,222.69",
+      "amount": "29,344.56"
+    },
+    {
+      "description": "Lubricant spray 400ml - blue",
+      "quantity": "2",
+      "unit_price": "599.10",
+      "amount": "1,198.20"
+    },
+    {
+      "description": "Pallet stretch film - large",
+      "quantity": "13",
+      "unit_price": "2,211.72",
+      "amount": "28,752.36"
+    },
+    {
+      "description": "Steel shims assorted - grey",
+      "quantity": "7",
+      "unit_price": "1,594.46",
+      "amount": "11,161.22"
+    },
+    {
+      "description": "Steel shims assorted",
+      "quantity": "16",
+      "unit_price": "1,132.58",
+      "amount": "18,121.28"
+    },
+    {
+      "description": "Hex bolt M10x40 zinc - small",
+      "quantity": "15",
+      "unit_price": "1,981.47",
+      "amount": "29,722.05"
+    },
+    {
+      "description": "V-belt A42",
+      "quantity": "16",
+      "unit_price": "946.20",
+      "amount": "15,139.20"
+    },
+    {
+      "description": "Steel shims assorted - bulk",
+      "quantity": "5",
+      "unit_price": "1,135.57",
+      "amount": "5,677.85"
+    },
+    {
+      "description": "Welding rod E6013 5kg - bulk",
+      "quantity": "7",
+      "unit_price": "2,122.10",
+      "amount": "14,854.70"
+    },
+    {
+      "description": "Hi-vis vest class 2",
+      "quantity": "4",
+      "unit_price": "709.72",
+      "amount": "2,838.88"
+    },
+    {
+      "description": "Pipe clamp 50mm - large",
+      "quantity": "6",
+      "unit_price": "214.34",
+      "amount": "1,286.04"
+    },
+    {
+      "description": "Hex bolt M10x40 zinc",
+      "quantity": "16",
+      "unit_price": "1,139.44",
+      "amount": "18,231.04"
+    },
+    {
+      "description": "Cable ties 300mm 100pk - grey",
+      "quantity": "11",
+      "unit_price": "619.66",
+      "amount": "6,816.26"
+    },
+    {
+      "description": "Lubricant spray 400ml - twin pack",
+      "quantity": "1",
+      "unit_price": "470.47",
+      "amount": "470.47"
+    },
+    {
+      "description": "Cutting disc 115mm - twin pack",
+      "quantity": "12",
+      "unit_price": "230.40",
+      "amount": "2,764.80"
+    },
+    {
+      "description": "Hydraulic hose 3/8in - blue",
+      "quantity": "3",
+      "unit_price": "1,273.60",
+      "amount": "3,820.80"
+    },
+    {
+      "description": "Hydraulic hose 3/8in - grade A",
+      "quantity": "5",
+      "unit_price": "1,216.82",
+      "amount": "6,084.10"
+    },
+    {
+      "description": "Hi-vis vest class 2 - blue",
+      "quantity": "1",
+      "unit_price": "543.22",
+      "amount": "543.22"
+    },
+    {
+      "description": "Welding rod E6013 5kg - grade A",
+      "quantity": "9",
+      "unit_price": "3,247.89",
+      "amount": "29,231.01"
+    },
+    {
+      "description": "Pipe clamp 50mm - bulk",
+      "quantity": "6",
+      "unit_price": "236.74",
+      "amount": "1,420.44"
+    },
+    {
+      "description": "Hex bolt M10x40 zinc - large",
+      "quantity": "18",
+      "unit_price": "2,150.92",
+      "amount": "38,716.56"
+    },
+    {
+      "description": "Welding rod E6013 5kg - small",
+      "quantity": "18",
+      "unit_price": "3,415.54",
+      "amount": "61,479.72"
+    },
+    {
+      "description": "Pipe clamp 50mm",
+      "quantity": "9",
+      "unit_price": "432.36",
+      "amount": "3,891.24"
+    },
+    {
+      "description": "Hydraulic hose 3/8in - grey",
+      "quantity": "7",
+      "unit_price": "1,447.18",
+      "amount": "10,130.26"
+    },
+    {
+      "description": "Nitrile safety gloves L - small",
+      "quantity": "4",
+      "unit_price": "913.31",
+      "amount": "3,653.24"
+    },
+    {
+      "description": "Hydraulic hose 3/8in - large",
+      "quantity": "4",
+      "unit_price": "1,205.33",
+      "amount": "4,821.32"
+    },
+    {
+      "description": "Ear defenders SNR 30 - bulk",
+      "quantity": "10",
+      "unit_price": "1,586.54",
+      "amount": "15,865.40"
+    },
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "4",
+      "unit_price": "11,490.87",
+      "amount": "45,963.48"
+    },
+    {
+      "description": "Torque wrench 3/8in drive - blue",
+      "quantity": "7",
+      "unit_price": "12,393.87",
+      "amount": "86,757.09"
+    },
+    {
+      "description": "Welding rod E6013 5kg - blue",
+      "quantity": "14",
+      "unit_price": "3,065.01",
+      "amount": "42,910.14"
+    },
+    {
+      "description": "Cable ties 300mm 100pk - small",
+      "quantity": "7",
+      "unit_price": "433.57",
+      "amount": "3,034.99"
+    }
+  ]
+}

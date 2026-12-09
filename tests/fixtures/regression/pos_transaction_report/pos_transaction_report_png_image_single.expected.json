@@ -1,0 +1,142 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Glenmara Stationers Pty Ltd",
+    "report_date": "2026-01-08",
+    "currency": "AUD",
+    "total_sales": "1,873.71",
+    "total_refunds": "5.21",
+    "net_total": "1,868.50",
+    "transaction_count": "18"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "07:20",
+        "receipt_number": "R51971",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "71.87"
+      },
+      {
+        "time": "09:04",
+        "receipt_number": "R51972",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "14.91"
+      },
+      {
+        "time": "09:51",
+        "receipt_number": "R51973",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "35.88"
+      },
+      {
+        "time": "10:54",
+        "receipt_number": "R51974",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "150.90"
+      },
+      {
+        "time": "12:40",
+        "receipt_number": "R51975",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "208.59"
+      },
+      {
+        "time": "13:04",
+        "receipt_number": "R51976",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "156.98"
+      },
+      {
+        "time": "14:15",
+        "receipt_number": "R51977",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "57.42"
+      },
+      {
+        "time": "15:26",
+        "receipt_number": "R51978",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "89.85"
+      },
+      {
+        "time": "15:37",
+        "receipt_number": "R51979",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "203.70"
+      },
+      {
+        "time": "16:57",
+        "receipt_number": "R51980",
+        "type": "refund",
+        "payment_method": "Card",
+        "amount": "-5.21"
+      },
+      {
+        "time": "17:01",
+        "receipt_number": "R51981",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "120.14"
+      },
+      {
+        "time": "17:30",
+        "receipt_number": "R51982",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "89.91"
+      },
+      {
+        "time": "18:11",
+        "receipt_number": "R51983",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "204.74"
+      },
+      {
+        "time": "18:32",
+        "receipt_number": "R51984",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "100.89"
+      },
+      {
+        "time": "19:03",
+        "receipt_number": "R51985",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "47.32"
+      },
+      {
+        "time": "20:03",
+        "receipt_number": "R51986",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "195.42"
+      },
+      {
+        "time": "20:09",
+        "receipt_number": "R51987",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "48.49"
+      },
+      {
+        "time": "20:43",
+        "receipt_number": "R51988",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "76.70"
+      }
+    ]
+  }
+}

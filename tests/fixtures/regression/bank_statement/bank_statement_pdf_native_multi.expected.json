@@ -1,0 +1,370 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Zephyrine Savings Bank",
+    "account_holder": "Greta Castellano",
+    "account_number": "****7258",
+    "statement_date": "2026-07-01",
+    "period_start": "2026-06-01",
+    "period_end": "2026-06-30",
+    "currency": "AUD",
+    "opening_balance": "4,427.00",
+    "total_credits": "9,613.18",
+    "total_debits": "11,863.03",
+    "closing_balance": "2,177.15"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-06-01",
+        "description": "BPAY Upland",
+        "reference": "403105",
+        "credit": "494.60",
+        "balance": "4,921.60"
+      },
+      {
+        "date": "2026-06-01",
+        "description": "BPAY Ashcombe",
+        "reference": "713262",
+        "debit": "299.89",
+        "balance": "4,621.71"
+      },
+      {
+        "date": "2026-06-03",
+        "description": "BPAY Duskvale",
+        "reference": "273390",
+        "debit": "166.34",
+        "balance": "4,455.37"
+      },
+      {
+        "date": "2026-06-04",
+        "description": "Osko payment Yarrowby",
+        "reference": "394536",
+        "credit": "201.79",
+        "balance": "4,657.16"
+      },
+      {
+        "date": "2026-06-04",
+        "description": "Osko payment Jessamine",
+        "reference": "864103",
+        "debit": "270.65",
+        "balance": "4,386.51"
+      },
+      {
+        "date": "2026-06-05",
+        "description": "Direct debit Ivorydale",
+        "reference": "456455",
+        "credit": "538.46",
+        "balance": "4,924.97"
+      },
+      {
+        "date": "2026-06-05",
+        "description": "Direct debit Hollinbrook",
+        "reference": "900628",
+        "credit": "261.23",
+        "balance": "5,186.20"
+      },
+      {
+        "date": "2026-06-06",
+        "description": "ATM withdrawal Duskvale",
+        "reference": "973409",
+        "credit": "360.93",
+        "balance": "5,547.13"
+      },
+      {
+        "date": "2026-06-06",
+        "description": "EFTPOS Jessamine",
+        "reference": "374445",
+        "debit": "405.25",
+        "balance": "5,141.88"
+      },
+      {
+        "date": "2026-06-07",
+        "description": "BPAY Tarnwick",
+        "reference": "739781",
+        "debit": "515.77",
+        "balance": "4,626.11"
+      },
+      {
+        "date": "2026-06-07",
+        "description": "Osko payment Ivorydale",
+        "reference": "232627",
+        "debit": "231.06",
+        "balance": "4,395.05"
+      },
+      {
+        "date": "2026-06-07",
+        "description": "ATM withdrawal Duskvale",
+        "reference": "886619",
+        "credit": "487.48",
+        "balance": "4,882.53"
+      },
+      {
+        "date": "2026-06-08",
+        "description": "BPAY Ashcombe",
+        "reference": "704996",
+        "debit": "513.33",
+        "balance": "4,369.20"
+      },
+      {
+        "date": "2026-06-08",
+        "description": "Direct debit Rookwell",
+        "reference": "905781",
+        "debit": "288.48",
+        "balance": "4,080.72"
+      },
+      {
+        "date": "2026-06-08",
+        "description": "EFTPOS Duskvale",
+        "reference": "453067",
+        "debit": "72.64",
+        "balance": "4,008.08"
+      },
+      {
+        "date": "2026-06-08",
+        "description": "Direct debit Corrowan",
+        "reference": "322613",
+        "debit": "548.28",
+        "balance": "3,459.80"
+      },
+      {
+        "date": "2026-06-09",
+        "description": "EFTPOS Kilnmoor",
+        "reference": "396020",
+        "debit": "514.86",
+        "balance": "2,944.94"
+      },
+      {
+        "date": "2026-06-10",
+        "description": "Direct debit Hollinbrook",
+        "reference": "788649",
+        "debit": "422.11",
+        "balance": "2,522.83"
+      },
+      {
+        "date": "2026-06-10",
+        "description": "ATM withdrawal Thornbury",
+        "reference": "569181",
+        "debit": "559.80",
+        "balance": "1,963.03"
+      },
+      {
+        "date": "2026-06-11",
+        "description": "EFTPOS Umberfield",
+        "reference": "742339",
+        "debit": "100.57",
+        "balance": "1,862.46"
+      },
+      {
+        "date": "2026-06-14",
+        "description": "Direct debit Emberline",
+        "reference": "530553",
+        "debit": "432.75",
+        "balance": "1,429.71"
+      },
+      {
+        "date": "2026-06-14",
+        "description": "ATM withdrawal Vantor",
+        "reference": "827477",
+        "debit": "296.53",
+        "balance": "1,133.18"
+      },
+      {
+        "date": "2026-06-15",
+        "description": "EFTPOS Rookwell",
+        "reference": "955344",
+        "debit": "311.02",
+        "balance": "822.16"
+      },
+      {
+        "date": "2026-06-15",
+        "description": "Direct debit Vantor",
+        "reference": "698442",
+        "debit": "75.61",
+        "balance": "746.55"
+      },
+      {
+        "date": "2026-06-16",
+        "description": "Direct debit Ashcombe",
+        "reference": "462052",
+        "debit": "440.16",
+        "balance": "306.39"
+      },
+      {
+        "date": "2026-06-16",
+        "description": "Salary Orchardine",
+        "reference": "107020",
+        "credit": "5,472.55",
+        "balance": "5,778.94"
+      },
+      {
+        "date": "2026-06-16",
+        "description": "Osko payment Tarnwick",
+        "reference": "630493",
+        "credit": "148.94",
+        "balance": "5,927.88"
+      },
+      {
+        "date": "2026-06-16",
+        "description": "BPAY Netherby",
+        "reference": "831480",
+        "credit": "423.30",
+        "balance": "6,351.18"
+      },
+      {
+        "date": "2026-06-18",
+        "description": "BPAY Bellmere",
+        "reference": "792039",
+        "debit": "451.58",
+        "balance": "5,899.60"
+      },
+      {
+        "date": "2026-06-18",
+        "description": "EFTPOS Larchmont",
+        "reference": "109150",
+        "debit": "92.10",
+        "balance": "5,807.50"
+      },
+      {
+        "date": "2026-06-19",
+        "description": "BPAY Fernhollow",
+        "reference": "487045",
+        "credit": "396.60",
+        "balance": "6,204.10"
+      },
+      {
+        "date": "2026-06-21",
+        "description": "Osko payment Upland",
+        "reference": "453930",
+        "debit": "440.18",
+        "balance": "5,763.92"
+      },
+      {
+        "date": "2026-06-22",
+        "description": "Osko payment Wolfridge",
+        "reference": "955015",
+        "debit": "365.28",
+        "balance": "5,398.64"
+      },
+      {
+        "date": "2026-06-23",
+        "description": "BPAY Thornbury",
+        "reference": "624855",
+        "debit": "401.14",
+        "balance": "4,997.50"
+      },
+      {
+        "date": "2026-06-23",
+        "description": "ATM withdrawal Orchardine",
+        "reference": "470863",
+        "credit": "384.56",
+        "balance": "5,382.06"
+      },
+      {
+        "date": "2026-06-23",
+        "description": "Direct debit Marrowgate",
+        "reference": "148545",
+        "debit": "185.89",
+        "balance": "5,196.17"
+      },
+      {
+        "date": "2026-06-23",
+        "description": "BPAY Orchardine",
+        "reference": "559690",
+        "credit": "442.74",
+        "balance": "5,638.91"
+      },
+      {
+        "date": "2026-06-23",
+        "description": "ATM withdrawal Ashcombe",
+        "reference": "738320",
+        "debit": "490.91",
+        "balance": "5,148.00"
+      },
+      {
+        "date": "2026-06-24",
+        "description": "Direct debit Bellmere",
+        "reference": "861269",
+        "debit": "567.06",
+        "balance": "4,580.94"
+      },
+      {
+        "date": "2026-06-25",
+        "description": "Osko payment Duskvale",
+        "reference": "686271",
+        "debit": "522.90",
+        "balance": "4,058.04"
+      },
+      {
+        "date": "2026-06-26",
+        "description": "Osko payment Netherby",
+        "reference": "786798",
+        "debit": "543.82",
+        "balance": "3,514.22"
+      },
+      {
+        "date": "2026-06-26",
+        "description": "ATM withdrawal Pellucid",
+        "reference": "284235",
+        "debit": "322.46",
+        "balance": "3,191.76"
+      },
+      {
+        "date": "2026-06-27",
+        "description": "Direct debit Rookwell",
+        "reference": "655788",
+        "debit": "33.86",
+        "balance": "3,157.90"
+      },
+      {
+        "date": "2026-06-27",
+        "description": "Osko payment Zephyrine",
+        "reference": "455794",
+        "debit": "343.13",
+        "balance": "2,814.77"
+      },
+      {
+        "date": "2026-06-27",
+        "description": "Osko payment Zephyrine",
+        "reference": "688589",
+        "debit": "163.68",
+        "balance": "2,651.09"
+      },
+      {
+        "date": "2026-06-28",
+        "description": "Osko payment Thornbury",
+        "reference": "495466",
+        "debit": "119.02",
+        "balance": "2,532.07"
+      },
+      {
+        "date": "2026-06-29",
+        "description": "Direct debit Hollinbrook",
+        "reference": "254527",
+        "debit": "84.02",
+        "balance": "2,448.05"
+      },
+      {
+        "date": "2026-06-29",
+        "description": "Direct debit Hollinbrook",
+        "reference": "768929",
+        "debit": "43.51",
+        "balance": "2,404.54"
+      },
+      {
+        "date": "2026-06-30",
+        "description": "ATM withdrawal Thornbury",
+        "reference": "699088",
+        "debit": "214.43",
+        "balance": "2,190.11"
+      },
+      {
+        "date": "2026-06-30",
+        "description": "Direct debit Verdance",
+        "reference": "904678",
+        "debit": "12.96",
+        "balance": "2,177.15"
+      }
+    ]
+  }
+}

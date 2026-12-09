@@ -1,0 +1,83 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Thornbury Bank",
+    "account_holder": "Jonah Sundqvist",
+    "account_number": "****5429",
+    "statement_date": "2026-02-01",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "currency": "AUD",
+    "opening_balance": "4,504.77",
+    "total_credits": "6,784.61",
+    "total_debits": "1,345.56",
+    "closing_balance": "9,943.82"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-01-05",
+        "description": "Osko payment Fernhollow",
+        "reference": "918397",
+        "debit": "96.39",
+        "balance": "4,408.38"
+      },
+      {
+        "date": "2026-01-05",
+        "description": "ATM withdrawal Rookwell",
+        "reference": "390499",
+        "credit": "187.63",
+        "balance": "4,596.01"
+      },
+      {
+        "date": "2026-01-05",
+        "description": "Osko payment Duskvale",
+        "reference": "107288",
+        "debit": "433.56",
+        "balance": "4,162.45"
+      },
+      {
+        "date": "2026-01-07",
+        "description": "Osko payment Silverbirch",
+        "reference": "772487",
+        "debit": "210.87",
+        "balance": "3,951.58"
+      },
+      {
+        "date": "2026-01-09",
+        "description": "Salary Wexcombe",
+        "reference": "622538",
+        "credit": "5,828.65",
+        "balance": "9,780.23"
+      },
+      {
+        "date": "2026-01-10",
+        "description": "Osko payment Tarnwick",
+        "reference": "383394",
+        "credit": "378.47",
+        "balance": "10,158.70"
+      },
+      {
+        "date": "2026-01-11",
+        "description": "ATM withdrawal Duskvale",
+        "reference": "450626",
+        "debit": "379.06",
+        "balance": "9,779.64"
+      },
+      {
+        "date": "2026-01-16",
+        "description": "Osko payment Silverbirch",
+        "reference": "765652",
+        "debit": "225.68",
+        "balance": "9,553.96"
+      },
+      {
+        "date": "2026-01-29",
+        "description": "ATM withdrawal Corrowan",
+        "reference": "899996",
+        "credit": "389.86",
+        "balance": "9,943.82"
+      }
+    ]
+  }
+}

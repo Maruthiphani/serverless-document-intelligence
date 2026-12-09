@@ -1,0 +1,63 @@
+DELIVERY NOTE
+Netherby Network Solutions Limited
+"80 Kiln Lane, Cork T12 R2NC"
+Delivery Note,DN622762
+Delivery Date,2 July 2026
+Your PO,PO-67696
+Customer,Glenmara Property Services Limited
+Deliver To,"231 Harrow Lane, Limerick V94 T9PX"
+Carrier,An Post Parcels
+Tracking,J94354496605
+
+Item,Description,UOM,Ordered,Delivered,Backorder,Rejected,Accepted,Batch
+IT71812,Network cabling install - large,hr,18,9,9,0,9,B2656-46
+IT10753,Cloud backup 500GB monthly,ea,118,43,75,0,43,B2632-96
+IT11161,Managed switch 24-port,ea,64,64,0,0,64,B2610-85
+IT68679,Wireless keyboard and mouse - grey,ea,119,55,64,1,54,B2608-60
+IT74119,Cloud backup 500GB monthly - large,ea,24,24,0,2,22,B2627-23
+IT95197,SSD 1TB NVMe - twin pack,ea,62,62,0,0,62,B2673-63
+IT75005,Endpoint security licence 12m - large,ea,87,63,24,2,61,B2616-74
+IT38744,Managed switch 24-port - large,ea,55,9,46,0,9,B2602-36
+IT14546,Laptop docking station - large,ea,119,119,0,2,117,B2638-44
+IT37802,Headset noise cancelling,ea,42,42,0,2,40,B2696-19
+IT20314,Wireless access point - large,ea,30,5,25,0,5,B2692-53
+IT67007,Helpdesk support - bulk,hr,36,27,9,1,26,B2669-50
+IT70665,Rack UPS 1500VA,ea,52,47,5,1,46,B2675-13
+IT35208,Managed switch 24-port - blue,ea,24,24,0,0,24,B2694-72
+IT27723,Cloud backup 500GB monthly - blue,ea,32,32,0,0,32,B2622-17
+IT24906,Cloud backup 500GB monthly - grade A,ea,99,93,6,0,93,B2690-60
+IT18742,Laptop docking station - twin pack,ea,108,108,0,0,108,B2620-28
+IT16798,Endpoint security licence 12m - twin pack,ea,87,87,0,0,87,B2640-16
+IT76803,27in IPS monitor - bulk,ea,115,111,4,0,111,B2617-95
+IT68384,Cloud backup 500GB monthly - bulk,ea,47,47,0,0,47,B2647-54
+IT28489,Rack UPS 1500VA - small,ea,25,16,9,2,14,B2693-39
+IT67101,SSD 1TB NVMe - grade A,ea,85,85,0,0,85,B2610-67
+IT93976,Headset noise cancelling - grey,ea,14,14,0,0,14,B2622-86
+IT14408,Cloud backup 500GB monthly - small,ea,26,26,0,0,26,B2636-41
+IT14562,27in IPS monitor - twin pack,ea,17,11,6,0,11,B2677-59
+IT80515,Helpdesk support - twin pack,hr,8,1,7,0,1,B2605-76
+IT16609,Laptop docking station - grade A,ea,17,17,0,0,17,B2672-84
+IT54871,Managed switch 24-port - grey,ea,103,103,0,0,103,B2636-63
+IT18339,Laptop docking station - small,ea,24,24,0,0,24,B2603-52
+IT27244,Helpdesk support - grey,hr,24,24,0,1,23,B2680-85
+IT40914,USB-C travel adapter - grade A,ea,116,99,17,0,99,B2602-54
+IT39689,Cat6 patch cable 2m - large,ea,60,30,30,0,30,B2631-13
+IT43732,USB-C travel adapter,ea,107,107,0,1,106,B2660-47
+IT28038,27in IPS monitor - small,ea,63,13,50,1,12,B2612-80
+IT56866,USB-C travel adapter - small,ea,56,56,0,0,56,B2603-47
+IT75649,Wireless access point - grade A,ea,69,69,0,0,69,B2666-97
+IT80029,SSD 1TB NVMe - large,ea,96,96,0,2,94,B2666-43
+IT24862,Wireless keyboard and mouse,ea,96,96,0,1,95,B2609-94
+IT19758,Wireless keyboard and mouse - large,ea,29,29,0,0,29,B2622-67
+IT20114,SSD 1TB NVMe - bulk,ea,9,9,0,0,9,B2641-22
+IT86180,Rack UPS 1500VA - grey,ea,27,27,0,0,27,B2682-47
+IT60661,Cat6 patch cable 2m,ea,6,3,3,0,3,B2677-70
+IT95301,Cat6 patch cable 2m - twin pack,ea,105,105,0,1,104,B2689-82
+IT34328,Laser printer toner - blue,ea,100,100,0,0,100,B2615-80
+IT57560,Endpoint security licence 12m - grey,ea,36,36,0,0,36,B2623-57
+IT62617,USB-C travel adapter - blue,ea,80,80,0,0,80,B2638-91
+
+Total quantity,2347
+
+Packages,8
+Received by,Wanjiru Marchetti

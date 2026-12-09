@@ -1,0 +1,47 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Saltmarsh Fine Foods Ltd",
+    "credit_note_number": "CN-2026-641",
+    "credit_note_date": "2026-06-27",
+    "original_invoice_number": "INV-2026-5575",
+    "customer_name": "Verdance Property Services Ltd",
+    "reason": "Goods returned damaged in transit",
+    "currency": "AUD",
+    "subtotal": "3,494.57",
+    "tax_amount": "349.46",
+    "total_amount": "3,844.03"
+  },
+  "line_items": [
+    {
+      "description": "Smoked paprika 500g",
+      "quantity": "13",
+      "unit_price": "19.91",
+      "amount": "258.83"
+    },
+    {
+      "description": "Arborio rice 5kg",
+      "quantity": "15",
+      "unit_price": "20.44",
+      "amount": "306.60"
+    },
+    {
+      "description": "Plain flour 16kg",
+      "quantity": "20",
+      "unit_price": "25.71",
+      "amount": "514.20"
+    },
+    {
+      "description": "Espresso beans 1kg",
+      "quantity": "24",
+      "unit_price": "31.68",
+      "amount": "760.32"
+    },
+    {
+      "description": "Dark chocolate 70% 2.5kg",
+      "quantity": "23",
+      "unit_price": "71.94",
+      "amount": "1,654.62"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Quillfeather Digital Services Private Limited",
+    "delivery_note_number": "DN345089",
+    "delivery_date": "2026-04-12",
+    "po_number": "PO-63342",
+    "customer_name": "Ashcombe Property Services Private Limited",
+    "delivery_address": "145 Weaver Road, Bengaluru 560001",
+    "carrier": "Blue Dart",
+    "tracking_number": "J52966978244",
+    "total_packages": "3",
+    "total_quantity": "198",
+    "received_by": "Ishaan Joshi"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "IT13173",
+        "description": "Wireless access point",
+        "unit": "ea",
+        "ordered_qty": "81",
+        "delivered_qty": "81",
+        "backordered_qty": "0",
+        "batch_number": "B2635-75"
+      },
+      {
+        "item_code": "IT67408",
+        "description": "Cloud backup 500GB monthly - grade A",
+        "unit": "ea",
+        "ordered_qty": "67",
+        "delivered_qty": "67",
+        "backordered_qty": "0",
+        "batch_number": "B2666-70"
+      },
+      {
+        "item_code": "IT91835",
+        "description": "USB-C travel adapter - large",
+        "unit": "ea",
+        "ordered_qty": "88",
+        "delivered_qty": "24",
+        "backordered_qty": "64",
+        "batch_number": "B2627-63"
+      },
+      {
+        "item_code": "IT94593",
+        "description": "Laptop docking station - large",
+        "unit": "ea",
+        "ordered_qty": "26",
+        "delivered_qty": "26",
+        "backordered_qty": "0",
+        "batch_number": "B2663-94"
+      }
+    ]
+  }
+}

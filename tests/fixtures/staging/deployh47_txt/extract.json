@@ -1,0 +1,186 @@
+{
+ "note": "staging extraction of e2e_invoice_a.txt (doc fed8c02a..., 52aafc6); values/pointers/normalized only",
+ "values": {
+  "invoice_number": "Invoice #: INV-E2E-001",
+  "invoice_date": "2026-12-01",
+  "vendor_name": "Acme Widgets LLC",
+  "vendor_address": "123 Main St Springfield, IL 62701",
+  "customer_name": "Bill To: Beta Corp",
+  "due_date": "2026-12-31",
+  "subtotal": "$500.00",
+  "tax_amount": "$36.25",
+  "total_amount": "$536.25",
+  "currency": "Widget Model A | 10 | $15.00 | $150.00",
+  "line_items[0].description": "Widget Model A | 10 | $15.00 | $150.00",
+  "line_items[0].quantity": "Widget Model A | 10 | $15.00 | $150.00",
+  "line_items[0].unit_price": "Widget Model A | 10 | $15.00 | $150.00",
+  "line_items[0].amount": "Widget Model A | 10 | $15.00 | $150.00",
+  "line_items[1].description": "Widget Model B | 5 | $32.00 | $160.00",
+  "line_items[1].quantity": "Widget Model B | 5 | $32.00 | $160.00",
+  "line_items[1].unit_price": "Widget Model B | 5 | $32.00 | $160.00",
+  "line_items[1].amount": "Widget Model B | 5 | $32.00 | $160.00",
+  "line_items[2].description": "Support (1 hour) | 2 | $95.00 | $190.00",
+  "line_items[2].quantity": "Support (1 hour) | 2 | $95.00 | $190.00",
+  "line_items[2].unit_price": "Support (1 hour) | 2 | $95.00 | $190.00",
+  "line_items[2].amount": "Support (1 hour) | 2 | $95.00 | $190.00"
+ },
+ "pointers": {
+  "invoice_number": {
+   "block_ids": [
+    "b5"
+   ],
+   "join": null
+  },
+  "invoice_date": {
+   "block_ids": [
+    "b6.w2"
+   ],
+   "join": null
+  },
+  "vendor_name": {
+   "block_ids": [
+    "b2"
+   ],
+   "join": null
+  },
+  "vendor_address": {
+   "block_ids": [
+    "b3",
+    "b4"
+   ],
+   "join": "concat_whitespace"
+  },
+  "customer_name": {
+   "block_ids": [
+    "b8"
+   ],
+   "join": null
+  },
+  "due_date": {
+   "block_ids": [
+    "b7.w3"
+   ],
+   "join": null
+  },
+  "subtotal": {
+   "block_ids": [
+    "b13.w2"
+   ],
+   "join": null
+  },
+  "tax_amount": {
+   "block_ids": [
+    "b14.w3"
+   ],
+   "join": null
+  },
+  "total_amount": {
+   "block_ids": [
+    "b15.w3"
+   ],
+   "join": null
+  },
+  "currency": {
+   "block_ids": [
+    "b10"
+   ],
+   "join": null
+  },
+  "line_items[0].description": {
+   "block_ids": [
+    "b10"
+   ],
+   "join": null
+  },
+  "line_items[0].quantity": {
+   "block_ids": [
+    "b10"
+   ],
+   "join": null
+  },
+  "line_items[0].unit_price": {
+   "block_ids": [
+    "b10"
+   ],
+   "join": null
+  },
+  "line_items[0].amount": {
+   "block_ids": [
+    "b10"
+   ],
+   "join": null
+  },
+  "line_items[1].description": {
+   "block_ids": [
+    "b11"
+   ],
+   "join": null
+  },
+  "line_items[1].quantity": {
+   "block_ids": [
+    "b11"
+   ],
+   "join": null
+  },
+  "line_items[1].unit_price": {
+   "block_ids": [
+    "b11"
+   ],
+   "join": null
+  },
+  "line_items[1].amount": {
+   "block_ids": [
+    "b11"
+   ],
+   "join": null
+  },
+  "line_items[2].description": {
+   "block_ids": [
+    "b12"
+   ],
+   "join": null
+  },
+  "line_items[2].quantity": {
+   "block_ids": [
+    "b12"
+   ],
+   "join": null
+  },
+  "line_items[2].unit_price": {
+   "block_ids": [
+    "b12"
+   ],
+   "join": null
+  },
+  "line_items[2].amount": {
+   "block_ids": [
+    "b12"
+   ],
+   "join": null
+  }
+ },
+ "normalized": {
+  "invoice_number": "INV-E2E-001",
+  "invoice_date": "2026-12-01",
+  "vendor_name": "Acme Widgets LLC",
+  "vendor_address": "123 Main St Springfield, IL 62701",
+  "customer_name": "Beta Corp",
+  "due_date": "2026-12-31",
+  "subtotal": "500.00",
+  "tax_amount": "36.25",
+  "total_amount": "536.25",
+  "currency": null,
+  "line_items[0].description": "Widget Model A | 10 | $15.00 | $150.00",
+  "line_items[0].quantity": null,
+  "line_items[0].unit_price": null,
+  "line_items[0].amount": null,
+  "line_items[1].description": "Widget Model B | 5 | $32.00 | $160.00",
+  "line_items[1].quantity": null,
+  "line_items[1].unit_price": null,
+  "line_items[1].amount": null,
+  "line_items[2].description": "Support (1 hour) | 2 | $95.00 | $190.00",
+  "line_items[2].quantity": null,
+  "line_items[2].unit_price": null,
+  "line_items[2].amount": null
+ }
+}

@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2486 >>
+stream
+BT
+/F1 13 Tf 1 0 0 1 400.0 762.0 Tm (ACCOUNT STATEMENT) Tj
+/F1 16 Tf 1 0 0 1 50.0 742.0 Tm (Granite State Savings Bank) Tj
+/F1 9 Tf 1 0 0 1 50.0 724.0 Tm (12 Elm Plaza, Concord, NH 03301) Tj
+/F1 10 Tf 1 0 0 1 50.0 692.0 Tm (Account Holder: Ives & Moreau LLP) Tj
+/F1 10 Tf 1 0 0 1 50.0 676.0 Tm (Account Number: ****2290) Tj
+/F1 10 Tf 1 0 0 1 340.0 692.0 Tm (Statement Date: 2026-11-30) Tj
+/F1 10 Tf 1 0 0 1 50.0 642.0 Tm (Opening Balance) Tj
+/F1 10 Tf 1 0 0 1 200.0 642.0 Tm (2,410.00) Tj
+/F1 10 Tf 1 0 0 1 50.0 626.0 Tm (Total Credits) Tj
+/F1 10 Tf 1 0 0 1 200.0 626.0 Tm (2,440.50) Tj
+/F1 10 Tf 1 0 0 1 50.0 610.0 Tm (Total Debits) Tj
+/F1 10 Tf 1 0 0 1 200.0 610.0 Tm (1,146.19) Tj
+/F1 10 Tf 1 0 0 1 50.0 594.0 Tm (Closing Balance) Tj
+/F1 10 Tf 1 0 0 1 200.0 594.0 Tm (3,704.31) Tj
+/F1 9 Tf 1 0 0 1 50.0 557.0 Tm (Date) Tj
+/F1 9 Tf 1 0 0 1 115.0 557.0 Tm (Ref) Tj
+/F1 9 Tf 1 0 0 1 175.0 557.0 Tm (Description) Tj
+/F1 9 Tf 1 0 0 1 370.0 557.0 Tm (Debit) Tj
+/F1 9 Tf 1 0 0 1 435.0 557.0 Tm (Credit) Tj
+/F1 9 Tf 1 0 0 1 505.0 557.0 Tm (Balance) Tj
+/F1 9 Tf 1 0 0 1 50.0 542.0 Tm (2026-11-03) Tj
+/F1 9 Tf 1 0 0 1 115.0 542.0 Tm (45002177) Tj
+/F1 9 Tf 1 0 0 1 175.0 542.0 Tm (Fuel Station 118) Tj
+/F1 9 Tf 1 0 0 1 370.0 542.0 Tm (54.20) Tj
+/F1 9 Tf 1 0 0 1 505.0 542.0 Tm (2,355.80) Tj
+/F1 9 Tf 1 0 0 1 50.0 527.0 Tm (2026-11-05) Tj
+/F1 9 Tf 1 0 0 1 115.0 527.0 Tm (45002310) Tj
+/F1 9 Tf 1 0 0 1 175.0 527.0 Tm (Client Transfer Ives) Tj
+/F1 9 Tf 1 0 0 1 435.0 527.0 Tm (1,800.00) Tj
+/F1 9 Tf 1 0 0 1 505.0 527.0 Tm (4,155.80) Tj
+/F1 9 Tf 1 0 0 1 50.0 512.0 Tm (2026-11-09) Tj
+/F1 9 Tf 1 0 0 1 115.0 512.0 Tm (45002586) Tj
+/F1 9 Tf 1 0 0 1 175.0 512.0 Tm (Refund to card 4532 7781 2290 4821) Tj
+/F1 9 Tf 1 0 0 1 370.0 512.0 Tm (129.99) Tj
+/F1 9 Tf 1 0 0 1 505.0 512.0 Tm (4,025.81) Tj
+/F1 9 Tf 1 0 0 1 50.0 497.0 Tm (2026-11-14) Tj
+/F1 9 Tf 1 0 0 1 115.0 497.0 Tm (45002934) Tj
+/F1 9 Tf 1 0 0 1 175.0 497.0 Tm (Office Rent) Tj
+/F1 9 Tf 1 0 0 1 370.0 497.0 Tm (950.00) Tj
+/F1 9 Tf 1 0 0 1 505.0 497.0 Tm (3,075.81) Tj
+/F1 9 Tf 1 0 0 1 50.0 482.0 Tm (2026-11-21) Tj
+/F1 9 Tf 1 0 0 1 115.0 482.0 Tm (45003301) Tj
+/F1 9 Tf 1 0 0 1 175.0 482.0 Tm (Client Transfer Moreau) Tj
+/F1 9 Tf 1 0 0 1 435.0 482.0 Tm (640.50) Tj
+/F1 9 Tf 1 0 0 1 505.0 482.0 Tm (3,716.31) Tj
+/F1 9 Tf 1 0 0 1 50.0 467.0 Tm (2026-11-28) Tj
+/F1 9 Tf 1 0 0 1 115.0 467.0 Tm (45003617) Tj
+/F1 9 Tf 1 0 0 1 175.0 467.0 Tm (Bank Fee) Tj
+/F1 9 Tf 1 0 0 1 370.0 467.0 Tm (12.00) Tj
+/F1 9 Tf 1 0 0 1 505.0 467.0 Tm (3,704.31) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002779 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2876
+%%EOF

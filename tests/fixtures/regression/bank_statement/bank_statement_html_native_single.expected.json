@@ -1,0 +1,90 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Zephyrine Credit Union",
+    "account_holder": "Viktor Marchetti",
+    "account_number": "****2615",
+    "statement_date": "2026-08-01",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "currency": "EUR",
+    "opening_balance": "6,084.59",
+    "total_credits": "3,566.33",
+    "total_debits": "1,411.38",
+    "closing_balance": "8,239.54"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-07-01",
+        "description": "Card payment Jessamine",
+        "reference": "996060",
+        "debit": "166.86",
+        "balance": "5,917.73"
+      },
+      {
+        "date": "2026-07-07",
+        "description": "SEPA direct debit Rookwell",
+        "reference": "311374",
+        "credit": "227.95",
+        "balance": "6,145.68"
+      },
+      {
+        "date": "2026-07-13",
+        "description": "Standing order Netherby",
+        "reference": "882213",
+        "debit": "293.34",
+        "balance": "5,852.34"
+      },
+      {
+        "date": "2026-07-14",
+        "description": "SEPA credit transfer Corrowan",
+        "reference": "133118",
+        "debit": "247.81",
+        "balance": "5,604.53"
+      },
+      {
+        "date": "2026-07-15",
+        "description": "Standing order Tarnwick",
+        "reference": "972683",
+        "debit": "108.90",
+        "balance": "5,495.63"
+      },
+      {
+        "date": "2026-07-16",
+        "description": "Salary Tarnwick",
+        "reference": "760163",
+        "credit": "3,338.38",
+        "balance": "8,834.01"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "Card payment Bellmere",
+        "reference": "323339",
+        "debit": "55.08",
+        "balance": "8,778.93"
+      },
+      {
+        "date": "2026-07-20",
+        "description": "SEPA credit transfer Orchardine",
+        "reference": "628507",
+        "debit": "344.19",
+        "balance": "8,434.74"
+      },
+      {
+        "date": "2026-07-20",
+        "description": "Card payment Saltmarsh",
+        "reference": "341804",
+        "debit": "110.15",
+        "balance": "8,324.59"
+      },
+      {
+        "date": "2026-07-24",
+        "description": "Card payment Larchmont",
+        "reference": "811618",
+        "debit": "85.05",
+        "balance": "8,239.54"
+      }
+    ]
+  }
+}

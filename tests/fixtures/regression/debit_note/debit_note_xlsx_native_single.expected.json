@@ -1,0 +1,35 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Vantor Network Solutions Pty Ltd",
+    "debit_note_number": "DN-2026-823",
+    "debit_note_date": "2026-04-20",
+    "original_invoice_number": "INV-2026-6600",
+    "recipient_name": "Marrowgate Property Services Pty Ltd",
+    "reason": "Freight surcharge not invoiced",
+    "currency": "AUD",
+    "subtotal": "24,187.96",
+    "tax_amount": "2,418.80",
+    "total_amount": "26,606.76"
+  },
+  "line_items": [
+    {
+      "description": "Rack UPS 1500VA",
+      "quantity": "19",
+      "unit_price": "1,141.92",
+      "amount": "21,696.48"
+    },
+    {
+      "description": "Helpdesk support",
+      "quantity": "8",
+      "unit_price": "184.13",
+      "amount": "1,473.04"
+    },
+    {
+      "description": "Endpoint security licence 12m",
+      "quantity": "12",
+      "unit_price": "84.87",
+      "amount": "1,018.44"
+    }
+  ]
+}

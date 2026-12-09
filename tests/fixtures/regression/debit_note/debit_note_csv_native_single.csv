@@ -1,0 +1,17 @@
+DEBIT NOTE
+Thornbury Digital Services Ltd
+"597 Linden Road, Bristol BS1 5TR"
+Debit Note No,DN-2026-799
+Date,21 May 2026
+Original Invoice,INV-2026-3376
+Customer,Thornbury Architects Ltd
+Reason,Additional units shipped
+Currency,GBP
+
+Description,Qty,Unit Price,Amount
+Headset noise cancelling,6,81.10,486.60
+Endpoint security licence 12m,16,46.90,750.40
+
+Subtotal,"1,237.00"
+VAT 20%,247.40
+Total Debit,"1,484.40"

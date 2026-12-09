@@ -1,0 +1,367 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Yarrowby Card Services",
+    "cardholder_name": "Rosalind Marchetti",
+    "card_number": "XXXX XXXX XXXX 4988",
+    "statement_date": "2026-10-31",
+    "payment_due_date": "2026-11-21",
+    "currency": "USD",
+    "previous_balance": "1,225.96",
+    "payments_credits": "919.47",
+    "purchases_total": "6,145.45",
+    "fees_total": "7.24",
+    "interest_total": "5.82",
+    "new_balance": "6,465.00",
+    "minimum_payment": "193.95",
+    "credit_limit": "8,000.00",
+    "available_credit": "1,535.00"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-10-02",
+        "description": "Jessamine Fuel",
+        "amount": "248.01",
+        "posting_date": "2026-10-03",
+        "reference": "TX87828852"
+      },
+      {
+        "date": "2026-10-02",
+        "description": "Hollinbrook Hotels",
+        "amount": "158.08",
+        "posting_date": "2026-10-03",
+        "reference": "TX69808238"
+      },
+      {
+        "date": "2026-10-02",
+        "description": "Hollinbrook Air",
+        "amount": "114.07",
+        "posting_date": "2026-10-03",
+        "reference": "TX28318268"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "Payment received - thank you",
+        "amount": "-919.47",
+        "posting_date": "2026-10-05",
+        "reference": "TX54882611"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "Tarnwick Hotels",
+        "amount": "249.53",
+        "posting_date": "2026-10-06",
+        "reference": "TX98782854"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Wolfridge Fuel",
+        "amount": "130.74",
+        "posting_date": "2026-10-07",
+        "reference": "TX14460096"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Wolfridge Market",
+        "amount": "85.77",
+        "posting_date": "2026-10-07",
+        "reference": "TX42297730"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Saltmarsh Books",
+        "amount": "32.12",
+        "posting_date": "2026-10-07",
+        "reference": "TX23530781"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Rookwell Market",
+        "amount": "91.03",
+        "posting_date": "2026-10-08",
+        "reference": "TX24708754"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Hollinbrook Fuel",
+        "amount": "94.81",
+        "posting_date": "2026-10-08",
+        "reference": "TX74755490"
+      },
+      {
+        "date": "2026-10-08",
+        "description": "Ivorydale Air",
+        "amount": "104.43",
+        "posting_date": "2026-10-09",
+        "reference": "TX59546281"
+      },
+      {
+        "date": "2026-10-09",
+        "description": "Duskvale Books",
+        "amount": "124.22",
+        "posting_date": "2026-10-10",
+        "reference": "TX81051705"
+      },
+      {
+        "date": "2026-10-09",
+        "description": "Jessamine Air",
+        "amount": "55.97",
+        "posting_date": "2026-10-10",
+        "reference": "TX93135017"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Emberline Market",
+        "amount": "152.15",
+        "posting_date": "2026-10-11",
+        "reference": "TX92004542"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Jessamine Cafe",
+        "amount": "72.59",
+        "posting_date": "2026-10-11",
+        "reference": "TX60406735"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Kilnmoor Hardware",
+        "amount": "169.60",
+        "posting_date": "2026-10-11",
+        "reference": "TX52640516"
+      },
+      {
+        "date": "2026-10-11",
+        "description": "Corrowan Hotels",
+        "amount": "30.68",
+        "posting_date": "2026-10-12",
+        "reference": "TX88750564"
+      },
+      {
+        "date": "2026-10-11",
+        "description": "Fernhollow Fuel",
+        "amount": "222.65",
+        "posting_date": "2026-10-12",
+        "reference": "TX64178191"
+      },
+      {
+        "date": "2026-10-11",
+        "description": "Jessamine Hotels",
+        "amount": "73.85",
+        "posting_date": "2026-10-12",
+        "reference": "TX38876377"
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Bellmere Air",
+        "amount": "204.31",
+        "posting_date": "2026-10-13",
+        "reference": "TX71537833"
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Thornbury Hotels",
+        "amount": "166.26",
+        "posting_date": "2026-10-13",
+        "reference": "TX12046966"
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Netherby Hotels",
+        "amount": "31.15",
+        "posting_date": "2026-10-13",
+        "reference": "TX16320606"
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Umberfield Books",
+        "amount": "45.71",
+        "posting_date": "2026-10-14",
+        "reference": "TX40126727"
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Vantor Pharmacy",
+        "amount": "184.09",
+        "posting_date": "2026-10-14",
+        "reference": "TX30815983"
+      },
+      {
+        "date": "2026-10-14",
+        "description": "Netherby Fuel",
+        "amount": "202.77",
+        "posting_date": "2026-10-15",
+        "reference": "TX61673330"
+      },
+      {
+        "date": "2026-10-14",
+        "description": "Glenmara Pharmacy",
+        "amount": "153.54",
+        "posting_date": "2026-10-15",
+        "reference": "TX16365887"
+      },
+      {
+        "date": "2026-10-16",
+        "description": "Umberfield Market",
+        "amount": "162.94",
+        "posting_date": "2026-10-17",
+        "reference": "TX39340017"
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Emberline Books",
+        "amount": "84.39",
+        "posting_date": "2026-10-19",
+        "reference": "TX41362008"
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Hollinbrook Fuel",
+        "amount": "4.95",
+        "posting_date": "2026-10-19",
+        "reference": "TX31115150"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "Pellucid Pharmacy",
+        "amount": "88.94",
+        "posting_date": "2026-10-21",
+        "reference": "TX60218696"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "Emberline Market",
+        "amount": "139.52",
+        "posting_date": "2026-10-21",
+        "reference": "TX81219769"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "Orchardine Fuel",
+        "amount": "46.54",
+        "posting_date": "2026-10-21",
+        "reference": "TX51573989"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "Fernhollow Market",
+        "amount": "192.76",
+        "posting_date": "2026-10-21",
+        "reference": "TX78136278"
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Silverbirch Air",
+        "amount": "111.25",
+        "posting_date": "2026-10-22",
+        "reference": "TX89402463"
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Zephyrine Cafe",
+        "amount": "84.88",
+        "posting_date": "2026-10-23",
+        "reference": "TX12593734"
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Glenmara Pharmacy",
+        "amount": "31.60",
+        "posting_date": "2026-10-23",
+        "reference": "TX41259561"
+      },
+      {
+        "date": "2026-10-23",
+        "description": "Ashcombe Hotels",
+        "amount": "177.77",
+        "posting_date": "2026-10-24",
+        "reference": "TX45579961"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "Corrowan Hardware",
+        "amount": "56.25",
+        "posting_date": "2026-10-25",
+        "reference": "TX71134323"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "Umberfield Hardware",
+        "amount": "224.35",
+        "posting_date": "2026-10-25",
+        "reference": "TX10298240"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "Yarrowby Books",
+        "amount": "249.71",
+        "posting_date": "2026-10-25",
+        "reference": "TX54871399"
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Marrowgate Books",
+        "amount": "112.27",
+        "posting_date": "2026-10-26",
+        "reference": "TX26788036"
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Wolfridge Cafe",
+        "amount": "163.93",
+        "posting_date": "2026-10-26",
+        "reference": "TX52268117"
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Marrowgate Market",
+        "amount": "217.60",
+        "posting_date": "2026-10-28",
+        "reference": "TX36928770"
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Kilnmoor Fuel",
+        "amount": "210.88",
+        "posting_date": "2026-10-28",
+        "reference": "TX14309497"
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Hollinbrook Hotels",
+        "amount": "146.09",
+        "posting_date": "2026-10-28",
+        "reference": "TX87522667"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "Upland Air",
+        "amount": "199.29",
+        "posting_date": "2026-10-29",
+        "reference": "TX75113060"
+      },
+      {
+        "date": "2026-10-29",
+        "description": "Bellmere Pharmacy",
+        "amount": "241.41",
+        "posting_date": "2026-10-30",
+        "reference": "TX92829494"
+      },
+      {
+        "date": "2026-10-31",
+        "description": "Foreign transaction fee",
+        "amount": "7.24",
+        "posting_date": "2026-11-01",
+        "reference": "TX29790777"
+      },
+      {
+        "date": "2026-10-31",
+        "description": "Interest charge on purchases",
+        "amount": "5.82",
+        "posting_date": "2026-11-01",
+        "reference": "TX86076776"
+      }
+    ]
+  }
+}

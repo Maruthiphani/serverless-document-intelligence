@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Umberfield Property Services LLC",
+    "currency": "USD",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "1,851,937",
+    "total_non_current_assets": "1,265,691",
+    "total_assets": "3,117,628",
+    "total_current_liabilities": "500,372",
+    "total_non_current_liabilities": "553,858",
+    "total_liabilities": "1,054,230",
+    "total_equity": "2,063,398",
+    "total_liabilities_and_equity": "3,117,628"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "504,783",
+        "prior_amount": "408,874"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "374,359",
+        "prior_amount": "306,974"
+      },
+      {
+        "description": "Inventories",
+        "amount": "299,737",
+        "prior_amount": "284,750"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "673,058",
+        "prior_amount": "733,633"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "149,485",
+        "prior_amount": "165,928"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "426,816",
+        "prior_amount": "396,938"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "689,390",
+        "prior_amount": "689,390"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "103,581",
+        "prior_amount": "94,258"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "157,879",
+        "prior_amount": "153,142"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "115,070",
+        "prior_amount": "108,165"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "123,842",
+        "prior_amount": "120,126"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "290,666",
+        "prior_amount": "276,132"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "263,192",
+        "prior_amount": "263,192"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "250,000",
+        "prior_amount": "250,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "1,813,398",
+        "prior_amount": "1,721,472"
+      }
+    ]
+  }
+}

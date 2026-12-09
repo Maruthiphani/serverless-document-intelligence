@@ -1,0 +1,80 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Upland Architects Ltd",
+    "employee_name": "Aoife Rathbone",
+    "employee_id": "51916",
+    "department": "Engineering",
+    "job_title": "Engineer",
+    "pay_frequency": "Monthly",
+    "pay_period_start": "2026-03-01",
+    "pay_period_end": "2026-03-31",
+    "pay_date": "2026-04-03",
+    "currency": "GBP",
+    "gross_pay": "4,040.18",
+    "net_pay": "2,787.73",
+    "total_employer_contributions": "678.75",
+    "ytd_gross": "8,289.42",
+    "ytd_net": "5,784.52",
+    "ytd_employer_contributions": "1,357.50",
+    "ytd_taxes": "2,020.08",
+    "ytd_deductions": "484.82",
+    "payment_method": "BACS",
+    "bank_name": "Netherby Bank",
+    "payment_account": "****7272",
+    "tax_code": "1257L",
+    "total_withholdings": "1,252.45"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Basic Salary",
+        "amount": "3,868.82",
+        "ytd_amount": "7,737.64"
+      },
+      {
+        "description": "Overtime",
+        "amount": "171.36",
+        "ytd_amount": "551.78",
+        "hours": "7",
+        "rate": "24.48"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "PAYE Tax",
+        "amount": "686.83",
+        "ytd_amount": "1,373.66"
+      },
+      {
+        "description": "National Insurance",
+        "amount": "323.21",
+        "ytd_amount": "646.42"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Pension",
+        "amount": "202.01",
+        "ytd_amount": "404.02"
+      },
+      {
+        "description": "Cycle Scheme",
+        "amount": "40.40",
+        "ytd_amount": "80.80"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Employer NI",
+        "amount": "557.54",
+        "ytd_amount": "1,115.08"
+      },
+      {
+        "description": "Employer Pension",
+        "amount": "121.21",
+        "ytd_amount": "242.42"
+      }
+    ]
+  }
+}

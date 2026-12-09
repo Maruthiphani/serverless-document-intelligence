@@ -1,0 +1,71 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Rookwell Property Services Pty Ltd",
+    "employee_name": "Odette Lisowski",
+    "employee_id": "69120",
+    "department": "Engineering",
+    "job_title": "Technician",
+    "pay_frequency": "Fortnightly",
+    "pay_period_start": "2026-07-04",
+    "pay_period_end": "2026-07-17",
+    "pay_date": "2026-07-19",
+    "currency": "AUD",
+    "gross_pay": "7,483.32",
+    "net_pay": "5,687.32",
+    "total_employer_contributions": "860.58",
+    "ytd_gross": "105,834.29",
+    "ytd_net": "80,690.29",
+    "ytd_employer_contributions": "12,048.12",
+    "ytd_taxes": "22,001.00",
+    "ytd_deductions": "3,143.00",
+    "payment_method": "EFT",
+    "bank_name": "Bellmere Bank",
+    "payment_account": "****1910",
+    "total_withholdings": "1,796.00"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "amount": "5,972.80",
+        "ytd_amount": "83,901.48",
+        "hours": "80",
+        "rate": "74.66"
+      },
+      {
+        "description": "Overtime",
+        "amount": "1,231.89",
+        "ytd_amount": "17,678.75",
+        "hours": "11",
+        "rate": "111.99"
+      },
+      {
+        "description": "Bonus",
+        "amount": "278.63",
+        "ytd_amount": "4,254.06"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "PAYG Withholding",
+        "amount": "1,571.50",
+        "ytd_amount": "22,001.00"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Salary Sacrifice Super",
+        "amount": "224.50",
+        "ytd_amount": "3,143.00"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Superannuation Guarantee",
+        "amount": "860.58",
+        "ytd_amount": "12,048.12"
+      }
+    ]
+  }
+}

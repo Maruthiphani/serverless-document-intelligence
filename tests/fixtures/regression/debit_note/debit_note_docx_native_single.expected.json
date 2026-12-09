@@ -1,0 +1,47 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Larchmont Catering Supplies Corp.",
+    "debit_note_number": "DN-2026-104",
+    "debit_note_date": "2026-08-28",
+    "original_invoice_number": "INV-2026-4193",
+    "recipient_name": "Umberfield Retail Ltd.",
+    "reason": "Late payment interest",
+    "currency": "CAD",
+    "subtotal": "1,819.30",
+    "tax_amount": "236.51",
+    "total_amount": "2,055.81"
+  },
+  "line_items": [
+    {
+      "description": "Dark chocolate 70% 2.5kg",
+      "quantity": "16",
+      "unit_price": "50.36",
+      "amount": "805.76"
+    },
+    {
+      "description": "Parmesan wedge 1kg",
+      "quantity": "19",
+      "unit_price": "35.97",
+      "amount": "683.43"
+    },
+    {
+      "description": "Smoked paprika 500g",
+      "quantity": "20",
+      "unit_price": "10.21",
+      "amount": "204.20"
+    },
+    {
+      "description": "Unsalted butter 250g",
+      "quantity": "21",
+      "unit_price": "3.43",
+      "amount": "72.03"
+    },
+    {
+      "description": "Tinned tomatoes 2.5kg",
+      "quantity": "6",
+      "unit_price": "8.98",
+      "amount": "53.88"
+    }
+  ]
+}

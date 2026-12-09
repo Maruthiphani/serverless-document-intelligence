@@ -1,0 +1,70 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Hollinbrook Digital Services Corp.",
+    "report_date": "2026-07-13",
+    "currency": "USD",
+    "total_refunds": "571.34",
+    "refund_count": "8"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-07-07",
+        "receipt_number": "527-89059",
+        "item": "Headset noise cancelling",
+        "reason": "Wrong size",
+        "amount": "18.68"
+      },
+      {
+        "date": "2026-07-10",
+        "receipt_number": "644-56300",
+        "item": "Cloud backup 500GB monthly",
+        "reason": "Duplicate charge",
+        "amount": "20.04"
+      },
+      {
+        "date": "2026-07-10",
+        "receipt_number": "942-27916",
+        "item": "Network cabling install",
+        "reason": "Damaged",
+        "amount": "70.78"
+      },
+      {
+        "date": "2026-07-10",
+        "receipt_number": "401-21690",
+        "item": "27in IPS monitor",
+        "reason": "Duplicate charge",
+        "amount": "97.21"
+      },
+      {
+        "date": "2026-07-10",
+        "receipt_number": "582-37135",
+        "item": "27in IPS monitor",
+        "reason": "Damaged",
+        "amount": "42.55"
+      },
+      {
+        "date": "2026-07-11",
+        "receipt_number": "737-88062",
+        "item": "Helpdesk support",
+        "reason": "Wrong size",
+        "amount": "77.48"
+      },
+      {
+        "date": "2026-07-12",
+        "receipt_number": "480-23904",
+        "item": "SSD 1TB NVMe",
+        "reason": "Faulty",
+        "amount": "87.47"
+      },
+      {
+        "date": "2026-07-13",
+        "receipt_number": "439-78698",
+        "item": "Headset noise cancelling",
+        "reason": "Damaged",
+        "amount": "157.13"
+      }
+    ]
+  }
+}

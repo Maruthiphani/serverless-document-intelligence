@@ -1,0 +1,88 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Sunline Hospitality Group",
+    "payroll_number": "WK-48",
+    "pay_period_start": "2026-11-23",
+    "pay_period_end": "2026-11-29",
+    "pay_date": "2026-12-04",
+    "currency": "USD",
+    "employee_count": "6",
+    "total_gross": "25,197.97",
+    "total_taxes": "4,668.49",
+    "total_deductions": "324.55",
+    "total_net": "20,204.93",
+    "total_employer_contributions": "1,927.63",
+    "total_employer_cost": "27,125.60"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "W1001",
+        "employee_name": "Avery Abbott",
+        "employee_tax_id": "XXX-XX-3071",
+        "department": "Engineering",
+        "gross_pay": "6,467.62",
+        "taxes": "1,210.74",
+        "deductions": "44.09",
+        "net_pay": "5,212.79",
+        "employer_contributions": "494.77"
+      },
+      {
+        "employee_id": "W1002",
+        "employee_name": "Blake Holt",
+        "employee_tax_id": "XXX-XX-3184",
+        "department": "Sales",
+        "gross_pay": "4,452.17",
+        "taxes": "841.46",
+        "deductions": "74.05",
+        "net_pay": "3,536.66",
+        "employer_contributions": "340.59"
+      },
+      {
+        "employee_id": "W1003",
+        "employee_name": "Casey Okafor",
+        "employee_tax_id": "XXX-XX-3297",
+        "department": "Operations",
+        "gross_pay": "2,712.74",
+        "taxes": "498.06",
+        "deductions": "81.43",
+        "net_pay": "2,133.25",
+        "employer_contributions": "207.52"
+      },
+      {
+        "employee_id": "W1004",
+        "employee_name": "Dana Fischer",
+        "employee_tax_id": "XXX-XX-3410",
+        "department": "Support",
+        "gross_pay": "2,623.46",
+        "taxes": "434.44",
+        "deductions": "74.01",
+        "net_pay": "2,115.01",
+        "employer_contributions": "200.69"
+      },
+      {
+        "employee_id": "W1005",
+        "employee_name": "Emerson Moreau",
+        "employee_tax_id": "XXX-XX-3523",
+        "department": "Finance",
+        "gross_pay": "3,923.42",
+        "taxes": "699.15",
+        "deductions": "26.05",
+        "net_pay": "3,198.22",
+        "employer_contributions": "300.14"
+      },
+      {
+        "employee_id": "W1006",
+        "employee_name": "Finley Duarte",
+        "employee_tax_id": "XXX-XX-3636",
+        "department": "Engineering",
+        "gross_pay": "5,018.56",
+        "taxes": "984.64",
+        "deductions": "24.92",
+        "net_pay": "4,009.00",
+        "employer_contributions": "383.92"
+      }
+    ]
+  }
+}

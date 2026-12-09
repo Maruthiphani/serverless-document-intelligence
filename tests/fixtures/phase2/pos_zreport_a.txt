@@ -1,0 +1,28 @@
+         Harbor Bean Coffee Co.         
+      12 Wharf Street, Halifax NS       
+
+            *** Z REPORT ***            
+Z #: Z-0412
+Business Date: 2026-12-05
+Register: REG-02
+----------------------------------------
+SALES BY CATEGORY
+Coffee             412          1,240.00
+Tea                 98            312.50
+Pastry             233            698.00
+Merchandise         12            236.00
+----------------------------------------
+GROSS SALES                     2,486.50
+DISCOUNTS                        -112.40
+REFUNDS                           -38.00
+NET SALES                       2,336.10
+TAX 8%                            186.89
+----------------------------------------
+PAYMENTS
+Cash                18            412.35
+Card                96          1,845.64
+Mobile              21            265.00
+TOTAL COLLECTED                 2,522.99
+TRANSACTIONS                         135
+----------------------------------------
+     Closed by: Manager 07   22:14      

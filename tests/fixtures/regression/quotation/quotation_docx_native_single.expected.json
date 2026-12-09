@@ -1,0 +1,41 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Hollinbrook Medical Supplies Pvt Ltd",
+    "quote_number": "Q-49764",
+    "quote_date": "2026-09-04",
+    "valid_until": "2026-10-04",
+    "customer_name": "Glenmara Hospitality Group Private Limited",
+    "currency": "INR",
+    "subtotal": "40,699.95",
+    "discount_amount": "4,070.00",
+    "tax_amount": "6,593.39",
+    "total_amount": "43,223.34"
+  },
+  "line_items": [
+    {
+      "description": "Nitrile exam gloves M 100",
+      "quantity": "17",
+      "unit_price": "496.34",
+      "amount": "8,437.78"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "2",
+      "unit_price": "1,624.70",
+      "amount": "3,249.40"
+    },
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "22",
+      "unit_price": "1,233.19",
+      "amount": "27,130.18"
+    },
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "1",
+      "unit_price": "1,882.59",
+      "amount": "1,882.59"
+    }
+  ]
+}

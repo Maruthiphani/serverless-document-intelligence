@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Silverbirch Logistics Inc.",
+    "currency": "USD",
+    "period_end": "2025-12-31",
+    "revenue": "4,256,925",
+    "cost_of_sales": "2,256,170",
+    "gross_profit": "2,000,755",
+    "total_operating_expenses": "764,395",
+    "operating_income": "1,236,360",
+    "other_income": "37,564",
+    "interest_expense": "39,996",
+    "income_before_tax": "1,233,928",
+    "income_tax": "308,482",
+    "net_income": "925,446"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "2,229,799",
+        "prior_amount": "2,408,182"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "2,027,126",
+        "prior_amount": "1,905,498"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Recruitment",
+        "amount": "119,567",
+        "prior_amount": "117,175"
+      },
+      {
+        "description": "Entertainment",
+        "amount": "109,566",
+        "prior_amount": "121,618"
+      },
+      {
+        "description": "Travel",
+        "amount": "123,897",
+        "prior_amount": "120,180"
+      },
+      {
+        "description": "Freight outwards",
+        "amount": "178,411",
+        "prior_amount": "142,728"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "117,302",
+        "prior_amount": "120,821"
+      },
+      {
+        "description": "Telephone and internet",
+        "amount": "115,652",
+        "prior_amount": "106,399"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Ashcombe Card Services",
+    "cardholder_name": "Arjun Kulkarni",
+    "card_number": "XXXX XXXX XXXX 3591",
+    "statement_date": "2026-09-30",
+    "payment_due_date": "2026-10-21",
+    "currency": "INR",
+    "previous_balance": "67,733.38",
+    "payments_credits": "67,733.38",
+    "purchases_total": "1,15,347.85",
+    "fees_total": "0.00",
+    "interest_total": "0.00",
+    "new_balance": "1,15,347.85",
+    "minimum_payment": "3,460.44",
+    "credit_limit": "9,96,000.00",
+    "available_credit": "8,80,652.15"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-09-01",
+        "description": "Larchmont Pharmacy",
+        "amount": "4,080.82",
+        "posting_date": "2026-09-02",
+        "reference": "TX82489068"
+      },
+      {
+        "date": "2026-09-01",
+        "description": "Wolfridge Fuel",
+        "amount": "12,369.18",
+        "posting_date": "2026-09-02",
+        "reference": "TX77290182"
+      },
+      {
+        "date": "2026-09-02",
+        "description": "Rookwell Hotels",
+        "amount": "20,722.98",
+        "posting_date": "2026-09-03",
+        "reference": "TX50550470"
+      },
+      {
+        "date": "2026-09-03",
+        "description": "Quillfeather Air",
+        "amount": "18,072.04",
+        "posting_date": "2026-09-04",
+        "reference": "TX37487583"
+      },
+      {
+        "date": "2026-09-04",
+        "description": "Silverbirch Air",
+        "amount": "11,724.92",
+        "posting_date": "2026-09-05",
+        "reference": "TX21088176"
+      },
+      {
+        "date": "2026-09-05",
+        "description": "Pellucid Pharmacy",
+        "amount": "16,915.08",
+        "posting_date": "2026-09-06",
+        "reference": "TX79855775"
+      },
+      {
+        "date": "2026-09-06",
+        "description": "Ivorydale Cafe",
+        "amount": "1,750.52",
+        "posting_date": "2026-09-07",
+        "reference": "TX39805798"
+      },
+      {
+        "date": "2026-09-07",
+        "description": "Payment received - thank you",
+        "amount": "-67,733.38",
+        "posting_date": "2026-09-08",
+        "reference": "TX61648629"
+      },
+      {
+        "date": "2026-09-13",
+        "description": "Saltmarsh Books",
+        "amount": "9,776.01",
+        "posting_date": "2026-09-14",
+        "reference": "TX92875079"
+      },
+      {
+        "date": "2026-09-17",
+        "description": "Ashcombe Market",
+        "amount": "561.64",
+        "posting_date": "2026-09-18",
+        "reference": "TX90282144"
+      },
+      {
+        "date": "2026-09-19",
+        "description": "Rookwell Pharmacy",
+        "amount": "19,374.66",
+        "posting_date": "2026-09-20",
+        "reference": "TX41514588"
+      }
+    ]
+  }
+}

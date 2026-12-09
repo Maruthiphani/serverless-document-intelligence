@@ -1,0 +1,482 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Cobalt Ridge Manufacturing Inc.",
+    "payroll_number": "PR-2026-22",
+    "pay_period_start": "2026-11-01",
+    "pay_period_end": "2026-11-15",
+    "pay_date": "2026-11-20",
+    "currency": "USD",
+    "employee_count": "46",
+    "total_gross": "213,385.89",
+    "total_taxes": "46,679.49",
+    "total_deductions": "14,520.82",
+    "total_net": "152,185.58",
+    "total_employer_contributions": "16,324.03",
+    "total_employer_cost": "229,709.92"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "E1001",
+        "employee_name": "Avery Abbott",
+        "department": "Engineering",
+        "gross_pay": "6,985.07",
+        "taxes": "1,459.88",
+        "deductions": "414.83",
+        "net_pay": "5,110.36",
+        "employer_contributions": "534.36"
+      },
+      {
+        "employee_id": "E1002",
+        "employee_name": "Blake Holt",
+        "department": "Sales",
+        "gross_pay": "4,073.02",
+        "taxes": "896.06",
+        "deductions": "242.23",
+        "net_pay": "2,934.73",
+        "employer_contributions": "311.59"
+      },
+      {
+        "employee_id": "E1003",
+        "employee_name": "Casey Okafor",
+        "department": "Operations",
+        "gross_pay": "5,165.58",
+        "taxes": "1,022.78",
+        "deductions": "368.61",
+        "net_pay": "3,774.19",
+        "employer_contributions": "395.17"
+      },
+      {
+        "employee_id": "E1004",
+        "employee_name": "Dana Fischer",
+        "department": "Support",
+        "gross_pay": "5,547.88",
+        "taxes": "1,232.74",
+        "deductions": "92.67",
+        "net_pay": "4,222.47",
+        "employer_contributions": "424.41"
+      },
+      {
+        "employee_id": "E1005",
+        "employee_name": "Emerson Moreau",
+        "department": "Finance",
+        "gross_pay": "6,051.97",
+        "taxes": "1,384.69",
+        "deductions": "266.13",
+        "net_pay": "4,401.15",
+        "employer_contributions": "462.98"
+      },
+      {
+        "employee_id": "E1006",
+        "employee_name": "Finley Duarte",
+        "department": "Engineering",
+        "gross_pay": "3,557.29",
+        "taxes": "782.60",
+        "deductions": "464.05",
+        "net_pay": "2,310.64",
+        "employer_contributions": "272.13"
+      },
+      {
+        "employee_id": "E1007",
+        "employee_name": "Gray Kowalski",
+        "department": "Sales",
+        "gross_pay": "1,866.27",
+        "taxes": "435.21",
+        "deductions": "501.42",
+        "net_pay": "929.64",
+        "employer_contributions": "142.77"
+      },
+      {
+        "employee_id": "E1008",
+        "employee_name": "Harper Barnes",
+        "department": "Operations",
+        "gross_pay": "2,762.44",
+        "taxes": "668.51",
+        "deductions": "164.21",
+        "net_pay": "1,929.72",
+        "employer_contributions": "211.33"
+      },
+      {
+        "employee_id": "E1009",
+        "employee_name": "Indy Iqbal",
+        "department": "Support",
+        "gross_pay": "5,339.44",
+        "taxes": "1,057.21",
+        "deductions": "334.11",
+        "net_pay": "3,948.12",
+        "employer_contributions": "408.47"
+      },
+      {
+        "employee_id": "E1010",
+        "employee_name": "Jamie Patel",
+        "department": "Finance",
+        "gross_pay": "3,311.71",
+        "taxes": "684.86",
+        "deductions": "527.57",
+        "net_pay": "2,099.28",
+        "employer_contributions": "253.35"
+      },
+      {
+        "employee_id": "E1011",
+        "employee_name": "Kendall Garza",
+        "department": "Engineering",
+        "gross_pay": "6,027.49",
+        "taxes": "1,312.79",
+        "deductions": "241.21",
+        "net_pay": "4,473.49",
+        "employer_contributions": "461.10"
+      },
+      {
+        "employee_id": "E1012",
+        "employee_name": "Logan Novak",
+        "department": "Sales",
+        "gross_pay": "5,368.70",
+        "taxes": "1,228.36",
+        "deductions": "258.72",
+        "net_pay": "3,881.62",
+        "employer_contributions": "410.71"
+      },
+      {
+        "employee_id": "E1013",
+        "employee_name": "Morgan Ellis",
+        "department": "Operations",
+        "gross_pay": "5,704.53",
+        "taxes": "1,380.50",
+        "deductions": "459.61",
+        "net_pay": "3,864.42",
+        "employer_contributions": "436.40"
+      },
+      {
+        "employee_id": "E1014",
+        "employee_name": "Noel Lindqvist",
+        "department": "Support",
+        "gross_pay": "3,673.64",
+        "taxes": "880.94",
+        "deductions": "219.58",
+        "net_pay": "2,573.12",
+        "employer_contributions": "281.03"
+      },
+      {
+        "employee_id": "E1015",
+        "employee_name": "Oakley Chen",
+        "department": "Finance",
+        "gross_pay": "6,198.93",
+        "taxes": "1,404.68",
+        "deductions": "203.29",
+        "net_pay": "4,590.96",
+        "employer_contributions": "474.22"
+      },
+      {
+        "employee_id": "E1016",
+        "employee_name": "Parker Jensen",
+        "department": "Engineering",
+        "gross_pay": "3,168.03",
+        "taxes": "662.12",
+        "deductions": "88.29",
+        "net_pay": "2,417.62",
+        "employer_contributions": "242.35"
+      },
+      {
+        "employee_id": "E1017",
+        "employee_name": "Quinn Abbott",
+        "department": "Sales",
+        "gross_pay": "7,473.89",
+        "taxes": "1,660.70",
+        "deductions": "366.95",
+        "net_pay": "5,446.24",
+        "employer_contributions": "571.75"
+      },
+      {
+        "employee_id": "E1018",
+        "employee_name": "Reese Holt",
+        "department": "Operations",
+        "gross_pay": "1,947.71",
+        "taxes": "458.49",
+        "deductions": "302.45",
+        "net_pay": "1,186.77",
+        "employer_contributions": "149.00"
+      },
+      {
+        "employee_id": "E1019",
+        "employee_name": "Sawyer Okafor",
+        "department": "Support",
+        "gross_pay": "2,699.19",
+        "taxes": "587.88",
+        "deductions": "54.64",
+        "net_pay": "2,056.67",
+        "employer_contributions": "206.49"
+      },
+      {
+        "employee_id": "E1020",
+        "employee_name": "Taylor Fischer",
+        "department": "Finance",
+        "gross_pay": "6,234.75",
+        "taxes": "1,303.06",
+        "deductions": "120.71",
+        "net_pay": "4,810.98",
+        "employer_contributions": "476.96"
+      },
+      {
+        "employee_id": "E1021",
+        "employee_name": "Umber Moreau",
+        "department": "Engineering",
+        "gross_pay": "6,698.10",
+        "taxes": "1,488.32",
+        "deductions": "517.71",
+        "net_pay": "4,692.07",
+        "employer_contributions": "512.40"
+      },
+      {
+        "employee_id": "E1022",
+        "employee_name": "Val Duarte",
+        "department": "Sales",
+        "gross_pay": "2,468.65",
+        "taxes": "553.97",
+        "deductions": "192.53",
+        "net_pay": "1,722.15",
+        "employer_contributions": "188.85"
+      },
+      {
+        "employee_id": "E1023",
+        "employee_name": "Wren Kowalski",
+        "department": "Operations",
+        "gross_pay": "3,004.99",
+        "taxes": "720.60",
+        "deductions": "281.77",
+        "net_pay": "2,002.62",
+        "employer_contributions": "229.88"
+      },
+      {
+        "employee_id": "E1024",
+        "employee_name": "Yael Barnes",
+        "department": "Support",
+        "gross_pay": "5,238.09",
+        "taxes": "1,048.67",
+        "deductions": "591.71",
+        "net_pay": "3,597.71",
+        "employer_contributions": "400.71"
+      },
+      {
+        "employee_id": "E1025",
+        "employee_name": "Avery Iqbal",
+        "department": "Finance",
+        "gross_pay": "6,912.54",
+        "taxes": "1,490.34",
+        "deductions": "326.91",
+        "net_pay": "5,095.29",
+        "employer_contributions": "528.81"
+      },
+      {
+        "employee_id": "E1026",
+        "employee_name": "Blake Patel",
+        "department": "Engineering",
+        "gross_pay": "5,971.93",
+        "taxes": "1,261.27",
+        "deductions": "138.46",
+        "net_pay": "4,572.20",
+        "employer_contributions": "456.85"
+      },
+      {
+        "employee_id": "E1027",
+        "employee_name": "Casey Garza",
+        "department": "Sales",
+        "gross_pay": "2,551.08",
+        "taxes": "572.46",
+        "deductions": "373.95",
+        "net_pay": "1,604.67",
+        "employer_contributions": "195.16"
+      },
+      {
+        "employee_id": "E1028",
+        "employee_name": "Dana Novak",
+        "department": "Operations",
+        "gross_pay": "2,872.28",
+        "taxes": "625.58",
+        "deductions": "475.61",
+        "net_pay": "1,771.09",
+        "employer_contributions": "219.73"
+      },
+      {
+        "employee_id": "E1029",
+        "employee_name": "Emerson Ellis",
+        "department": "Support",
+        "gross_pay": "6,924.60",
+        "taxes": "1,675.75",
+        "deductions": "317.05",
+        "net_pay": "4,931.80",
+        "employer_contributions": "529.73"
+      },
+      {
+        "employee_id": "E1030",
+        "employee_name": "Finley Lindqvist",
+        "department": "Finance",
+        "gross_pay": "2,111.24",
+        "taxes": "469.12",
+        "deductions": "532.86",
+        "net_pay": "1,109.26",
+        "employer_contributions": "161.51"
+      },
+      {
+        "employee_id": "E1031",
+        "employee_name": "Gray Chen",
+        "department": "Engineering",
+        "gross_pay": "3,937.30",
+        "taxes": "874.87",
+        "deductions": "590.77",
+        "net_pay": "2,471.66",
+        "employer_contributions": "301.20"
+      },
+      {
+        "employee_id": "E1032",
+        "employee_name": "Harper Jensen",
+        "department": "Sales",
+        "gross_pay": "3,454.95",
+        "taxes": "805.69",
+        "deductions": "355.14",
+        "net_pay": "2,294.12",
+        "employer_contributions": "264.30"
+      },
+      {
+        "employee_id": "E1033",
+        "employee_name": "Indy Abbott",
+        "department": "Operations",
+        "gross_pay": "6,519.55",
+        "taxes": "1,319.56",
+        "deductions": "121.51",
+        "net_pay": "5,078.48",
+        "employer_contributions": "498.75"
+      },
+      {
+        "employee_id": "E1034",
+        "employee_name": "Jamie Holt",
+        "department": "Support",
+        "gross_pay": "3,996.75",
+        "taxes": "835.32",
+        "deductions": "130.97",
+        "net_pay": "3,030.46",
+        "employer_contributions": "305.75"
+      },
+      {
+        "employee_id": "E1035",
+        "employee_name": "Kendall Okafor",
+        "department": "Finance",
+        "gross_pay": "8,177.52",
+        "taxes": "1,619.15",
+        "deductions": "533.79",
+        "net_pay": "6,024.58",
+        "employer_contributions": "625.58"
+      },
+      {
+        "employee_id": "E1036",
+        "employee_name": "Logan Fischer",
+        "department": "Engineering",
+        "gross_pay": "5,970.87",
+        "taxes": "1,274.18",
+        "deductions": "476.53",
+        "net_pay": "4,220.16",
+        "employer_contributions": "456.77"
+      },
+      {
+        "employee_id": "E1037",
+        "employee_name": "Morgan Moreau",
+        "department": "Sales",
+        "gross_pay": "3,973.80",
+        "taxes": "856.75",
+        "deductions": "552.67",
+        "net_pay": "2,564.38",
+        "employer_contributions": "304.00"
+      },
+      {
+        "employee_id": "E1038",
+        "employee_name": "Noel Duarte",
+        "department": "Operations",
+        "gross_pay": "7,757.40",
+        "taxes": "1,774.89",
+        "deductions": "318.57",
+        "net_pay": "5,663.94",
+        "employer_contributions": "593.44"
+      },
+      {
+        "employee_id": "E1039",
+        "employee_name": "Oakley Kowalski",
+        "department": "Support",
+        "gross_pay": "5,152.67",
+        "taxes": "1,190.27",
+        "deductions": "100.98",
+        "net_pay": "3,861.42",
+        "employer_contributions": "394.18"
+      },
+      {
+        "employee_id": "E1040",
+        "employee_name": "Parker Barnes",
+        "department": "Finance",
+        "gross_pay": "4,497.68",
+        "taxes": "959.80",
+        "deductions": "169.37",
+        "net_pay": "3,368.51",
+        "employer_contributions": "344.07"
+      },
+      {
+        "employee_id": "E1041",
+        "employee_name": "Quinn Iqbal",
+        "department": "Engineering",
+        "gross_pay": "2,917.03",
+        "taxes": "609.66",
+        "deductions": "313.40",
+        "net_pay": "1,993.97",
+        "employer_contributions": "223.15"
+      },
+      {
+        "employee_id": "E1042",
+        "employee_name": "Reese Patel",
+        "department": "Sales",
+        "gross_pay": "6,614.87",
+        "taxes": "1,367.96",
+        "deductions": "257.54",
+        "net_pay": "4,989.37",
+        "employer_contributions": "506.04"
+      },
+      {
+        "employee_id": "E1043",
+        "employee_name": "Sawyer Garza",
+        "department": "Operations",
+        "gross_pay": "3,398.76",
+        "taxes": "807.55",
+        "deductions": "231.50",
+        "net_pay": "2,359.71",
+        "employer_contributions": "260.01"
+      },
+      {
+        "employee_id": "E1044",
+        "employee_name": "Taylor Novak",
+        "department": "Support",
+        "gross_pay": "2,746.62",
+        "taxes": "658.64",
+        "deductions": "473.60",
+        "net_pay": "1,614.38",
+        "employer_contributions": "210.12"
+      },
+      {
+        "employee_id": "E1045",
+        "employee_name": "Umber Ellis",
+        "department": "Finance",
+        "gross_pay": "3,430.07",
+        "taxes": "709.34",
+        "deductions": "293.48",
+        "net_pay": "2,427.25",
+        "employer_contributions": "262.40"
+      },
+      {
+        "employee_id": "E1046",
+        "employee_name": "Val Lindqvist",
+        "department": "Engineering",
+        "gross_pay": "2,929.02",
+        "taxes": "605.72",
+        "deductions": "161.16",
+        "net_pay": "2,162.14",
+        "employer_contributions": "224.07"
+      }
+    ]
+  }
+}

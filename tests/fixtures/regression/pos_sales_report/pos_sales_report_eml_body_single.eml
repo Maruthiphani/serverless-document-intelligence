@@ -1,0 +1,44 @@
+From: Zephyrine Provisions Private Limited
+ <noreply@zephyrine-provisions-private-l.example>
+To: accounts@recipient.example
+Subject: Z Report - End Of Day Z-4468
+Date: Mon, 09 Nov 2026 09:00:00 +0000
+Message-ID: <z-report-end-of-day-z-4468@fixtures.example>
+Content-Type: text/plain; charset="utf-8";
+ boundary="==z-report-end-of-day-z-4468=="
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Z REPORT - END OF DAY
+Zephyrine Provisions Private Limited
+674 Mercer Lane, Chennai 600002
+
+Report: Z-4468
+Terminal: T09
+Business Date: 09-Nov-2026
+Currency: INR
+
+Sales by category
+Category     Qty  Amount
+Breakfast    125  85,749.31
+Salads       76   16,664.36
+Hot drinks   237  20,501.44
+Snacks       72   87,687.75
+Cold drinks  163  99,609.58
+Bakery       112  42,182.53
+Gift cards   100  1,05,620.22
+
+Totals
+Gross Sales: 4,58,015.19
+Discounts: 9,160.30
+Refunds: 2,185.42
+Net Sales: 4,46,669.47
+GST: 80,400.50
+Total Collected: 5,27,069.97
+Transactions: 175
+
+Payments
+Tender  Count  Amount
+Cash    116    15,986.06
+UPI     30     4,77,447.09
+Card    29     33,636.82

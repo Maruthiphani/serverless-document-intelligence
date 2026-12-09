@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Wexcombe Dental Clinic Pvt Ltd",
+    "currency": "INR",
+    "statement_date": "2026-03-31",
+    "total_current_assets": "12,02,40,191",
+    "total_non_current_assets": "19,57,34,584",
+    "total_assets": "31,59,74,775",
+    "total_current_liabilities": "7,05,05,927",
+    "total_non_current_liabilities": "4,90,56,984",
+    "total_liabilities": "11,95,62,911",
+    "total_equity": "19,64,11,864",
+    "total_liabilities_and_equity": "31,59,74,775"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "3,85,36,651",
+        "prior_amount": "3,08,29,320"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "3,44,48,569",
+        "prior_amount": "2,99,70,255"
+      },
+      {
+        "description": "Inventories",
+        "amount": "4,28,41,695",
+        "prior_amount": "4,15,56,444"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "44,13,276",
+        "prior_amount": "48,54,603"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "8,61,35,242",
+        "prior_amount": "8,26,89,832"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "9,94,58,236",
+        "prior_amount": "11,43,76,971"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "1,01,41,106",
+        "prior_amount": "85,18,529"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "2,62,30,905",
+        "prior_amount": "2,41,32,432"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "97,44,947",
+        "prior_amount": "80,88,306"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "1,22,37,271",
+        "prior_amount": "1,22,37,271"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "2,22,92,804",
+        "prior_amount": "2,05,09,379"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "2,46,02,943",
+        "prior_amount": "2,75,55,296"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "2,44,54,041",
+        "prior_amount": "2,81,22,147"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "4,15,00,000",
+        "prior_amount": "4,15,00,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "15,49,11,864",
+        "prior_amount": "15,06,51,123"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Marlow Fresh Produce",
+    "delivery_note_number": "PS-118204",
+    "delivery_date": "2026-12-03",
+    "po_number": "4471",
+    "customer_name": "The Copper Kettle Bistro",
+    "total_packages": "11"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "VEG-014",
+        "description": "Vine tomatoes",
+        "unit": "kg",
+        "delivered_qty": "24.5",
+        "rejected_qty": "1.5",
+        "accepted_qty": "23"
+      },
+      {
+        "item_code": "VEG-022",
+        "description": "Red onions",
+        "unit": "kg",
+        "delivered_qty": "40",
+        "accepted_qty": "40"
+      },
+      {
+        "item_code": "FRU-101",
+        "description": "Lemons",
+        "unit": "box",
+        "delivered_qty": "6",
+        "rejected_qty": "1",
+        "accepted_qty": "5"
+      },
+      {
+        "item_code": "HRB-007",
+        "description": "Flat-leaf parsley",
+        "unit": "bunch",
+        "delivered_qty": "30",
+        "accepted_qty": "30"
+      },
+      {
+        "item_code": "DRY-310",
+        "description": "Arborio rice",
+        "unit": "kg",
+        "delivered_qty": "25",
+        "accepted_qty": "25"
+      },
+      {
+        "item_code": "DAI-045",
+        "description": "Double cream 1L",
+        "unit": "each",
+        "delivered_qty": "18",
+        "rejected_qty": "2",
+        "accepted_qty": "16"
+      },
+      {
+        "item_code": "FRU-118",
+        "description": "Avocados",
+        "unit": "tray",
+        "delivered_qty": "4",
+        "accepted_qty": "4"
+      }
+    ]
+  }
+}

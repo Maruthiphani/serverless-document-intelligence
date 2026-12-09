@@ -1,0 +1,174 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Marrowgate Clinical Products Ltd",
+    "location": "Warehouse A - Bristol BS1 5TR",
+    "report_date": "2026-01-31",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "report_number": "INV-202601-86",
+    "valuation_method": "FIFO",
+    "currency": "GBP",
+    "total_inventory_value": "12,208.10"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "MED-1000",
+        "description": "Examination couch roll - large",
+        "unit": "roll",
+        "opening_qty": "228",
+        "received_qty": "208",
+        "issued_qty": "95",
+        "adjustment_qty": "0",
+        "closing_qty": "341",
+        "unit_cost": "2.91",
+        "inventory_value": "992.31"
+      },
+      {
+        "sku": "MED-1007",
+        "description": "Hand sanitiser 5L - small",
+        "unit": "ea",
+        "opening_qty": "198",
+        "received_qty": "212",
+        "issued_qty": "176",
+        "adjustment_qty": "0",
+        "closing_qty": "234",
+        "unit_cost": "9.83",
+        "inventory_value": "2,300.22"
+      },
+      {
+        "sku": "MED-1014",
+        "description": "Nitrile exam gloves M 100 - grey",
+        "unit": "box",
+        "opening_qty": "146",
+        "received_qty": "172",
+        "issued_qty": "71",
+        "adjustment_qty": "0",
+        "closing_qty": "247",
+        "unit_cost": "2.82",
+        "inventory_value": "696.54"
+      },
+      {
+        "sku": "MED-1021",
+        "description": "Wound dressing 10cm - twin pack",
+        "unit": "pk",
+        "opening_qty": "12",
+        "received_qty": "240",
+        "issued_qty": "76",
+        "adjustment_qty": "0",
+        "closing_qty": "176",
+        "unit_cost": "3.76",
+        "inventory_value": "661.76"
+      },
+      {
+        "sku": "MED-1028",
+        "description": "Sharps container 5L",
+        "unit": "ea",
+        "opening_qty": "173",
+        "received_qty": "243",
+        "issued_qty": "34",
+        "adjustment_qty": "-1",
+        "closing_qty": "381",
+        "unit_cost": "2.98",
+        "inventory_value": "1,135.38"
+      },
+      {
+        "sku": "MED-1035",
+        "description": "Sterile gauze 10x10 100 - twin pack",
+        "unit": "pk",
+        "opening_qty": "177",
+        "received_qty": "140",
+        "issued_qty": "168",
+        "adjustment_qty": "0",
+        "closing_qty": "149",
+        "unit_cost": "4.95",
+        "inventory_value": "737.55"
+      },
+      {
+        "sku": "MED-1042",
+        "description": "Saline ampoules 20x10ml - grey",
+        "unit": "pk",
+        "opening_qty": "294",
+        "received_qty": "245",
+        "issued_qty": "134",
+        "adjustment_qty": "0",
+        "closing_qty": "405",
+        "unit_cost": "5.12",
+        "inventory_value": "2,073.60"
+      },
+      {
+        "sku": "MED-1049",
+        "description": "Digital thermometer - bulk",
+        "unit": "ea",
+        "opening_qty": "3",
+        "received_qty": "61",
+        "issued_qty": "64",
+        "adjustment_qty": "0",
+        "closing_qty": "0",
+        "unit_cost": "4.29",
+        "inventory_value": "0.00"
+      },
+      {
+        "sku": "MED-1056",
+        "description": "Alcohol wipes 200",
+        "unit": "box",
+        "opening_qty": "15",
+        "received_qty": "22",
+        "issued_qty": "37",
+        "adjustment_qty": "0",
+        "closing_qty": "0",
+        "unit_cost": "4.29",
+        "inventory_value": "0.00"
+      },
+      {
+        "sku": "MED-1063",
+        "description": "Nitrile exam gloves M 100 - large",
+        "unit": "box",
+        "opening_qty": "101",
+        "received_qty": "63",
+        "issued_qty": "164",
+        "adjustment_qty": "0",
+        "closing_qty": "0",
+        "unit_cost": "3.76",
+        "inventory_value": "0.00"
+      },
+      {
+        "sku": "MED-1070",
+        "description": "Disposable aprons 100 - large",
+        "unit": "pk",
+        "opening_qty": "244",
+        "received_qty": "74",
+        "issued_qty": "250",
+        "adjustment_qty": "-2",
+        "closing_qty": "66",
+        "unit_cost": "6.07",
+        "inventory_value": "400.62"
+      },
+      {
+        "sku": "MED-1077",
+        "description": "Surgical masks IIR 50 - twin pack",
+        "unit": "box",
+        "opening_qty": "392",
+        "received_qty": "209",
+        "issued_qty": "80",
+        "adjustment_qty": "0",
+        "closing_qty": "521",
+        "unit_cost": "4.84",
+        "inventory_value": "2,521.64"
+      },
+      {
+        "sku": "MED-1084",
+        "description": "Cotton swabs sterile 100 - bulk",
+        "unit": "pk",
+        "opening_qty": "383",
+        "received_qty": "30",
+        "issued_qty": "80",
+        "adjustment_qty": "-2",
+        "closing_qty": "331",
+        "unit_cost": "2.08",
+        "inventory_value": "688.48"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Hollinbrook Property Services plc",
+    "currency": "GBP",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "327,014",
+    "net_cash_investing": "-149,155",
+    "net_cash_financing": "-140,286",
+    "fx_effect": "-2,998",
+    "net_change_in_cash": "34,575",
+    "cash_beginning": "206,991",
+    "cash_end": "241,566"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "293,283",
+        "prior_amount": "243,424"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "142,844",
+        "prior_amount": "118,560"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-58,390",
+        "prior_amount": "-46,712"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "15,760",
+        "prior_amount": "17,336"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "26,798",
+        "prior_amount": "22,510"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-93,281",
+        "prior_amount": "-85,818"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-160,340",
+        "prior_amount": "-179,580"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "4,313",
+        "prior_amount": "3,838"
+      },
+      {
+        "description": "Interest received",
+        "amount": "6,872",
+        "prior_amount": "7,353"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "123,963",
+        "prior_amount": "104,128"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-158,257",
+        "prior_amount": "-188,325"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-63,144",
+        "prior_amount": "-58,723"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-42,848",
+        "prior_amount": "-46,275"
+      }
+    ]
+  }
+}

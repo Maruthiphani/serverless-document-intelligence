@@ -1,0 +1,86 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Rohan Menon",
+    "company_name": "Glenmara Holdings Pvt Ltd",
+    "employee_id": "E45698",
+    "report_number": "EXP-3080",
+    "report_date": "2026-09-03",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "department": "Sales",
+    "approver": "Vihaan Nair",
+    "purpose": "Project delivery",
+    "currency": "INR",
+    "subtotal": "65,032.03",
+    "tax_total": "11,705.76",
+    "total_expenses": "76,737.79",
+    "non_reimbursable_total": "4,263.80",
+    "advance_amount": "0.00",
+    "amount_due": "72,473.99"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-08-06",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "3,861.13",
+        "tax": "695.00",
+        "total": "4,556.13",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-11",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "3,613.39",
+        "tax": "650.41",
+        "total": "4,263.80",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-14",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "3,187.62",
+        "tax": "573.77",
+        "total": "3,761.39",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-16",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "23,131.01",
+        "tax": "4,163.58",
+        "total": "27,294.59",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-27",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "6,896.42",
+        "tax": "1,241.36",
+        "total": "8,137.78",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-31",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "24,342.46",
+        "tax": "4,381.64",
+        "total": "28,724.10",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Orchardine Dental Clinic DAC",
+    "employee_name": "Wanjiru Sundqvist",
+    "employee_id": "86512",
+    "department": "Finance",
+    "job_title": "Technician",
+    "pay_frequency": "Monthly",
+    "pay_period_start": "2026-08-01",
+    "pay_period_end": "2026-08-31",
+    "pay_date": "2026-09-03",
+    "currency": "EUR",
+    "gross_pay": "4,339.57",
+    "net_pay": "2,946.57",
+    "total_employer_contributions": "479.52",
+    "ytd_gross": "30,479.69",
+    "ytd_net": "20,728.69",
+    "ytd_employer_contributions": "3,356.64",
+    "ytd_taxes": "8,232.14",
+    "ytd_deductions": "1,518.86",
+    "payment_method": "SEPA",
+    "bank_name": "Verdance Bank",
+    "payment_account": "****5488",
+    "total_withholdings": "1,393.00"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Basic Salary",
+        "amount": "4,059.67",
+        "ytd_amount": "28,417.69"
+      },
+      {
+        "description": "Overtime",
+        "amount": "279.90",
+        "ytd_amount": "2,062.00",
+        "hours": "10",
+        "rate": "27.99"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "PAYE",
+        "amount": "867.91",
+        "ytd_amount": "6,075.37"
+      },
+      {
+        "description": "USC",
+        "amount": "130.19",
+        "ytd_amount": "911.33"
+      },
+      {
+        "description": "PRSI",
+        "amount": "177.92",
+        "ytd_amount": "1,245.44"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Pension",
+        "amount": "216.98",
+        "ytd_amount": "1,518.86"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Employer PRSI",
+        "amount": "479.52",
+        "ytd_amount": "3,356.64"
+      }
+    ]
+  }
+}

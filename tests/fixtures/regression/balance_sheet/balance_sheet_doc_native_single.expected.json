@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Thornbury Hospitality Group Ltd",
+    "currency": "GBP",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "1,473,483",
+    "total_non_current_assets": "1,896,675",
+    "total_assets": "3,370,158",
+    "total_current_liabilities": "678,521",
+    "total_non_current_liabilities": "553,026",
+    "total_liabilities": "1,231,547",
+    "total_equity": "2,138,611",
+    "total_liabilities_and_equity": "3,370,158"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "383,698",
+        "prior_amount": "441,252"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "535,958",
+        "prior_amount": "568,115"
+      },
+      {
+        "description": "Inventories",
+        "amount": "235,630",
+        "prior_amount": "223,848"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "318,197",
+        "prior_amount": "340,470"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "646,836",
+        "prior_amount": "717,987"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "831,207",
+        "prior_amount": "847,831"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "418,632",
+        "prior_amount": "364,209"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "139,533",
+        "prior_amount": "140,928"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "269,748",
+        "prior_amount": "302,117"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "25,328",
+        "prior_amount": "24,568"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "243,912",
+        "prior_amount": "217,081"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "188,730",
+        "prior_amount": "175,518"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "364,296",
+        "prior_amount": "367,938"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "80,000",
+        "prior_amount": "80,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "2,058,611",
+        "prior_amount": "2,195,562"
+      }
+    ]
+  }
+}

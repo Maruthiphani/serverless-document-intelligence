@@ -1,0 +1,74 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Emberline Stationers Ltd",
+    "delivery_note_number": "DN935345",
+    "delivery_date": "2026-03-28",
+    "po_number": "PO-72476",
+    "customer_name": "Larchmont Retail Ltd",
+    "delivery_address": "10 Linden Street, Norwich NR2 1QA",
+    "carrier": "DPD Local",
+    "tracking_number": "J60312502940",
+    "total_packages": "2",
+    "total_quantity": "371",
+    "received_by": "Farid Jarrow"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "OF54739",
+        "description": "Monitor riser - grey",
+        "unit": "ea",
+        "ordered_qty": "73",
+        "delivered_qty": "73",
+        "backordered_qty": "0",
+        "batch_number": "B2629-16"
+      },
+      {
+        "item_code": "OF97027",
+        "description": "Lever arch files - large",
+        "unit": "pk",
+        "ordered_qty": "113",
+        "delivered_qty": "113",
+        "backordered_qty": "0",
+        "batch_number": "B2626-43"
+      },
+      {
+        "item_code": "OF94580",
+        "description": "Stapler heavy duty",
+        "unit": "ea",
+        "ordered_qty": "72",
+        "delivered_qty": "72",
+        "backordered_qty": "0",
+        "batch_number": "B2676-26"
+      },
+      {
+        "item_code": "OF77078",
+        "description": "Monitor riser - large",
+        "unit": "ea",
+        "ordered_qty": "25",
+        "delivered_qty": "25",
+        "backordered_qty": "0",
+        "batch_number": "B2693-96"
+      },
+      {
+        "item_code": "OF82131",
+        "description": "Gel pens black 12pk - large",
+        "unit": "pk",
+        "ordered_qty": "38",
+        "delivered_qty": "38",
+        "backordered_qty": "0",
+        "batch_number": "B2605-21"
+      },
+      {
+        "item_code": "OF79915",
+        "description": "A4 copier paper 80gsm - bulk",
+        "unit": "box",
+        "ordered_qty": "103",
+        "delivered_qty": "50",
+        "backordered_qty": "53",
+        "batch_number": "B2607-85"
+      }
+    ]
+  }
+}

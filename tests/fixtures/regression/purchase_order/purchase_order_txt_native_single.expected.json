@@ -1,0 +1,54 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Silverbirch Property Services plc",
+    "po_number": "PO-702952",
+    "order_date": "2026-02-18",
+    "delivery_date": "2026-02-28",
+    "supplier_name": "Emberline Stationers Ltd",
+    "currency": "GBP",
+    "subtotal": "649.78",
+    "discount_amount": "13.00",
+    "tax_amount": "127.36",
+    "shipping_amount": "63.40",
+    "total_amount": "827.54"
+  },
+  "line_items": [
+    {
+      "description": "Monitor riser",
+      "quantity": "13",
+      "unit_price": "26.34",
+      "amount": "342.42"
+    },
+    {
+      "description": "Whiteboard markers 4pk",
+      "quantity": "2",
+      "unit_price": "5.25",
+      "amount": "10.50"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "1",
+      "unit_price": "39.27",
+      "amount": "39.27"
+    },
+    {
+      "description": "Shredder bags 100pk",
+      "quantity": "1",
+      "unit_price": "14.52",
+      "amount": "14.52"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "4",
+      "unit_price": "24.93",
+      "amount": "99.72"
+    },
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "5",
+      "unit_price": "28.67",
+      "amount": "143.35"
+    }
+  ]
+}

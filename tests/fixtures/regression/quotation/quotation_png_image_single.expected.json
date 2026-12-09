@@ -1,0 +1,53 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Kilnmoor Print & Pack Ltd",
+    "quote_number": "Q-76565",
+    "quote_date": "2026-05-11",
+    "valid_until": "2026-06-10",
+    "customer_name": "Upland Retail plc",
+    "currency": "GBP",
+    "subtotal": "1,996.04",
+    "discount_amount": "99.80",
+    "tax_amount": "379.25",
+    "total_amount": "2,275.49"
+  },
+  "line_items": [
+    {
+      "description": "Lever arch files",
+      "quantity": "20",
+      "unit_price": "13.83",
+      "amount": "276.60"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "18",
+      "unit_price": "22.64",
+      "amount": "407.52"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "3",
+      "unit_price": "9.94",
+      "amount": "29.82"
+    },
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "21",
+      "unit_price": "29.10",
+      "amount": "611.10"
+    },
+    {
+      "description": "Shredder bags 100pk",
+      "quantity": "11",
+      "unit_price": "19.00",
+      "amount": "209.00"
+    },
+    {
+      "description": "Envelopes C4 250",
+      "quantity": "24",
+      "unit_price": "19.25",
+      "amount": "462.00"
+    }
+  ]
+}

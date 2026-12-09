@@ -1,0 +1,42 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Ashcombe Data Systems Ltd",
+    "vendor_address": "80 Quarry Way, Glasgow G2 3BZ",
+    "invoice_number": "INV-2026-5441",
+    "invoice_date": "2026-11-21",
+    "due_date": "2026-12-05",
+    "purchase_order_number": "PO-66311",
+    "customer_name": "Verdance Holdings Ltd",
+    "currency": "GBP",
+    "subtotal": "2,752.80",
+    "tax_amount": "550.56",
+    "total_amount": "3,303.36"
+  },
+  "line_items": [
+    {
+      "description": "Laser printer toner",
+      "quantity": "23",
+      "unit_price": "40.95",
+      "amount": "941.85"
+    },
+    {
+      "description": "27in IPS monitor",
+      "quantity": "3",
+      "unit_price": "296.71",
+      "amount": "890.13"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "5",
+      "unit_price": "180.10",
+      "amount": "900.50"
+    },
+    {
+      "description": "Cat6 patch cable 2m",
+      "quantity": "8",
+      "unit_price": "2.54",
+      "amount": "20.32"
+    }
+  ]
+}

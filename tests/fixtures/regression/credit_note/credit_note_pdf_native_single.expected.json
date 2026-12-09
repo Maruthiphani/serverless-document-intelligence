@@ -1,0 +1,29 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Larchmont Network Solutions Ltd.",
+    "credit_note_number": "CN-2026-214",
+    "credit_note_date": "2026-06-13",
+    "original_invoice_number": "INV-2026-6178",
+    "customer_name": "Rookwell Architects Corp.",
+    "reason": "Goods returned damaged in transit",
+    "currency": "CAD",
+    "subtotal": "1,173.51",
+    "tax_amount": "152.56",
+    "total_amount": "1,326.07"
+  },
+  "line_items": [
+    {
+      "description": "Laser printer toner",
+      "quantity": "1",
+      "unit_price": "97.19",
+      "amount": "97.19"
+    },
+    {
+      "description": "Endpoint security licence 12m",
+      "quantity": "16",
+      "unit_price": "67.27",
+      "amount": "1,076.32"
+    }
+  ]
+}

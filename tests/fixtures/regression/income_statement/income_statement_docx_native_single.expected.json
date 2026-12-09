@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Umberfield Retail plc",
+    "currency": "GBP",
+    "period_end": "2025-12-31",
+    "revenue": "2,612,114",
+    "cost_of_sales": "1,384,420",
+    "gross_profit": "1,227,694",
+    "total_operating_expenses": "518,035",
+    "operating_income": "709,659",
+    "other_income": "15,366",
+    "interest_expense": "24,560",
+    "income_before_tax": "700,465",
+    "income_tax": "175,116",
+    "net_income": "525,349"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "818,857",
+        "prior_amount": "900,742"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "1,793,257",
+        "prior_amount": "1,506,335"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Insurance",
+        "amount": "91,317",
+        "prior_amount": "76,706"
+      },
+      {
+        "description": "IT and software",
+        "amount": "85,344",
+        "prior_amount": "68,275"
+      },
+      {
+        "description": "Rent and occupancy",
+        "amount": "105,390",
+        "prior_amount": "91,689"
+      },
+      {
+        "description": "Freight outwards",
+        "amount": "76,181",
+        "prior_amount": "84,560"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "76,774",
+        "prior_amount": "83,683"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "83,029",
+        "prior_amount": "88,841"
+      }
+    ]
+  }
+}

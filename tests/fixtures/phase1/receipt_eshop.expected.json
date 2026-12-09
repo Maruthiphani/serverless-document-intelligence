@@ -1,0 +1,25 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Kestrel Gadgets Ltd",
+    "transaction_date": "2026-11-27",
+    "receipt_number": "KG-448120",
+    "subtotal": "29.99",
+    "tax_amount": "5.00",
+    "total_amount": "29.99",
+    "payment_method": "Mastercard",
+    "currency": "GBP"
+  },
+  "line_items": [
+    {
+      "description": "Slim phone case",
+      "quantity": "1",
+      "amount": "12.99"
+    },
+    {
+      "description": "USB-C cable 2m",
+      "quantity": "2",
+      "amount": "17.00"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Pellucid Provisions LLC",
+    "report_date": "2026-05-30",
+    "report_number": "Z-5070",
+    "terminal_id": "T04",
+    "gross_sales": "2,940.34",
+    "discounts_total": "58.81",
+    "refunds_total": "39.58",
+    "net_sales": "2,841.95",
+    "tax_total": "234.46",
+    "total_collected": "3,076.41",
+    "currency": "USD",
+    "transaction_count": "301"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Merchandise",
+        "quantity": "77",
+        "amount": "464.74"
+      },
+      {
+        "category": "Desserts",
+        "quantity": "56",
+        "amount": "1,117.46"
+      },
+      {
+        "category": "Bakery",
+        "quantity": "197",
+        "amount": "701.44"
+      },
+      {
+        "category": "Cold drinks",
+        "quantity": "88",
+        "amount": "375.08"
+      },
+      {
+        "category": "Sandwiches",
+        "quantity": "136",
+        "amount": "281.62"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "76",
+        "amount": "168.36"
+      },
+      {
+        "method": "Card",
+        "count": "80",
+        "amount": "2,029.53"
+      },
+      {
+        "method": "Apple Pay",
+        "count": "145",
+        "amount": "878.52"
+      }
+    ]
+  }
+}

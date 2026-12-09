@@ -1,0 +1,27 @@
+From: Pellucid Engineering Corp. <noreply@pellucid-engineering-corp.example>
+To: accounts@recipient.example
+Subject: Refunds Report Sep 20, 2026
+Date: Sun, 20 Sep 2026 09:00:00 +0000
+Message-ID: <refunds-report-sep-20-2026@fixtures.example>
+Content-Type: text/plain; charset="utf-8";
+ boundary="==refunds-report-sep-20-2026=="
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+REFUNDS REPORT
+Pellucid Engineering Corp.
+
+Week ending: Sep 20, 2026
+Currency: USD
+
+| Date | Receipt | Item | Reason | Refund |
+|---|---|---|---|---|
+| Sep 17, 2026 | 636-99326 | Ear defenders SNR 30 | Damaged | 144.70 |
+| Sep 17, 2026 | 977-47405 | Hi-vis vest class 2 | Faulty | 130.15 |
+| Sep 18, 2026 | 750-51016 | Hi-vis vest class 2 | Changed mind | 33.23 |
+| Sep 18, 2026 | 952-46198 | Torque wrench 3/8in drive | Changed mind | 112.6=
+1 |
+| Sep 20, 2026 | 955-12206 | Pallet stretch film | Duplicate charge | 107.54 |
+
+Total Refunds: 528.23
+Number of Refunds: 5

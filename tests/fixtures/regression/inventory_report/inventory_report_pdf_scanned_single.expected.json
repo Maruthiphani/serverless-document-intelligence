@@ -1,0 +1,150 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Hollinbrook Catering Supplies Corp.",
+    "location": "Warehouse C - Toronto, ON M5V 2T6",
+    "report_date": "2026-03-31",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "report_number": "INV-202603-64",
+    "valuation_method": "FIFO",
+    "currency": "CAD",
+    "total_inventory_value": "39,665.39"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "FOO-1000",
+        "description": "Smoked paprika 500g - twin pack",
+        "unit": "tub",
+        "opening_qty": "384",
+        "received_qty": "197",
+        "issued_qty": "234",
+        "adjustment_qty": "3",
+        "closing_qty": "350",
+        "unit_cost": "10.85",
+        "inventory_value": "3,797.50"
+      },
+      {
+        "sku": "FOO-1007",
+        "description": "Olive oil extra virgin 5L - large",
+        "unit": "tin",
+        "opening_qty": "11",
+        "received_qty": "80",
+        "issued_qty": "91",
+        "adjustment_qty": "0",
+        "closing_qty": "0",
+        "unit_cost": "28.61",
+        "inventory_value": "0.00"
+      },
+      {
+        "sku": "FOO-1014",
+        "description": "Oat milk 1L - grade A",
+        "unit": "ctn",
+        "opening_qty": "90",
+        "received_qty": "178",
+        "issued_qty": "135",
+        "adjustment_qty": "0",
+        "closing_qty": "133",
+        "unit_cost": "1.19",
+        "inventory_value": "158.27"
+      },
+      {
+        "sku": "FOO-1021",
+        "description": "Arborio rice 5kg - twin pack",
+        "unit": "bag",
+        "opening_qty": "16",
+        "received_qty": "135",
+        "issued_qty": "81",
+        "adjustment_qty": "0",
+        "closing_qty": "70",
+        "unit_cost": "9.66",
+        "inventory_value": "676.20"
+      },
+      {
+        "sku": "FOO-1028",
+        "description": "Dark chocolate 70% 2.5kg - blue",
+        "unit": "bag",
+        "opening_qty": "5",
+        "received_qty": "115",
+        "issued_qty": "120",
+        "adjustment_qty": "0",
+        "closing_qty": "0",
+        "unit_cost": "26.65",
+        "inventory_value": "0.00"
+      },
+      {
+        "sku": "FOO-1035",
+        "description": "Unsalted butter 250g - blue",
+        "unit": "ea",
+        "opening_qty": "128",
+        "received_qty": "265",
+        "issued_qty": "191",
+        "adjustment_qty": "0",
+        "closing_qty": "202",
+        "unit_cost": "2.99",
+        "inventory_value": "603.98"
+      },
+      {
+        "sku": "FOO-1042",
+        "description": "Olive oil extra virgin 5L - blue",
+        "unit": "tin",
+        "opening_qty": "310",
+        "received_qty": "297",
+        "issued_qty": "119",
+        "adjustment_qty": "-2",
+        "closing_qty": "486",
+        "unit_cost": "25.87",
+        "inventory_value": "12,572.82"
+      },
+      {
+        "sku": "FOO-1049",
+        "description": "Maple syrup 1L",
+        "unit": "btl",
+        "opening_qty": "372",
+        "received_qty": "90",
+        "issued_qty": "15",
+        "adjustment_qty": "3",
+        "closing_qty": "450",
+        "unit_cost": "12.92",
+        "inventory_value": "5,814.00"
+      },
+      {
+        "sku": "FOO-1056",
+        "description": "Olive oil extra virgin 5L - grey",
+        "unit": "tin",
+        "opening_qty": "238",
+        "received_qty": "165",
+        "issued_qty": "72",
+        "adjustment_qty": "0",
+        "closing_qty": "331",
+        "unit_cost": "42.17",
+        "inventory_value": "13,958.27"
+      },
+      {
+        "sku": "FOO-1063",
+        "description": "Sea salt flakes 1kg - grey",
+        "unit": "tub",
+        "opening_qty": "212",
+        "received_qty": "160",
+        "issued_qty": "137",
+        "adjustment_qty": "0",
+        "closing_qty": "235",
+        "unit_cost": "7.77",
+        "inventory_value": "1,825.95"
+      },
+      {
+        "sku": "FOO-1070",
+        "description": "Unsalted butter 250g - grade A",
+        "unit": "ea",
+        "opening_qty": "107",
+        "received_qty": "1",
+        "issued_qty": "43",
+        "adjustment_qty": "3",
+        "closing_qty": "68",
+        "unit_cost": "3.80",
+        "inventory_value": "258.40"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Orchardine Provisions plc",
+    "report_date": "2026-10-01",
+    "report_number": "Z-2548",
+    "terminal_id": "T01",
+    "gross_sales": "4,896.23",
+    "discounts_total": "97.92",
+    "refunds_total": "46.54",
+    "net_sales": "4,751.77",
+    "tax_total": "950.35",
+    "total_collected": "5,702.12",
+    "currency": "GBP",
+    "transaction_count": "319"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Gift cards",
+        "quantity": "190",
+        "amount": "937.15"
+      },
+      {
+        "category": "Merchandise",
+        "quantity": "82",
+        "amount": "314.24"
+      },
+      {
+        "category": "Cold drinks",
+        "quantity": "73",
+        "amount": "1,020.88"
+      },
+      {
+        "category": "Sandwiches",
+        "quantity": "110",
+        "amount": "1,093.91"
+      },
+      {
+        "category": "Hot drinks",
+        "quantity": "152",
+        "amount": "729.11"
+      },
+      {
+        "category": "Desserts",
+        "quantity": "82",
+        "amount": "800.94"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "99",
+        "amount": "3,761.75"
+      },
+      {
+        "method": "Card",
+        "count": "139",
+        "amount": "1,680.80"
+      },
+      {
+        "method": "Contactless",
+        "count": "81",
+        "amount": "259.57"
+      }
+    ]
+  }
+}

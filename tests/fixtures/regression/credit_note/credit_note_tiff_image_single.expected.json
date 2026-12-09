@@ -1,0 +1,35 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Umberfield Data Systems Ltd",
+    "credit_note_number": "CN-2026-503",
+    "credit_note_date": "2026-07-22",
+    "original_invoice_number": "INV-2026-9192",
+    "customer_name": "Tarnwick Holdings plc",
+    "reason": "Pricing error on original invoice",
+    "currency": "GBP",
+    "subtotal": "1,671.40",
+    "tax_amount": "334.28",
+    "total_amount": "2,005.68"
+  },
+  "line_items": [
+    {
+      "description": "Cat6 patch cable 2m",
+      "quantity": "8",
+      "unit_price": "6.39",
+      "amount": "51.12"
+    },
+    {
+      "description": "Helpdesk support",
+      "quantity": "3",
+      "unit_price": "86.68",
+      "amount": "260.04"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "14",
+      "unit_price": "97.16",
+      "amount": "1,360.24"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Harbourside Building Society
+Current Account Statement
+Account Name,Elm Street Bakery Ltd
+Account Number,****4417
+From,2026-11-01
+To,2026-11-30
+Currency,GBP
+Opening Balance,"1,820.40"
+
+Date,Description,Paid out,Paid in,Balance
+2026-11-02,Flour Mill Supplies,412.75,,"1,407.65"
+2026-11-03,Card Takings,,"1,268.40","2,676.05"
+2026-11-06,Business Rates,310.00,,"2,366.05"
+2026-11-09,Card Takings,,"1,104.95","3,471.00"
+2026-11-12,Dairy Direct,268.30,,"3,202.70"
+2026-11-16,Electricity,189.62,,"3,013.08"
+2026-11-20,Card Takings,,"1,377.10","4,390.18"
+2026-11-24,Wages,"2,150.00",,"2,240.18"
+2026-11-27,Refund Dairy Direct,,42.00,"2,282.18"
+
+Total paid out,"3,330.67"
+Total paid in,"3,792.45"
+Closing Balance,"2,282.18"

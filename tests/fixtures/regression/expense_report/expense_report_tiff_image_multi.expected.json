@@ -1,0 +1,476 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Diya Nair",
+    "company_name": "Wolfridge Dental Clinic Pvt Ltd",
+    "employee_id": "E36327",
+    "report_number": "EXP-4315",
+    "report_date": "2026-09-03",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "department": "Finance",
+    "approver": "Rohan Iyer",
+    "purpose": "Project delivery",
+    "currency": "INR",
+    "subtotal": "3,64,070.40",
+    "tax_total": "32,616.04",
+    "total_expenses": "3,96,686.44",
+    "non_reimbursable_total": "97,793.80",
+    "advance_amount": "1,19,557.06",
+    "amount_due": "1,79,335.58"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-08-01",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "4,995.65",
+        "tax": "899.22",
+        "total": "5,894.87",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-03",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "33,706.18",
+        "tax": "0.00",
+        "total": "33,706.18",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-03",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "2,050.75",
+        "tax": "369.14",
+        "total": "2,419.89",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-03",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "2,343.29",
+        "tax": "421.79",
+        "total": "2,765.08",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-04",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "18,843.67",
+        "tax": "0.00",
+        "total": "18,843.67",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-04",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "2,988.11",
+        "tax": "0.00",
+        "total": "2,988.11",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-05",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "26,985.87",
+        "tax": "0.00",
+        "total": "26,985.87",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-05",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "3,026.30",
+        "tax": "544.73",
+        "total": "3,571.03",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-05",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "1,528.77",
+        "tax": "275.18",
+        "total": "1,803.95",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-06",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "27,113.80",
+        "tax": "0.00",
+        "total": "27,113.80",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-06",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "18,801.57",
+        "tax": "3,384.28",
+        "total": "22,185.85",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-06",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "2,954.21",
+        "tax": "531.76",
+        "total": "3,485.97",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-06",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "3,651.09",
+        "tax": "657.20",
+        "total": "4,308.29",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-06",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "1,438.86",
+        "tax": "258.99",
+        "total": "1,697.85",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-07",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "17,381.68",
+        "tax": "0.00",
+        "total": "17,381.68",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-07",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "4,056.29",
+        "tax": "730.13",
+        "total": "4,786.42",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-08",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "6,751.29",
+        "tax": "1,215.23",
+        "total": "7,966.52",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-09",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "6,381.63",
+        "tax": "1,148.69",
+        "total": "7,530.32",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-09",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "5,775.50",
+        "tax": "0.00",
+        "total": "5,775.50",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-10",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "4,161.92",
+        "tax": "749.15",
+        "total": "4,911.07",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-10",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "3,045.47",
+        "tax": "548.18",
+        "total": "3,593.65",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-16",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "27,233.40",
+        "tax": "0.00",
+        "total": "27,233.40",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-17",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "7,273.16",
+        "tax": "1,309.17",
+        "total": "8,582.33",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-18",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "814.34",
+        "tax": "0.00",
+        "total": "814.34",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-18",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "1,057.84",
+        "tax": "190.41",
+        "total": "1,248.25",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-19",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "5,801.00",
+        "tax": "0.00",
+        "total": "5,801.00",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-20",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "7,438.97",
+        "tax": "1,339.01",
+        "total": "8,777.98",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-20",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "28,295.17",
+        "tax": "5,093.13",
+        "total": "33,388.30",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-20",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "6,513.39",
+        "tax": "1,172.41",
+        "total": "7,685.80",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-20",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "3,851.32",
+        "tax": "0.00",
+        "total": "3,851.32",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-20",
+        "category": "Taxi",
+        "description": "Airport transfer",
+        "amount": "1,800.66",
+        "tax": "324.12",
+        "total": "2,124.78",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-21",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "1,580.02",
+        "tax": "284.40",
+        "total": "1,864.42",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-22",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "4,133.78",
+        "tax": "0.00",
+        "total": "4,133.78",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-23",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "6,762.87",
+        "tax": "1,217.32",
+        "total": "7,980.19",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-24",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "1,869.47",
+        "tax": "336.50",
+        "total": "2,205.97",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-25",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "7,240.47",
+        "tax": "1,303.28",
+        "total": "8,543.75",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-26",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "29,992.97",
+        "tax": "5,398.73",
+        "total": "35,391.70",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-27",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "7,170.26",
+        "tax": "0.00",
+        "total": "7,170.26",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-28",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "2,639.64",
+        "tax": "475.14",
+        "total": "3,114.78",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-29",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "1,071.20",
+        "tax": "0.00",
+        "total": "1,071.20",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-30",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "3,640.23",
+        "tax": "655.24",
+        "total": "4,295.47",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-30",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "1,746.44",
+        "tax": "314.36",
+        "total": "2,060.80",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-08-31",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "2,703.05",
+        "tax": "486.55",
+        "total": "3,189.60",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-31",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "1,727.92",
+        "tax": "311.03",
+        "total": "2,038.95",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-31",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "3,730.93",
+        "tax": "671.57",
+        "total": "4,402.50",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      }
+    ]
+  }
+}

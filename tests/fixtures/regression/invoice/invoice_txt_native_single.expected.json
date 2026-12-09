@@ -1,0 +1,48 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Emberline Office Supplies Corp.",
+    "vendor_address": "13 Linden Road, Denver, CO 80202",
+    "invoice_number": "TI-2026-4457",
+    "invoice_date": "2026-11-13",
+    "due_date": "2026-12-28",
+    "purchase_order_number": "PO-40094",
+    "customer_name": "Glenmara Architects Inc.",
+    "currency": "USD",
+    "subtotal": "458.46",
+    "tax_amount": "37.82",
+    "total_amount": "496.28"
+  },
+  "line_items": [
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "21",
+      "unit_price": "8.37",
+      "amount": "175.77"
+    },
+    {
+      "description": "Monitor riser",
+      "quantity": "4",
+      "unit_price": "38.84",
+      "amount": "155.36"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "3",
+      "unit_price": "7.49",
+      "amount": "22.47"
+    },
+    {
+      "description": "Lever arch files",
+      "quantity": "5",
+      "unit_price": "10.34",
+      "amount": "51.70"
+    },
+    {
+      "description": "Whiteboard markers 4pk",
+      "quantity": "6",
+      "unit_price": "8.86",
+      "amount": "53.16"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Netherby Catering Supplies Ltd.",
+    "report_date": "2026-10-24",
+    "currency": "CAD",
+    "total_refunds": "728.42",
+    "refund_count": "7"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-10-18",
+        "receipt_number": "469-22692",
+        "item": "Olive oil extra virgin 5L",
+        "reason": "Wrong size",
+        "amount": "33.71"
+      },
+      {
+        "date": "2026-10-19",
+        "receipt_number": "894-21383",
+        "item": "Plain flour 16kg",
+        "reason": "Changed mind",
+        "amount": "87.57"
+      },
+      {
+        "date": "2026-10-19",
+        "receipt_number": "504-27301",
+        "item": "Basmati rice 10kg",
+        "reason": "Duplicate charge",
+        "amount": "38.95"
+      },
+      {
+        "date": "2026-10-21",
+        "receipt_number": "303-74358",
+        "item": "Unsalted butter 250g",
+        "reason": "Wrong size",
+        "amount": "207.49"
+      },
+      {
+        "date": "2026-10-22",
+        "receipt_number": "951-47115",
+        "item": "Maple syrup 1L",
+        "reason": "Changed mind",
+        "amount": "91.12"
+      },
+      {
+        "date": "2026-10-24",
+        "receipt_number": "291-87548",
+        "item": "Maple syrup 1L",
+        "reason": "Wrong size",
+        "amount": "160.77"
+      },
+      {
+        "date": "2026-10-24",
+        "receipt_number": "261-11146",
+        "item": "Smoked paprika 500g",
+        "reason": "Wrong size",
+        "amount": "108.81"
+      }
+    ]
+  }
+}

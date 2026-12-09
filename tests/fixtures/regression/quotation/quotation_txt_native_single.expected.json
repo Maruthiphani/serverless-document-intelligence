@@ -1,0 +1,59 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Wexcombe Network Solutions LLP",
+    "quote_number": "Q-19513",
+    "quote_date": "2026-04-21",
+    "valid_until": "2026-05-21",
+    "customer_name": "Duskvale Dental Clinic Pvt Ltd",
+    "currency": "INR",
+    "subtotal": "8,31,749.33",
+    "discount_amount": "83,174.93",
+    "tax_amount": "1,34,743.39",
+    "total_amount": "8,83,317.79"
+  },
+  "line_items": [
+    {
+      "description": "SSD 1TB NVMe",
+      "quantity": "19",
+      "unit_price": "8,211.52",
+      "amount": "1,56,018.88"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "20",
+      "unit_price": "7,734.34",
+      "amount": "1,54,686.80"
+    },
+    {
+      "description": "Cloud backup 500GB monthly",
+      "quantity": "18",
+      "unit_price": "1,392.39",
+      "amount": "25,063.02"
+    },
+    {
+      "description": "Wireless access point",
+      "quantity": "15",
+      "unit_price": "22,847.31",
+      "amount": "3,42,709.65"
+    },
+    {
+      "description": "Wireless keyboard and mouse",
+      "quantity": "5",
+      "unit_price": "4,398.22",
+      "amount": "21,991.10"
+    },
+    {
+      "description": "Laser printer toner",
+      "quantity": "15",
+      "unit_price": "3,753.74",
+      "amount": "56,306.10"
+    },
+    {
+      "description": "Headset noise cancelling",
+      "quantity": "9",
+      "unit_price": "8,330.42",
+      "amount": "74,973.78"
+    }
+  ]
+}

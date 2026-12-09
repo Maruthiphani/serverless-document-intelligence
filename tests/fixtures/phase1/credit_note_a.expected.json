@@ -1,0 +1,29 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Northwind Office Supplies Ltd",
+    "credit_note_number": "CN-2026-0142",
+    "credit_note_date": "2026-11-25",
+    "original_invoice_number": "INV-2026-0981",
+    "customer_name": "Harbor Dental Clinic",
+    "reason": "Goods returned damaged in transit",
+    "subtotal": "238.00",
+    "tax_amount": "47.60",
+    "total_amount": "285.60",
+    "currency": "GBP"
+  },
+  "line_items": [
+    {
+      "description": "Ergonomic office chair",
+      "quantity": "1",
+      "unit_price": "189.00",
+      "amount": "189.00"
+    },
+    {
+      "description": "LED desk lamp",
+      "quantity": "2",
+      "unit_price": "24.50",
+      "amount": "49.00"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Emberline Logistics DAC",
+    "currency": "EUR",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "5,309,757",
+    "total_non_current_assets": "6,962,304",
+    "total_assets": "12,272,061",
+    "total_current_liabilities": "1,511,995",
+    "total_non_current_liabilities": "2,033,575",
+    "total_liabilities": "3,545,570",
+    "total_equity": "8,726,491",
+    "total_liabilities_and_equity": "12,272,061"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "792,532",
+        "prior_amount": "903,486"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "695,261",
+        "prior_amount": "778,692"
+      },
+      {
+        "description": "Inventories",
+        "amount": "364,573",
+        "prior_amount": "404,676"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "722,664",
+        "prior_amount": "773,250"
+      },
+      {
+        "description": "Other receivables",
+        "amount": "430,286",
+        "prior_amount": "357,137"
+      },
+      {
+        "description": "Short-term deposits",
+        "amount": "653,859",
+        "prior_amount": "725,783"
+      },
+      {
+        "description": "Contract assets",
+        "amount": "381,361",
+        "prior_amount": "411,869"
+      },
+      {
+        "description": "Derivative assets",
+        "amount": "158,938",
+        "prior_amount": "181,189"
+      },
+      {
+        "description": "Income tax receivable",
+        "amount": "532,592",
+        "prior_amount": "596,503"
+      },
+      {
+        "description": "Assets held for sale",
+        "amount": "577,691",
+        "prior_amount": "462,152"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "638,865",
+        "prior_amount": "734,694"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "1,041,550",
+        "prior_amount": "843,655"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "664,234",
+        "prior_amount": "724,015"
+      },
+      {
+        "description": "Goodwill",
+        "amount": "62,105",
+        "prior_amount": "62,726"
+      },
+      {
+        "description": "Investment property",
+        "amount": "1,199,000",
+        "prior_amount": "1,079,100"
+      },
+      {
+        "description": "Deferred tax assets",
+        "amount": "953,837",
+        "prior_amount": "972,913"
+      },
+      {
+        "description": "Long-term deposits",
+        "amount": "278,334",
+        "prior_amount": "231,017"
+      },
+      {
+        "description": "Investments in associates",
+        "amount": "838,879",
+        "prior_amount": "872,434"
+      },
+      {
+        "description": "Capital work in progress",
+        "amount": "1,285,500",
+        "prior_amount": "1,311,210"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "136,897",
+        "prior_amount": "142,372"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "231,890",
+        "prior_amount": "245,803"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "141,800",
+        "prior_amount": "163,070"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "83,823",
+        "prior_amount": "75,440"
+      },
+      {
+        "description": "Lease liabilities - current",
+        "amount": "244,375",
+        "prior_amount": "212,606"
+      },
+      {
+        "description": "Provisions - current",
+        "amount": "140,193",
+        "prior_amount": "124,771"
+      },
+      {
+        "description": "Contract liabilities",
+        "amount": "349,956",
+        "prior_amount": "286,963"
+      },
+      {
+        "description": "Employee benefits payable",
+        "amount": "60,108",
+        "prior_amount": "68,523"
+      },
+      {
+        "description": "Dividends payable",
+        "amount": "122,953",
+        "prior_amount": "114,346"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "333,831",
+        "prior_amount": "330,492"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "268,639",
+        "prior_amount": "268,639"
+      },
+      {
+        "description": "Deferred tax liabilities",
+        "amount": "233,597",
+        "prior_amount": "226,589"
+      },
+      {
+        "description": "Provisions - non-current",
+        "amount": "490,984",
+        "prior_amount": "456,615"
+      },
+      {
+        "description": "Employee benefit obligations",
+        "amount": "226,858",
+        "prior_amount": "251,812"
+      },
+      {
+        "description": "Deferred income",
+        "amount": "479,666",
+        "prior_amount": "436,496"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "460,000",
+        "prior_amount": "460,000"
+      },
+      {
+        "description": "Share premium",
+        "amount": "10,188",
+        "prior_amount": "10,188"
+      },
+      {
+        "description": "Revaluation reserve",
+        "amount": "65,662",
+        "prior_amount": "65,662"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "8,190,641",
+        "prior_amount": "8,486,114"
+      }
+    ]
+  }
+}

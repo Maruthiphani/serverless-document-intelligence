@@ -1,0 +1,33 @@
+Z REPORT - END OF DAY
+Corrowan Catering Supplies Limited
+564 Foundry Avenue, Cork T12 R2NC
+
+Report                    Z-5007
+Terminal                  T01
+Business Date             26 May 2026
+Currency                  EUR
+
+Sales by category
+Category     Qty  Amount
+Gift cards   229  799.19
+Snacks       26   195.89
+Breakfast    103  422.33
+Desserts     131  318.82
+Cold drinks  94   546.60
+Bakery       31   1,238.31
+Sandwiches   208  946.66
+
+Totals
+Gross Sales               4,467.80
+Discounts                 89.36
+Refunds                   39.67
+Net Sales                 4,338.77
+VAT                       997.92
+Total Collected           5,336.69
+Transactions              243
+
+Payments
+Tender       Count  Amount
+Cash         65     464.17
+Card         104    3,050.55
+Contactless  74     1,821.97

@@ -1,0 +1,114 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Quillfeather Stationers Ltd.",
+    "report_date": "2026-07-24",
+    "currency": "CAD",
+    "total_sales": "1,287.56",
+    "total_refunds": "97.45",
+    "net_total": "1,190.11",
+    "transaction_count": "14"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "07:10",
+        "receipt_number": "R21866",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "165.61"
+      },
+      {
+        "time": "07:56",
+        "receipt_number": "R21867",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "91.46"
+      },
+      {
+        "time": "09:17",
+        "receipt_number": "R21868",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "12.01"
+      },
+      {
+        "time": "09:30",
+        "receipt_number": "R21869",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "34.51"
+      },
+      {
+        "time": "12:36",
+        "receipt_number": "R21870",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "180.70"
+      },
+      {
+        "time": "12:40",
+        "receipt_number": "R21871",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "96.26"
+      },
+      {
+        "time": "13:09",
+        "receipt_number": "R21872",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "149.14"
+      },
+      {
+        "time": "15:08",
+        "receipt_number": "R21873",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "19.54"
+      },
+      {
+        "time": "15:25",
+        "receipt_number": "R21874",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "79.05"
+      },
+      {
+        "time": "15:38",
+        "receipt_number": "R21875",
+        "type": "return",
+        "payment_method": "Card",
+        "amount": "-97.45"
+      },
+      {
+        "time": "16:04",
+        "receipt_number": "R21876",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "65.57"
+      },
+      {
+        "time": "17:18",
+        "receipt_number": "R21877",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "115.07"
+      },
+      {
+        "time": "18:54",
+        "receipt_number": "R21878",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "148.86"
+      },
+      {
+        "time": "19:28",
+        "receipt_number": "R21879",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "129.78"
+      }
+    ]
+  }
+}

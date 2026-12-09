@@ -1,0 +1,135 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Emberline Print & Pack DAC",
+    "report_date": "2026-03-13",
+    "currency": "EUR",
+    "total_sales": "1,102.12",
+    "total_refunds": "196.38",
+    "net_total": "905.74",
+    "transaction_count": "17"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "07:37",
+        "receipt_number": "R46384",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "6.49"
+      },
+      {
+        "time": "08:01",
+        "receipt_number": "R46385",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "118.25"
+      },
+      {
+        "time": "09:21",
+        "receipt_number": "R46386",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "40.95"
+      },
+      {
+        "time": "09:25",
+        "receipt_number": "R46387",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "110.13"
+      },
+      {
+        "time": "10:52",
+        "receipt_number": "R46388",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "86.99"
+      },
+      {
+        "time": "11:19",
+        "receipt_number": "R46389",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "95.06"
+      },
+      {
+        "time": "11:48",
+        "receipt_number": "R46390",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "124.89"
+      },
+      {
+        "time": "12:04",
+        "receipt_number": "R46391",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "55.65"
+      },
+      {
+        "time": "14:29",
+        "receipt_number": "R46392",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "123.10"
+      },
+      {
+        "time": "15:35",
+        "receipt_number": "R46393",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "70.57"
+      },
+      {
+        "time": "15:58",
+        "receipt_number": "R46394",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "24.87"
+      },
+      {
+        "time": "15:59",
+        "receipt_number": "R46395",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "46.98"
+      },
+      {
+        "time": "16:01",
+        "receipt_number": "R46396",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "21.59"
+      },
+      {
+        "time": "17:10",
+        "receipt_number": "R46397",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "122.10"
+      },
+      {
+        "time": "18:27",
+        "receipt_number": "R46398",
+        "type": "refund",
+        "payment_method": "Card",
+        "amount": "-109.94"
+      },
+      {
+        "time": "19:08",
+        "receipt_number": "R46399",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "54.50"
+      },
+      {
+        "time": "20:12",
+        "receipt_number": "R46400",
+        "type": "return",
+        "payment_method": "Card",
+        "amount": "-86.44"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Wolfridge Healthcare Pty Ltd",
+    "report_date": "2026-01-07",
+    "currency": "AUD",
+    "total_refunds": "1,515.04",
+    "refund_count": "10"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-01-01",
+        "receipt_number": "639-16083",
+        "item": "Digital thermometer",
+        "reason": "Changed mind",
+        "amount": "103.53"
+      },
+      {
+        "date": "2026-01-01",
+        "receipt_number": "230-62379",
+        "item": "Alcohol wipes 200",
+        "reason": "Wrong size",
+        "amount": "178.24"
+      },
+      {
+        "date": "2026-01-02",
+        "receipt_number": "148-46598",
+        "item": "Alcohol wipes 200",
+        "reason": "Damaged",
+        "amount": "135.68"
+      },
+      {
+        "date": "2026-01-03",
+        "receipt_number": "314-64835",
+        "item": "Blood pressure cuff adult",
+        "reason": "Faulty",
+        "amount": "218.65"
+      },
+      {
+        "date": "2026-01-04",
+        "receipt_number": "635-17101",
+        "item": "Digital thermometer",
+        "reason": "Duplicate charge",
+        "amount": "217.01"
+      },
+      {
+        "date": "2026-01-06",
+        "receipt_number": "974-41596",
+        "item": "Sterile gauze 10x10 100",
+        "reason": "Faulty",
+        "amount": "23.20"
+      },
+      {
+        "date": "2026-01-07",
+        "receipt_number": "128-43527",
+        "item": "Digital thermometer",
+        "reason": "Damaged",
+        "amount": "145.08"
+      },
+      {
+        "date": "2026-01-07",
+        "receipt_number": "999-18425",
+        "item": "Sharps container 5L",
+        "reason": "Duplicate charge",
+        "amount": "172.47"
+      },
+      {
+        "date": "2026-01-07",
+        "receipt_number": "332-64048",
+        "item": "Cotton swabs sterile 100",
+        "reason": "Duplicate charge",
+        "amount": "97.55"
+      },
+      {
+        "date": "2026-01-07",
+        "receipt_number": "396-33813",
+        "item": "Hand sanitiser 5L",
+        "reason": "Damaged",
+        "amount": "223.63"
+      }
+    ]
+  }
+}

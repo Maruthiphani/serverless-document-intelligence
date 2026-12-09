@@ -1,0 +1,15 @@
+Field,Value
+Vendor,Globex Fabrication Co
+Vendor Address,"789 Market Pkwy, Austin, TX 78701"
+Invoice #,INV-E2E-002
+Date,2026-12-05
+Due Date,2027-01-04
+Bill To,Delta Industries
+
+Description,Qty,Unit Price,Amount
+Steel Bracket (B-200),25,40.00,1000.00
+Mounting Kit,25,8.00,200.00
+
+Subtotal,1200.00
+Tax (8.25%),99.00
+Total Due,1299.00

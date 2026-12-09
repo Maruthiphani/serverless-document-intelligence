@@ -1,0 +1,332 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 10587 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (ACCOUNT STATEMENT) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Zephyrine Savings Bank) Tj
+/F1 9 Tf 1 0 0 1 36.0 719.0 Tm (Account Holder) Tj
+/F1 9 Tf 1 0 0 1 200.0 719.0 Tm (Greta Castellano) Tj
+/F1 9 Tf 1 0 0 1 36.0 707.0 Tm (Account Number) Tj
+/F1 9 Tf 1 0 0 1 200.0 707.0 Tm (****7258) Tj
+/F1 9 Tf 1 0 0 1 36.0 695.0 Tm (Statement Date) Tj
+/F1 9 Tf 1 0 0 1 200.0 695.0 Tm (01 Jul 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 683.0 Tm (Period From) Tj
+/F1 9 Tf 1 0 0 1 200.0 683.0 Tm (01 Jun 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 671.0 Tm (Period To) Tj
+/F1 9 Tf 1 0 0 1 200.0 671.0 Tm (30 Jun 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 659.0 Tm (Currency) Tj
+/F1 9 Tf 1 0 0 1 200.0 659.0 Tm (AUD) Tj
+/F1 10 Tf 1 0 0 1 36.0 641.0 Tm (Summary) Tj
+/F1 9 Tf 1 0 0 1 36.0 629.0 Tm (Opening Balance) Tj
+/F1 9 Tf 1 0 0 1 200.0 629.0 Tm (4,427.00) Tj
+/F1 9 Tf 1 0 0 1 36.0 617.0 Tm (Total Credits) Tj
+/F1 9 Tf 1 0 0 1 200.0 617.0 Tm (9,613.18) Tj
+/F1 9 Tf 1 0 0 1 36.0 605.0 Tm (Total Debits) Tj
+/F1 9 Tf 1 0 0 1 200.0 605.0 Tm (11,863.03) Tj
+/F1 9 Tf 1 0 0 1 36.0 593.0 Tm (Closing Balance) Tj
+/F1 9 Tf 1 0 0 1 200.0 593.0 Tm (2,177.15) Tj
+/F1 10 Tf 1 0 0 1 36.0 575.0 Tm (Transactions) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 561.0 Tm (Date) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 561.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 561.0 Tm (Reference) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 561.0 Tm (Debit) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 561.0 Tm (Credit) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 561.0 Tm (Balance) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 547.0 Tm (01 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 547.0 Tm (BPAY Upland) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 547.0 Tm (403105) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 547.0 Tm (494.60) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 547.0 Tm (4,921.60) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 533.0 Tm (01 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 533.0 Tm (BPAY Ashcombe) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 533.0 Tm (713262) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 533.0 Tm (299.89) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 533.0 Tm (4,621.71) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 519.0 Tm (03 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 519.0 Tm (BPAY Duskvale) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 519.0 Tm (273390) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 519.0 Tm (166.34) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 519.0 Tm (4,455.37) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 505.0 Tm (04 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 505.0 Tm (Osko payment Yarrowby) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 505.0 Tm (394536) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 505.0 Tm (201.79) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 505.0 Tm (4,657.16) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 491.0 Tm (04 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 491.0 Tm (Osko payment Jessamine) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 491.0 Tm (864103) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 491.0 Tm (270.65) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 491.0 Tm (4,386.51) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 477.0 Tm (05 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 477.0 Tm (Direct debit Ivorydale) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 477.0 Tm (456455) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 477.0 Tm (538.46) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 477.0 Tm (4,924.97) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 463.0 Tm (05 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 463.0 Tm (Direct debit Hollinbrook) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 463.0 Tm (900628) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 463.0 Tm (261.23) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 463.0 Tm (5,186.20) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 449.0 Tm (06 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 449.0 Tm (ATM withdrawal Duskvale) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 449.0 Tm (973409) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 449.0 Tm (360.93) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 449.0 Tm (5,547.13) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 435.0 Tm (06 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 435.0 Tm (EFTPOS Jessamine) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 435.0 Tm (374445) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 435.0 Tm (405.25) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 435.0 Tm (5,141.88) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 421.0 Tm (07 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 421.0 Tm (BPAY Tarnwick) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 421.0 Tm (739781) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 421.0 Tm (515.77) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 421.0 Tm (4,626.11) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 407.0 Tm (07 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 407.0 Tm (Osko payment Ivorydale) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 407.0 Tm (232627) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 407.0 Tm (231.06) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 407.0 Tm (4,395.05) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 393.0 Tm (07 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 393.0 Tm (ATM withdrawal Duskvale) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 393.0 Tm (886619) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 393.0 Tm (487.48) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 393.0 Tm (4,882.53) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 379.0 Tm (08 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 379.0 Tm (BPAY Ashcombe) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 379.0 Tm (704996) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 379.0 Tm (513.33) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 379.0 Tm (4,369.20) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 365.0 Tm (08 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 365.0 Tm (Direct debit Rookwell) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 365.0 Tm (905781) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 365.0 Tm (288.48) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 365.0 Tm (4,080.72) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 351.0 Tm (08 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 351.0 Tm (EFTPOS Duskvale) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 351.0 Tm (453067) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 351.0 Tm (72.64) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 351.0 Tm (4,008.08) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 337.0 Tm (08 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 337.0 Tm (Direct debit Corrowan) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 337.0 Tm (322613) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 337.0 Tm (548.28) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 337.0 Tm (3,459.80) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 323.0 Tm (09 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 323.0 Tm (EFTPOS Kilnmoor) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 323.0 Tm (396020) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 323.0 Tm (514.86) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 323.0 Tm (2,944.94) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 309.0 Tm (10 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 309.0 Tm (Direct debit Hollinbrook) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 309.0 Tm (788649) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 309.0 Tm (422.11) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 309.0 Tm (2,522.83) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 295.0 Tm (10 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 295.0 Tm (ATM withdrawal Thornbury) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 295.0 Tm (569181) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 295.0 Tm (559.80) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 295.0 Tm (1,963.03) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 281.0 Tm (11 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 281.0 Tm (EFTPOS Umberfield) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 281.0 Tm (742339) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 281.0 Tm (100.57) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 281.0 Tm (1,862.46) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 267.0 Tm (14 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 267.0 Tm (Direct debit Emberline) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 267.0 Tm (530553) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 267.0 Tm (432.75) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 267.0 Tm (1,429.71) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 253.0 Tm (14 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 253.0 Tm (ATM withdrawal Vantor) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 253.0 Tm (827477) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 253.0 Tm (296.53) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 253.0 Tm (1,133.18) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 239.0 Tm (15 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 239.0 Tm (EFTPOS Rookwell) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 239.0 Tm (955344) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 239.0 Tm (311.02) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 239.0 Tm (822.16) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 225.0 Tm (15 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 225.0 Tm (Direct debit Vantor) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 225.0 Tm (698442) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 225.0 Tm (75.61) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 225.0 Tm (746.55) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 211.0 Tm (16 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 211.0 Tm (Direct debit Ashcombe) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 211.0 Tm (462052) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 211.0 Tm (440.16) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 211.0 Tm (306.39) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 197.0 Tm (16 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 197.0 Tm (Salary Orchardine) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 197.0 Tm (107020) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 197.0 Tm (5,472.55) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 197.0 Tm (5,778.94) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 183.0 Tm (16 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 183.0 Tm (Osko payment Tarnwick) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 183.0 Tm (630493) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 183.0 Tm (148.94) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 183.0 Tm (5,927.88) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 169.0 Tm (16 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 169.0 Tm (BPAY Netherby) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 169.0 Tm (831480) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 169.0 Tm (423.30) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 169.0 Tm (6,351.18) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 155.0 Tm (18 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 155.0 Tm (BPAY Bellmere) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 155.0 Tm (792039) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 155.0 Tm (451.58) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 155.0 Tm (5,899.60) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 141.0 Tm (18 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 141.0 Tm (EFTPOS Larchmont) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 141.0 Tm (109150) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 141.0 Tm (92.10) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 141.0 Tm (5,807.50) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 127.0 Tm (19 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 127.0 Tm (BPAY Fernhollow) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 127.0 Tm (487045) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 127.0 Tm (396.60) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 127.0 Tm (6,204.10) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 113.0 Tm (21 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 113.0 Tm (Osko payment Upland) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 113.0 Tm (453930) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 113.0 Tm (440.18) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 113.0 Tm (5,763.92) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 99.0 Tm (22 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 99.0 Tm (Osko payment Wolfridge) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 99.0 Tm (955015) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 99.0 Tm (365.28) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 99.0 Tm (5,398.64) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 85.0 Tm (23 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 85.0 Tm (BPAY Thornbury) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 85.0 Tm (624855) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 85.0 Tm (401.14) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 85.0 Tm (4,997.50) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 71.0 Tm (23 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 71.0 Tm (ATM withdrawal Orchardine) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 71.0 Tm (470863) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 71.0 Tm (384.56) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 71.0 Tm (5,382.06) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 57.0 Tm (23 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 57.0 Tm (Direct debit Marrowgate) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 57.0 Tm (148545) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 57.0 Tm (185.89) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 57.0 Tm (5,196.17) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 43.0 Tm (23 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 43.0 Tm (BPAY Orchardine) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 43.0 Tm (559690) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 43.0 Tm (442.74) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 43.0 Tm (5,638.91) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3630 >>
+stream
+BT
+/F1 8 Tf 1 0 0 1 36.0 748.0 Tm (ACCOUNT STATEMENT - Transactions \(continued\)) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 734.0 Tm (Date) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 734.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 734.0 Tm (Reference) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 734.0 Tm (Debit) Tj
+/F1 9.0 Tf 1 0 0 1 314.7 734.0 Tm (Credit) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 734.0 Tm (Balance) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 720.0 Tm (23 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 720.0 Tm (ATM withdrawal Ashcombe) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 720.0 Tm (738320) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 720.0 Tm (490.91) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 720.0 Tm (5,148.00) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 706.0 Tm (24 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 706.0 Tm (Direct debit Bellmere) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 706.0 Tm (861269) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 706.0 Tm (567.06) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 706.0 Tm (4,580.94) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 692.0 Tm (25 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 692.0 Tm (Osko payment Duskvale) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 692.0 Tm (686271) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 692.0 Tm (522.90) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 692.0 Tm (4,058.04) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 678.0 Tm (26 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 678.0 Tm (Osko payment Netherby) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 678.0 Tm (786798) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 678.0 Tm (543.82) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 678.0 Tm (3,514.22) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 664.0 Tm (26 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 664.0 Tm (ATM withdrawal Pellucid) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 664.0 Tm (284235) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 664.0 Tm (322.46) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 664.0 Tm (3,191.76) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 650.0 Tm (27 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 650.0 Tm (Direct debit Rookwell) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 650.0 Tm (655788) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 650.0 Tm (33.86) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 650.0 Tm (3,157.90) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 636.0 Tm (27 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 636.0 Tm (Osko payment Zephyrine) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 636.0 Tm (455794) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 636.0 Tm (343.13) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 636.0 Tm (2,814.77) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 622.0 Tm (27 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 622.0 Tm (Osko payment Zephyrine) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 622.0 Tm (688589) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 622.0 Tm (163.68) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 622.0 Tm (2,651.09) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 608.0 Tm (28 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 608.0 Tm (Osko payment Thornbury) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 608.0 Tm (495466) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 608.0 Tm (119.02) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 608.0 Tm (2,532.07) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 594.0 Tm (29 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 594.0 Tm (Direct debit Hollinbrook) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 594.0 Tm (254527) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 594.0 Tm (84.02) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 594.0 Tm (2,448.05) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 580.0 Tm (29 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 580.0 Tm (Direct debit Hollinbrook) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 580.0 Tm (768929) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 580.0 Tm (43.51) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 580.0 Tm (2,404.54) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 566.0 Tm (30 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 566.0 Tm (ATM withdrawal Thornbury) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 566.0 Tm (699088) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 566.0 Tm (214.43) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 566.0 Tm (2,190.11) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 552.0 Tm (30 Jun 2026) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 552.0 Tm (Direct debit Verdance) Tj
+/F1 9.0 Tf 1 0 0 1 224.5 552.0 Tm (904678) Tj
+/F1 9.0 Tf 1 0 0 1 276.6 552.0 Tm (12.96) Tj
+/F1 9.0 Tf 1 0 0 1 362.1 552.0 Tm (2,177.15) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000010887 00000 n 
+0000011013 00000 n 
+0000014695 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+14792
+%%EOF

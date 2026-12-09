@@ -1,0 +1,294 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Saltmarsh Stationers Limited",
+    "vendor_address": "34 Wharf Avenue, Cork T12 R2NC",
+    "invoice_number": "INV-2026-2426",
+    "invoice_date": "2026-08-07",
+    "due_date": "2026-09-21",
+    "purchase_order_number": "PO-60585",
+    "customer_name": "Wexcombe Property Services Ltd",
+    "currency": "EUR",
+    "subtotal": "11,568.45",
+    "tax_amount": "2,660.74",
+    "total_amount": "14,229.19"
+  },
+  "line_items": [
+    {
+      "description": "Envelopes C4 250 - bulk",
+      "quantity": "23",
+      "unit_price": "20.89",
+      "amount": "480.47"
+    },
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "5",
+      "unit_price": "11.19",
+      "amount": "55.95"
+    },
+    {
+      "description": "Shredder bags 100pk - bulk",
+      "quantity": "18",
+      "unit_price": "11.83",
+      "amount": "212.94"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "21",
+      "unit_price": "10.87",
+      "amount": "228.27"
+    },
+    {
+      "description": "Monitor riser - bulk",
+      "quantity": "19",
+      "unit_price": "21.24",
+      "amount": "403.56"
+    },
+    {
+      "description": "Label tape 12mm - twin pack",
+      "quantity": "18",
+      "unit_price": "16.55",
+      "amount": "297.90"
+    },
+    {
+      "description": "Envelopes C4 250",
+      "quantity": "18",
+      "unit_price": "16.46",
+      "amount": "296.28"
+    },
+    {
+      "description": "Desk organiser mesh - grey",
+      "quantity": "13",
+      "unit_price": "9.01",
+      "amount": "117.13"
+    },
+    {
+      "description": "Stapler heavy duty - bulk",
+      "quantity": "10",
+      "unit_price": "31.96",
+      "amount": "319.60"
+    },
+    {
+      "description": "Gel pens black 12pk - twin pack",
+      "quantity": "1",
+      "unit_price": "8.00",
+      "amount": "8.00"
+    },
+    {
+      "description": "Desk organiser mesh - grade A",
+      "quantity": "6",
+      "unit_price": "7.53",
+      "amount": "45.18"
+    },
+    {
+      "description": "A4 copier paper 80gsm - large",
+      "quantity": "15",
+      "unit_price": "28.53",
+      "amount": "427.95"
+    },
+    {
+      "description": "Document wallets 50pk - bulk",
+      "quantity": "9",
+      "unit_price": "11.38",
+      "amount": "102.42"
+    },
+    {
+      "description": "Ergonomic footrest - blue",
+      "quantity": "11",
+      "unit_price": "25.57",
+      "amount": "281.27"
+    },
+    {
+      "description": "Desk organiser mesh - twin pack",
+      "quantity": "23",
+      "unit_price": "13.80",
+      "amount": "317.40"
+    },
+    {
+      "description": "Whiteboard markers 4pk - grade A",
+      "quantity": "18",
+      "unit_price": "6.86",
+      "amount": "123.48"
+    },
+    {
+      "description": "Desk organiser mesh - bulk",
+      "quantity": "11",
+      "unit_price": "10.13",
+      "amount": "111.43"
+    },
+    {
+      "description": "Archive boxes 10pk - large",
+      "quantity": "18",
+      "unit_price": "21.19",
+      "amount": "381.42"
+    },
+    {
+      "description": "Whiteboard markers 4pk - small",
+      "quantity": "14",
+      "unit_price": "6.27",
+      "amount": "87.78"
+    },
+    {
+      "description": "Stapler heavy duty - blue",
+      "quantity": "16",
+      "unit_price": "20.73",
+      "amount": "331.68"
+    },
+    {
+      "description": "Whiteboard markers 4pk - twin pack",
+      "quantity": "21",
+      "unit_price": "6.59",
+      "amount": "138.39"
+    },
+    {
+      "description": "Envelopes C4 250 - small",
+      "quantity": "22",
+      "unit_price": "17.54",
+      "amount": "385.88"
+    },
+    {
+      "description": "Whiteboard markers 4pk - blue",
+      "quantity": "23",
+      "unit_price": "4.70",
+      "amount": "108.10"
+    },
+    {
+      "description": "Lever arch files",
+      "quantity": "23",
+      "unit_price": "16.11",
+      "amount": "370.53"
+    },
+    {
+      "description": "Document wallets 50pk - small",
+      "quantity": "13",
+      "unit_price": "13.83",
+      "amount": "179.79"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "22",
+      "unit_price": "26.69",
+      "amount": "587.18"
+    },
+    {
+      "description": "Sticky notes 76x76 12pk - small",
+      "quantity": "4",
+      "unit_price": "6.84",
+      "amount": "27.36"
+    },
+    {
+      "description": "Envelopes C4 250 - grade A",
+      "quantity": "24",
+      "unit_price": "30.34",
+      "amount": "728.16"
+    },
+    {
+      "description": "Envelopes C4 250 - grey",
+      "quantity": "13",
+      "unit_price": "19.92",
+      "amount": "258.96"
+    },
+    {
+      "description": "Stapler heavy duty - small",
+      "quantity": "4",
+      "unit_price": "31.12",
+      "amount": "124.48"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "24",
+      "unit_price": "30.77",
+      "amount": "738.48"
+    },
+    {
+      "description": "Label tape 12mm - bulk",
+      "quantity": "3",
+      "unit_price": "13.23",
+      "amount": "39.69"
+    },
+    {
+      "description": "Gel pens black 12pk - grade A",
+      "quantity": "24",
+      "unit_price": "9.08",
+      "amount": "217.92"
+    },
+    {
+      "description": "Ergonomic footrest - grey",
+      "quantity": "6",
+      "unit_price": "39.16",
+      "amount": "234.96"
+    },
+    {
+      "description": "Lever arch files - bulk",
+      "quantity": "7",
+      "unit_price": "17.13",
+      "amount": "119.91"
+    },
+    {
+      "description": "Ergonomic footrest - grade A",
+      "quantity": "4",
+      "unit_price": "51.38",
+      "amount": "205.52"
+    },
+    {
+      "description": "Envelopes C4 250 - blue",
+      "quantity": "24",
+      "unit_price": "20.71",
+      "amount": "497.04"
+    },
+    {
+      "description": "Document wallets 50pk - grade A",
+      "quantity": "3",
+      "unit_price": "12.79",
+      "amount": "38.37"
+    },
+    {
+      "description": "Lever arch files - twin pack",
+      "quantity": "21",
+      "unit_price": "13.63",
+      "amount": "286.23"
+    },
+    {
+      "description": "Document wallets 50pk - twin pack",
+      "quantity": "4",
+      "unit_price": "9.70",
+      "amount": "38.80"
+    },
+    {
+      "description": "Label tape 12mm - blue",
+      "quantity": "3",
+      "unit_price": "17.56",
+      "amount": "52.68"
+    },
+    {
+      "description": "A4 copier paper 80gsm - bulk",
+      "quantity": "17",
+      "unit_price": "28.50",
+      "amount": "484.50"
+    },
+    {
+      "description": "A4 copier paper 80gsm - small",
+      "quantity": "19",
+      "unit_price": "22.71",
+      "amount": "431.49"
+    },
+    {
+      "description": "Lever arch files - grey",
+      "quantity": "17",
+      "unit_price": "13.26",
+      "amount": "225.42"
+    },
+    {
+      "description": "Shredder bags 100pk - large",
+      "quantity": "10",
+      "unit_price": "15.57",
+      "amount": "155.70"
+    },
+    {
+      "description": "Laminating pouches A4 - large",
+      "quantity": "24",
+      "unit_price": "10.95",
+      "amount": "262.80"
+    }
+  ]
+}

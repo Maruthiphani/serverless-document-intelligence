@@ -1,0 +1,41 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Upland Network Solutions LLP",
+    "debit_note_number": "DN-2026-703",
+    "debit_note_date": "2026-03-13",
+    "original_invoice_number": "INV-2026-9506",
+    "recipient_name": "Bellmere Property Services LLP",
+    "reason": "Freight surcharge not invoiced",
+    "currency": "INR",
+    "subtotal": "4,98,590.05",
+    "tax_amount": "89,746.21",
+    "total_amount": "5,88,336.26"
+  },
+  "line_items": [
+    {
+      "description": "27in IPS monitor",
+      "quantity": "8",
+      "unit_price": "33,270.06",
+      "amount": "2,66,160.48"
+    },
+    {
+      "description": "Network cabling install",
+      "quantity": "3",
+      "unit_price": "5,779.59",
+      "amount": "17,338.77"
+    },
+    {
+      "description": "Headset noise cancelling",
+      "quantity": "14",
+      "unit_price": "7,346.24",
+      "amount": "1,02,847.36"
+    },
+    {
+      "description": "Laser printer toner",
+      "quantity": "12",
+      "unit_price": "9,353.62",
+      "amount": "1,12,243.44"
+    }
+  ]
+}

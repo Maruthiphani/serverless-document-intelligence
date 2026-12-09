@@ -1,0 +1,47 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Verdance Print & Pack LLC",
+    "merchant_address": "550 Linden Road, Raleigh, NC 27601",
+    "receipt_number": "08-47408",
+    "transaction_date": "2026-02-05",
+    "currency": "USD",
+    "subtotal": "1,056.76",
+    "discount_amount": "52.84",
+    "tax_amount": "82.82",
+    "total_amount": "1,086.74",
+    "payment_method": "Visa"
+  },
+  "line_items": [
+    {
+      "description": "Archive boxes 10pk",
+      "quantity": "17",
+      "unit_price": "26.15",
+      "amount": "444.55"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "4",
+      "unit_price": "12.32",
+      "amount": "49.28"
+    },
+    {
+      "description": "Desk organiser mesh",
+      "quantity": "17",
+      "unit_price": "10.90",
+      "amount": "185.30"
+    },
+    {
+      "description": "Envelopes C4 250",
+      "quantity": "9",
+      "unit_price": "32.02",
+      "amount": "288.18"
+    },
+    {
+      "description": "Shredder bags 100pk",
+      "quantity": "5",
+      "unit_price": "17.89",
+      "amount": "89.45"
+    }
+  ]
+}

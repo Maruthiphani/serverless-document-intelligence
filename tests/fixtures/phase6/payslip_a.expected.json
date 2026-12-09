@@ -1,0 +1,116 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Brookfield Analytics Inc.",
+    "employee_name": "Jordan A. Mercer",
+    "employee_id": "100482",
+    "employee_tax_id": "XXX-XX-4821",
+    "department": "Data Engineering",
+    "tax_code": "Single",
+    "pay_frequency": "Semi-monthly",
+    "pay_period_start": "2026-11-01",
+    "pay_period_end": "2026-11-15",
+    "pay_date": "2026-11-20",
+    "gross_pay": "4,997.63",
+    "total_taxes": "1,341.87",
+    "total_deductions": "461.11",
+    "net_pay": "3,194.65",
+    "total_employer_contributions": "582.23",
+    "ytd_gross": "90,823.50",
+    "ytd_taxes": "23,931.51",
+    "ytd_deductions": "8,891.15",
+    "ytd_net": "58,000.84",
+    "ytd_employer_contributions": "10,375.63",
+    "payment_method": "Direct Deposit",
+    "bank_name": "Northshore Credit Union",
+    "payment_account": "****6612"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "hours": "88.00",
+        "rate": "45.50",
+        "amount": "4,004.00",
+        "ytd_amount": "80,080.00"
+      },
+      {
+        "description": "Overtime",
+        "hours": "6.50",
+        "rate": "68.25",
+        "amount": "443.63",
+        "ytd_amount": "5,323.50"
+      },
+      {
+        "description": "Bonus",
+        "amount": "500.00",
+        "ytd_amount": "2,500.00"
+      },
+      {
+        "description": "Phone Allowance",
+        "amount": "50.00",
+        "ytd_amount": "1,100.00"
+      },
+      {
+        "description": "Holiday Pay",
+        "ytd_amount": "1,820.00"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "Federal Income Tax",
+        "amount": "699.67",
+        "ytd_amount": "12,486.20"
+      },
+      {
+        "description": "Social Security",
+        "amount": "309.85",
+        "ytd_amount": "5,521.81"
+      },
+      {
+        "description": "Medicare",
+        "amount": "72.47",
+        "ytd_amount": "1,291.39"
+      },
+      {
+        "description": "CA State Income Tax",
+        "amount": "259.88",
+        "ytd_amount": "4,632.11"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "401(k)",
+        "amount": "299.86",
+        "ytd_amount": "5,343.65"
+      },
+      {
+        "description": "Medical Insurance",
+        "amount": "142.50",
+        "ytd_amount": "3,135.00"
+      },
+      {
+        "description": "Dental Insurance",
+        "amount": "18.75",
+        "ytd_amount": "412.50"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "401(k) Match",
+        "amount": "199.91",
+        "ytd_amount": "3,562.43"
+      },
+      {
+        "description": "Social Security (Employer)",
+        "amount": "309.85",
+        "ytd_amount": "5,521.81"
+      },
+      {
+        "description": "Medicare (Employer)",
+        "amount": "72.47",
+        "ytd_amount": "1,291.39"
+      }
+    ]
+  }
+}

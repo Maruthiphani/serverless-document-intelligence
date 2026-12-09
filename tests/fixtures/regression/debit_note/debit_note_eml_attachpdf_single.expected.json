@@ -1,0 +1,35 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Kilnmoor Engineering Ltd",
+    "debit_note_number": "DN-2026-327",
+    "debit_note_date": "2026-08-10",
+    "original_invoice_number": "INV-2026-4634",
+    "recipient_name": "Verdance Hospitality Group Pty Ltd",
+    "reason": "Additional units shipped",
+    "currency": "AUD",
+    "subtotal": "323.82",
+    "tax_amount": "32.38",
+    "total_amount": "356.20"
+  },
+  "line_items": [
+    {
+      "description": "Lubricant spray 400ml",
+      "quantity": "1",
+      "unit_price": "13.30",
+      "amount": "13.30"
+    },
+    {
+      "description": "Cutting disc 115mm",
+      "quantity": "19",
+      "unit_price": "3.72",
+      "amount": "70.68"
+    },
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "2",
+      "unit_price": "119.92",
+      "amount": "239.84"
+    }
+  ]
+}

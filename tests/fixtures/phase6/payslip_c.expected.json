@@ -1,0 +1,92 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Maple Ridge Logistics Ltd",
+    "employee_name": "Daniel Tremblay",
+    "employee_id": "MRL-2291",
+    "pay_period_start": "2026-11-09",
+    "pay_period_end": "2026-11-22",
+    "pay_date": "2026-11-27",
+    "currency": "CAD",
+    "gross_pay": "3,619.00",
+    "total_taxes": "855.53",
+    "total_deductions": "192.80",
+    "net_pay": "2,570.67",
+    "total_employer_contributions": "298.42",
+    "ytd_gross": "81,081.00",
+    "ytd_taxes": "17,990.97",
+    "ytd_deductions": "4,434.40",
+    "ytd_net": "58,655.63"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Regular",
+        "hours": "80",
+        "rate": "38.50",
+        "amount": "3,080.00",
+        "ytd_amount": "77,000.00"
+      },
+      {
+        "description": "Stat Holiday",
+        "hours": "8",
+        "rate": "38.50",
+        "amount": "308.00",
+        "ytd_amount": "2,464.00"
+      },
+      {
+        "description": "Overtime",
+        "hours": "4",
+        "rate": "57.75",
+        "amount": "231.00",
+        "ytd_amount": "1,617.00"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "Federal Tax",
+        "amount": "398.09",
+        "ytd_amount": "8,960.42"
+      },
+      {
+        "description": "Ontario Tax",
+        "amount": "182.76",
+        "ytd_amount": "4,113.69"
+      },
+      {
+        "description": "CPP",
+        "amount": "215.33",
+        "ytd_amount": "3,867.50"
+      },
+      {
+        "description": "EI",
+        "amount": "59.35",
+        "ytd_amount": "1,049.36"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "RRSP",
+        "amount": "150.00",
+        "ytd_amount": "3,450.00"
+      },
+      {
+        "description": "Union Dues",
+        "amount": "42.80",
+        "ytd_amount": "984.40"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "CPP (Employer)",
+        "amount": "215.33",
+        "ytd_amount": "3,867.50"
+      },
+      {
+        "description": "EI (Employer)",
+        "amount": "83.09",
+        "ytd_amount": "1,469.10"
+      }
+    ]
+  }
+}

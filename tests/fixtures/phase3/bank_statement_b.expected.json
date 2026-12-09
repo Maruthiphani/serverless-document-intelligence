@@ -1,0 +1,89 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Sahyadri Co-operative Bank Ltd",
+    "account_holder": "Kavya Traders",
+    "account_number": "XXXXXX4417",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "opening_balance": "45,210.00",
+    "total_credits": "268,875.25",
+    "total_debits": "253,684.50",
+    "closing_balance": "60,400.75",
+    "currency": "INR"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "01-Nov-2026",
+        "description": "NEFT IN SHAH ENTERPRISES",
+        "reference": "NEFT88120",
+        "credit": "125,000.00",
+        "balance": "170,210.00"
+      },
+      {
+        "date": "03-Nov-2026",
+        "description": "RTGS OUT MAHALAXMI STEEL",
+        "reference": "RTGS55102",
+        "debit": "148,500.00",
+        "balance": "21,710.00"
+      },
+      {
+        "date": "05-Nov-2026",
+        "description": "UPI ELECTRICITY BOARD",
+        "reference": "UPI331870",
+        "debit": "6,420.00",
+        "balance": "15,290.00"
+      },
+      {
+        "date": "08-Nov-2026",
+        "description": "CHQ PAID VENDOR 104522",
+        "reference": "CHQ104522",
+        "debit": "18,250.00",
+        "balance": "-2,960.00"
+      },
+      {
+        "date": "11-Nov-2026",
+        "description": "NEFT IN PATIL DISTRIBUTORS",
+        "reference": "NEFT88311",
+        "credit": "32,000.00",
+        "balance": "29,040.00"
+      },
+      {
+        "date": "15-Nov-2026",
+        "description": "GST PAYMENT",
+        "reference": "GST77120",
+        "debit": "41,760.50",
+        "balance": "-12,720.50"
+      },
+      {
+        "date": "18-Nov-2026",
+        "description": "CASH DEPOSIT BRANCH",
+        "reference": "CSH20118",
+        "credit": "50,000.00",
+        "balance": "37,279.50"
+      },
+      {
+        "date": "22-Nov-2026",
+        "description": "SALARY TRANSFER BATCH",
+        "reference": "SAL11202",
+        "debit": "38,400.00",
+        "balance": "-1,120.50"
+      },
+      {
+        "date": "26-Nov-2026",
+        "description": "NEFT IN KULKARNI AND SONS",
+        "reference": "NEFT88602",
+        "credit": "61,875.25",
+        "balance": "60,754.75"
+      },
+      {
+        "date": "29-Nov-2026",
+        "description": "BANK CHARGES",
+        "reference": "CHG00291",
+        "debit": "354.00",
+        "balance": "60,400.75"
+      }
+    ]
+  }
+}

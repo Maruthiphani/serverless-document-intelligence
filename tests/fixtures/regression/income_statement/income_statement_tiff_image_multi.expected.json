@@ -1,0 +1,254 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Glenmara Architects Corp.",
+    "currency": "USD",
+    "period_end": "2025-12-31",
+    "revenue": "7,020,674",
+    "cost_of_sales": "4,071,990",
+    "gross_profit": "2,948,684",
+    "total_operating_expenses": "1,585,504",
+    "operating_income": "1,363,180",
+    "other_income": "10,983",
+    "interest_expense": "16,274",
+    "income_before_tax": "1,357,889",
+    "income_tax": "339,472",
+    "net_income": "1,018,417"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "902,343",
+        "prior_amount": "983,553"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "1,347,433",
+        "prior_amount": "1,347,433"
+      },
+      {
+        "description": "Licence income",
+        "amount": "2,784,283",
+        "prior_amount": "2,505,854"
+      },
+      {
+        "description": "Maintenance contracts",
+        "amount": "1,986,615",
+        "prior_amount": "1,609,158"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Salaries and wages",
+        "amount": "28,847",
+        "prior_amount": "33,174"
+      },
+      {
+        "description": "Rent and occupancy",
+        "amount": "35,553",
+        "prior_amount": "29,153"
+      },
+      {
+        "description": "Marketing",
+        "amount": "41,258",
+        "prior_amount": "43,320"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "33,211",
+        "prior_amount": "36,532"
+      },
+      {
+        "description": "IT and software",
+        "amount": "43,533",
+        "prior_amount": "46,580"
+      },
+      {
+        "description": "Professional fees",
+        "amount": "32,037",
+        "prior_amount": "34,599"
+      },
+      {
+        "description": "Travel",
+        "amount": "45,392",
+        "prior_amount": "52,200"
+      },
+      {
+        "description": "Insurance",
+        "amount": "34,069",
+        "prior_amount": "37,135"
+      },
+      {
+        "description": "Utilities",
+        "amount": "38,617",
+        "prior_amount": "36,299"
+      },
+      {
+        "description": "Repairs and maintenance",
+        "amount": "27,762",
+        "prior_amount": "27,762"
+      },
+      {
+        "description": "Training",
+        "amount": "33,378",
+        "prior_amount": "30,040"
+      },
+      {
+        "description": "Telephone and internet",
+        "amount": "41,144",
+        "prior_amount": "39,498"
+      },
+      {
+        "description": "Bank charges",
+        "amount": "48,687",
+        "prior_amount": "41,870"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "31,679",
+        "prior_amount": "34,530"
+      },
+      {
+        "description": "Recruitment",
+        "amount": "38,559",
+        "prior_amount": "43,186"
+      },
+      {
+        "description": "Office supplies",
+        "amount": "33,089",
+        "prior_amount": "35,736"
+      },
+      {
+        "description": "Freight outwards",
+        "amount": "42,521",
+        "prior_amount": "44,221"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "45,349",
+        "prior_amount": "42,174"
+      },
+      {
+        "description": "Entertainment",
+        "amount": "40,739",
+        "prior_amount": "34,220"
+      },
+      {
+        "description": "Research and development",
+        "amount": "47,235",
+        "prior_amount": "43,456"
+      },
+      {
+        "description": "Security",
+        "amount": "31,987",
+        "prior_amount": "25,909"
+      },
+      {
+        "description": "Cleaning",
+        "amount": "34,685",
+        "prior_amount": "38,153"
+      },
+      {
+        "description": "Licences and permits",
+        "amount": "28,267",
+        "prior_amount": "27,984"
+      },
+      {
+        "description": "Postage",
+        "amount": "38,923",
+        "prior_amount": "43,204"
+      },
+      {
+        "description": "Consultancy",
+        "amount": "37,198",
+        "prior_amount": "40,173"
+      },
+      {
+        "description": "Audit fees",
+        "amount": "42,672",
+        "prior_amount": "48,646"
+      },
+      {
+        "description": "Legal fees",
+        "amount": "39,161",
+        "prior_amount": "38,377"
+      },
+      {
+        "description": "Staff welfare",
+        "amount": "49,050",
+        "prior_amount": "46,107"
+      },
+      {
+        "description": "Sales commissions",
+        "amount": "31,158",
+        "prior_amount": "27,419"
+      },
+      {
+        "description": "Warranty costs",
+        "amount": "40,784",
+        "prior_amount": "41,191"
+      },
+      {
+        "description": "Amortisation",
+        "amount": "32,378",
+        "prior_amount": "33,996"
+      },
+      {
+        "description": "Bad debts written off",
+        "amount": "32,429",
+        "prior_amount": "36,969"
+      },
+      {
+        "description": "Donations",
+        "amount": "41,075",
+        "prior_amount": "36,967"
+      },
+      {
+        "description": "Printing",
+        "amount": "30,490",
+        "prior_amount": "28,050"
+      },
+      {
+        "description": "Equipment hire",
+        "amount": "34,633",
+        "prior_amount": "35,325"
+      },
+      {
+        "description": "Software licences",
+        "amount": "48,344",
+        "prior_amount": "41,092"
+      },
+      {
+        "description": "Contract labour",
+        "amount": "47,944",
+        "prior_amount": "54,176"
+      },
+      {
+        "description": "Pension costs",
+        "amount": "36,882",
+        "prior_amount": "33,193"
+      },
+      {
+        "description": "Payroll taxes",
+        "amount": "47,133",
+        "prior_amount": "49,960"
+      },
+      {
+        "description": "Directors fees",
+        "amount": "34,247",
+        "prior_amount": "38,699"
+      },
+      {
+        "description": "Sundry expenses",
+        "amount": "35,628",
+        "prior_amount": "29,571"
+      },
+      {
+        "description": "Website hosting",
+        "amount": "27,777",
+        "prior_amount": "30,554"
+      }
+    ]
+  }
+}

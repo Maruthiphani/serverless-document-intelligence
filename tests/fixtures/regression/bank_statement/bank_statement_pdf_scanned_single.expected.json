@@ -1,0 +1,90 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Fernhollow Savings Bank",
+    "account_holder": "Vihaan Menon",
+    "account_number": "****7544",
+    "statement_date": "2026-11-01",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "currency": "INR",
+    "opening_balance": "3,99,885.16",
+    "total_credits": "2,65,274.05",
+    "total_debits": "89,340.35",
+    "closing_balance": "5,75,818.86"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-10-03",
+        "description": "IMPS Netherby",
+        "reference": "749015",
+        "credit": "10,103.56",
+        "balance": "4,09,988.72"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "IMPS Wexcombe",
+        "reference": "380362",
+        "credit": "28,276.32",
+        "balance": "4,38,265.04"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "NEFT Jessamine",
+        "reference": "866033",
+        "debit": "22,188.17",
+        "balance": "4,16,076.87"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "NEFT Upland",
+        "reference": "948065",
+        "debit": "31,427.35",
+        "balance": "3,84,649.52"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "ATM WDL Wexcombe",
+        "reference": "467940",
+        "credit": "25,687.90",
+        "balance": "4,10,337.42"
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Salary Fernhollow",
+        "reference": "805609",
+        "credit": "1,91,402.46",
+        "balance": "6,01,739.88"
+      },
+      {
+        "date": "2026-10-23",
+        "description": "UPI Duskvale",
+        "reference": "236260",
+        "debit": "29,123.50",
+        "balance": "5,72,616.38"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "NEFT Umberfield",
+        "reference": "554308",
+        "credit": "6,910.06",
+        "balance": "5,79,526.44"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "NEFT Silverbirch",
+        "reference": "659728",
+        "credit": "2,893.75",
+        "balance": "5,82,420.19"
+      },
+      {
+        "date": "2026-10-31",
+        "description": "UPI Tarnwick",
+        "reference": "450098",
+        "debit": "6,601.33",
+        "balance": "5,75,818.86"
+      }
+    ]
+  }
+}

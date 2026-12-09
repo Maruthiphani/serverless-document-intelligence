@@ -1,0 +1,54 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Saltmarsh Fasteners Private Limited",
+    "vendor_address": "913 Wharf Road, Chennai 600002",
+    "invoice_number": "INV-2026-6860",
+    "invoice_date": "2026-08-27",
+    "due_date": "2026-09-10",
+    "purchase_order_number": "PO-49956",
+    "customer_name": "Quillfeather Holdings LLP",
+    "currency": "INR",
+    "subtotal": "2,50,364.72",
+    "tax_amount": "45,065.65",
+    "total_amount": "2,95,430.37"
+  },
+  "line_items": [
+    {
+      "description": "Cutting disc 115mm",
+      "quantity": "17",
+      "unit_price": "174.16",
+      "amount": "2,960.72"
+    },
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "14",
+      "unit_price": "12,265.81",
+      "amount": "1,71,721.34"
+    },
+    {
+      "description": "Nitrile safety gloves L",
+      "quantity": "1",
+      "unit_price": "1,465.23",
+      "amount": "1,465.23"
+    },
+    {
+      "description": "Lubricant spray 400ml",
+      "quantity": "24",
+      "unit_price": "733.48",
+      "amount": "17,603.52"
+    },
+    {
+      "description": "Hydraulic hose 3/8in",
+      "quantity": "21",
+      "unit_price": "1,335.10",
+      "amount": "28,037.10"
+    },
+    {
+      "description": "Pallet stretch film",
+      "quantity": "23",
+      "unit_price": "1,242.47",
+      "amount": "28,576.81"
+    }
+  ]
+}

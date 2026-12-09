@@ -1,0 +1,95 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Larkspur Bakehouse",
+    "location": "Central Kitchen",
+    "report_date": "2026-12-31",
+    "valuation_method": "FIFO",
+    "total_inventory_value": "3,986.32",
+    "currency": "EUR"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "RM-1001",
+        "description": "Wheat flour T55",
+        "unit": "kg",
+        "closing_qty": "1245.5",
+        "unit_cost": "0.62",
+        "inventory_value": "772.21"
+      },
+      {
+        "sku": "RM-1002",
+        "description": "Caster sugar",
+        "unit": "kg",
+        "closing_qty": "380.25",
+        "unit_cost": "1.14",
+        "inventory_value": "433.48"
+      },
+      {
+        "sku": "RM-1003",
+        "description": "Unsalted butter",
+        "unit": "kg",
+        "closing_qty": "96.4",
+        "unit_cost": "7.85",
+        "inventory_value": "756.74"
+      },
+      {
+        "sku": "RM-1004",
+        "description": "Free-range eggs",
+        "unit": "tray",
+        "closing_qty": "42",
+        "unit_cost": "6.90",
+        "inventory_value": "289.80"
+      },
+      {
+        "sku": "RM-1005",
+        "description": "Dark chocolate 70%",
+        "unit": "kg",
+        "closing_qty": "58.75",
+        "unit_cost": "12.40",
+        "inventory_value": "728.50"
+      },
+      {
+        "sku": "RM-1006",
+        "description": "Vanilla extract",
+        "unit": "l",
+        "closing_qty": "3.5",
+        "unit_cost": "64.00",
+        "inventory_value": "224.00"
+      },
+      {
+        "sku": "PK-2001",
+        "description": "Cake box 10in",
+        "unit": "ea",
+        "closing_qty": "640",
+        "unit_cost": "0.38",
+        "inventory_value": "243.20"
+      },
+      {
+        "sku": "PK-2002",
+        "description": "Greaseproof sheets",
+        "unit": "pack",
+        "closing_qty": "35",
+        "unit_cost": "4.25",
+        "inventory_value": "148.75"
+      },
+      {
+        "sku": "PK-2003",
+        "description": "Paper bags medium",
+        "unit": "ea",
+        "closing_qty": "2200",
+        "unit_cost": "0.06",
+        "inventory_value": "132.00"
+      },
+      {
+        "sku": "RM-1007",
+        "description": "Ground almonds",
+        "unit": "kg",
+        "closing_qty": "22.8",
+        "unit_cost": "11.30",
+        "inventory_value": "257.64"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Corrowan Logistics Inc.",
+    "currency": "USD",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "867,189",
+    "net_cash_investing": "-233,294",
+    "net_cash_financing": "-287,843",
+    "fx_effect": "-1,233",
+    "net_change_in_cash": "344,819",
+    "cash_beginning": "243,602",
+    "cash_end": "588,421"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "776,739",
+        "prior_amount": "629,158"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "177,774",
+        "prior_amount": "170,663"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-42,037",
+        "prior_amount": "-39,514"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "58,614",
+        "prior_amount": "57,441"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "31,504",
+        "prior_amount": "28,038"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-135,405",
+        "prior_amount": "-153,007"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-265,454",
+        "prior_amount": "-230,944"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "29,988",
+        "prior_amount": "33,286"
+      },
+      {
+        "description": "Interest received",
+        "amount": "2,172",
+        "prior_amount": "1,802"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "69,821",
+        "prior_amount": "56,555"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-250,876",
+        "prior_amount": "-210,735"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-86,353",
+        "prior_amount": "-76,854"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-20,435",
+        "prior_amount": "-16,552"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+REFUNDS REPORT
+Wexcombe Network Solutions Corp.
+Week ending,2026-10-25
+Currency,CAD
+
+Date,Receipt,Item,Reason,Refund
+2026-10-19,747-39659,Endpoint security licence 12m,Faulty,40.21
+2026-10-20,562-75114,Network cabling install,Changed mind,103.56
+2026-10-21,195-40616,Cat6 patch cable 2m,Damaged,57.86
+2026-10-24,460-53214,Managed switch 24-port,Changed mind,149.97
+2026-10-25,814-64432,Headset noise cancelling,Duplicate charge,213.82
+
+Total Refunds,565.42
+Number of Refunds,5

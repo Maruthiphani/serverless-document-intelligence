@@ -1,0 +1,68 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Hollinbrook Catering Supplies Ltd",
+    "report_date": "2026-09-08",
+    "report_number": "Z-4023",
+    "terminal_id": "T08",
+    "gross_sales": "3,523.46",
+    "discounts_total": "70.47",
+    "refunds_total": "7.49",
+    "net_sales": "3,445.50",
+    "tax_total": "689.10",
+    "total_collected": "4,134.60",
+    "currency": "GBP",
+    "transaction_count": "94"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Salads",
+        "quantity": "58",
+        "amount": "634.40"
+      },
+      {
+        "category": "Sandwiches",
+        "quantity": "202",
+        "amount": "802.65"
+      },
+      {
+        "category": "Snacks",
+        "quantity": "208",
+        "amount": "271.55"
+      },
+      {
+        "category": "Gift cards",
+        "quantity": "99",
+        "amount": "387.43"
+      },
+      {
+        "category": "Merchandise",
+        "quantity": "34",
+        "amount": "684.64"
+      },
+      {
+        "category": "Breakfast",
+        "quantity": "117",
+        "amount": "742.79"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "46",
+        "amount": "638.52"
+      },
+      {
+        "method": "Card",
+        "count": "20",
+        "amount": "3,339.42"
+      },
+      {
+        "method": "Contactless",
+        "count": "28",
+        "amount": "156.66"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Northwind Components Inc.",
+    "period_end": "2026-12-31",
+    "revenue": "184,650",
+    "cost_of_sales": "112,300",
+    "gross_profit": "72,350",
+    "total_operating_expenses": "49,150",
+    "operating_income": "23,200",
+    "other_income": "640",
+    "interest_expense": "(2,150)",
+    "income_before_tax": "21,690",
+    "income_tax": "4,770",
+    "net_income": "16,920"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product revenue",
+        "amount": "148,200",
+        "prior_amount": "139,750"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "36,450",
+        "prior_amount": "31,200"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Research and development",
+        "amount": "14,800",
+        "prior_amount": "13,900"
+      },
+      {
+        "description": "Selling, general and administrative",
+        "amount": "27,950",
+        "prior_amount": "26,300"
+      },
+      {
+        "description": "Depreciation and amortization",
+        "amount": "6,400",
+        "prior_amount": "6,050"
+      }
+    ]
+  }
+}

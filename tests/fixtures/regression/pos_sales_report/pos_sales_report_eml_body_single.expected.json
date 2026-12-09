@@ -1,0 +1,73 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Zephyrine Provisions Private Limited",
+    "report_date": "2026-11-09",
+    "report_number": "Z-4468",
+    "terminal_id": "T09",
+    "gross_sales": "4,58,015.19",
+    "discounts_total": "9,160.30",
+    "refunds_total": "2,185.42",
+    "net_sales": "4,46,669.47",
+    "tax_total": "80,400.50",
+    "total_collected": "5,27,069.97",
+    "currency": "INR",
+    "transaction_count": "175"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Breakfast",
+        "quantity": "125",
+        "amount": "85,749.31"
+      },
+      {
+        "category": "Salads",
+        "quantity": "76",
+        "amount": "16,664.36"
+      },
+      {
+        "category": "Hot drinks",
+        "quantity": "237",
+        "amount": "20,501.44"
+      },
+      {
+        "category": "Snacks",
+        "quantity": "72",
+        "amount": "87,687.75"
+      },
+      {
+        "category": "Cold drinks",
+        "quantity": "163",
+        "amount": "99,609.58"
+      },
+      {
+        "category": "Bakery",
+        "quantity": "112",
+        "amount": "42,182.53"
+      },
+      {
+        "category": "Gift cards",
+        "quantity": "100",
+        "amount": "1,05,620.22"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "116",
+        "amount": "15,986.06"
+      },
+      {
+        "method": "UPI",
+        "count": "30",
+        "amount": "4,77,447.09"
+      },
+      {
+        "method": "Card",
+        "count": "29",
+        "amount": "33,636.82"
+      }
+    ]
+  }
+}

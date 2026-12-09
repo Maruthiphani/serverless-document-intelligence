@@ -1,0 +1,796 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Coastline Credit Union",
+    "account_number": "****0932",
+    "period_start": "2026-10-01",
+    "period_end": "2026-11-28",
+    "opening_balance": "3,120.40",
+    "closing_balance": "19,511.31",
+    "currency": "USD"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-10-01",
+        "description": "Payroll Deposit 01",
+        "amount": "1,231.25",
+        "balance": "4,351.65"
+      },
+      {
+        "date": "2026-10-01",
+        "description": "Fuel Stop",
+        "amount": "-55.89",
+        "balance": "4,295.76"
+      },
+      {
+        "date": "2026-10-01",
+        "description": "Pharmacy Plus",
+        "amount": "-34.82",
+        "balance": "4,260.94"
+      },
+      {
+        "date": "2026-10-02",
+        "description": "Coffee Corner",
+        "amount": "-41.90",
+        "balance": "4,219.04"
+      },
+      {
+        "date": "2026-10-02",
+        "description": "Online Retail",
+        "amount": "-34.14",
+        "balance": "4,184.90"
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Transit Card",
+        "amount": "-137.26",
+        "balance": "4,047.64"
+      },
+      {
+        "date": "2026-10-03",
+        "description": "Grocery Mart",
+        "amount": "-21.35",
+        "balance": "4,026.29"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "Payroll Deposit 02",
+        "amount": "1,283.15",
+        "balance": "5,309.44"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "Pharmacy Plus",
+        "amount": "-80.52",
+        "balance": "5,228.92"
+      },
+      {
+        "date": "2026-10-04",
+        "description": "Coffee Corner",
+        "amount": "-93.90",
+        "balance": "5,135.02"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "Online Retail",
+        "amount": "-102.66",
+        "balance": "5,032.36"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "Transit Card",
+        "amount": "-41.46",
+        "balance": "4,990.90"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Grocery Mart",
+        "amount": "-26.33",
+        "balance": "4,964.57"
+      },
+      {
+        "date": "2026-10-06",
+        "description": "Fuel Stop",
+        "amount": "-93.57",
+        "balance": "4,871.00"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Payroll Deposit 03",
+        "amount": "1,556.17",
+        "balance": "6,427.17"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Coffee Corner",
+        "amount": "-2.89",
+        "balance": "6,424.28"
+      },
+      {
+        "date": "2026-10-07",
+        "description": "Online Retail",
+        "amount": "-48.36",
+        "balance": "6,375.92"
+      },
+      {
+        "date": "2026-10-08",
+        "description": "Transit Card",
+        "amount": "-7.14",
+        "balance": "6,368.78"
+      },
+      {
+        "date": "2026-10-08",
+        "description": "Grocery Mart",
+        "amount": "-139.37",
+        "balance": "6,229.41"
+      },
+      {
+        "date": "2026-10-09",
+        "description": "Fuel Stop",
+        "amount": "-83.95",
+        "balance": "6,145.46"
+      },
+      {
+        "date": "2026-10-09",
+        "description": "Pharmacy Plus",
+        "amount": "-30.79",
+        "balance": "6,114.67"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Payroll Deposit 04",
+        "amount": "1,150.64",
+        "balance": "7,265.31"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Online Retail",
+        "amount": "-85.61",
+        "balance": "7,179.70"
+      },
+      {
+        "date": "2026-10-10",
+        "description": "Transit Card",
+        "amount": "-139.42",
+        "balance": "7,040.28"
+      },
+      {
+        "date": "2026-10-11",
+        "description": "Grocery Mart",
+        "amount": "-66.16",
+        "balance": "6,974.12"
+      },
+      {
+        "date": "2026-10-11",
+        "description": "Fuel Stop",
+        "amount": "-32.46",
+        "balance": "6,941.66"
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Pharmacy Plus",
+        "amount": "-56.81",
+        "balance": "6,884.85"
+      },
+      {
+        "date": "2026-10-12",
+        "description": "Coffee Corner",
+        "amount": "-55.17",
+        "balance": "6,829.68"
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Payroll Deposit 05",
+        "amount": "1,053.75",
+        "balance": "7,883.43"
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Transit Card",
+        "amount": "-16.78",
+        "balance": "7,866.65"
+      },
+      {
+        "date": "2026-10-13",
+        "description": "Grocery Mart",
+        "amount": "-92.77",
+        "balance": "7,773.88"
+      },
+      {
+        "date": "2026-10-14",
+        "description": "Fuel Stop",
+        "amount": "-130.08",
+        "balance": "7,643.80"
+      },
+      {
+        "date": "2026-10-14",
+        "description": "Pharmacy Plus",
+        "amount": "-45.15",
+        "balance": "7,598.65"
+      },
+      {
+        "date": "2026-10-15",
+        "description": "Coffee Corner",
+        "amount": "-89.98",
+        "balance": "7,508.67"
+      },
+      {
+        "date": "2026-10-15",
+        "description": "Online Retail",
+        "amount": "-79.44",
+        "balance": "7,429.23"
+      },
+      {
+        "date": "2026-10-16",
+        "description": "Payroll Deposit 06",
+        "amount": "1,168.66",
+        "balance": "8,597.89"
+      },
+      {
+        "date": "2026-10-16",
+        "description": "Grocery Mart",
+        "amount": "-39.46",
+        "balance": "8,558.43"
+      },
+      {
+        "date": "2026-10-16",
+        "description": "Fuel Stop",
+        "amount": "-33.90",
+        "balance": "8,524.53"
+      },
+      {
+        "date": "2026-10-17",
+        "description": "Pharmacy Plus",
+        "amount": "-14.27",
+        "balance": "8,510.26"
+      },
+      {
+        "date": "2026-10-17",
+        "description": "Coffee Corner",
+        "amount": "-15.76",
+        "balance": "8,494.50"
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Online Retail",
+        "amount": "-35.28",
+        "balance": "8,459.22"
+      },
+      {
+        "date": "2026-10-18",
+        "description": "Transit Card",
+        "amount": "-116.73",
+        "balance": "8,342.49"
+      },
+      {
+        "date": "2026-10-19",
+        "description": "Payroll Deposit 07",
+        "amount": "1,473.62",
+        "balance": "9,816.11"
+      },
+      {
+        "date": "2026-10-19",
+        "description": "Fuel Stop",
+        "amount": "-100.03",
+        "balance": "9,716.08"
+      },
+      {
+        "date": "2026-10-19",
+        "description": "Pharmacy Plus",
+        "amount": "-117.88",
+        "balance": "9,598.20"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "Coffee Corner",
+        "amount": "-90.76",
+        "balance": "9,507.44"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "Online Retail",
+        "amount": "-15.00",
+        "balance": "9,492.44"
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Transit Card",
+        "amount": "-18.85",
+        "balance": "9,473.59"
+      },
+      {
+        "date": "2026-10-21",
+        "description": "Grocery Mart",
+        "amount": "-133.80",
+        "balance": "9,339.79"
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Payroll Deposit 08",
+        "amount": "1,177.92",
+        "balance": "10,517.71"
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Pharmacy Plus",
+        "amount": "-124.25",
+        "balance": "10,393.46"
+      },
+      {
+        "date": "2026-10-22",
+        "description": "Coffee Corner",
+        "amount": "-56.38",
+        "balance": "10,337.08"
+      },
+      {
+        "date": "2026-10-23",
+        "description": "Online Retail",
+        "amount": "-16.87",
+        "balance": "10,320.21"
+      },
+      {
+        "date": "2026-10-23",
+        "description": "Transit Card",
+        "amount": "-18.05",
+        "balance": "10,302.16"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "Grocery Mart",
+        "amount": "-97.01",
+        "balance": "10,205.15"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "Fuel Stop",
+        "amount": "-78.06",
+        "balance": "10,127.09"
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Payroll Deposit 09",
+        "amount": "1,003.98",
+        "balance": "11,131.07"
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Coffee Corner",
+        "amount": "-130.55",
+        "balance": "11,000.52"
+      },
+      {
+        "date": "2026-10-25",
+        "description": "Online Retail",
+        "amount": "-130.98",
+        "balance": "10,869.54"
+      },
+      {
+        "date": "2026-10-26",
+        "description": "Transit Card",
+        "amount": "-90.64",
+        "balance": "10,778.90"
+      },
+      {
+        "date": "2026-10-26",
+        "description": "Grocery Mart",
+        "amount": "-19.94",
+        "balance": "10,758.96"
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Fuel Stop",
+        "amount": "-47.05",
+        "balance": "10,711.91"
+      },
+      {
+        "date": "2026-10-27",
+        "description": "Pharmacy Plus",
+        "amount": "-75.36",
+        "balance": "10,636.55"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "Payroll Deposit 10",
+        "amount": "1,059.22",
+        "balance": "11,695.77"
+      },
+      {
+        "date": "2026-10-28",
+        "description": "Online Retail",
+        "amount": "-60.07",
+        "balance": "11,635.70"
+      },
+      {
+        "date": "2026-11-01",
+        "description": "Transit Card",
+        "amount": "-89.28",
+        "balance": "11,546.42"
+      },
+      {
+        "date": "2026-11-01",
+        "description": "Grocery Mart",
+        "amount": "-11.73",
+        "balance": "11,534.69"
+      },
+      {
+        "date": "2026-11-01",
+        "description": "Fuel Stop",
+        "amount": "-138.19",
+        "balance": "11,396.50"
+      },
+      {
+        "date": "2026-11-02",
+        "description": "Pharmacy Plus",
+        "amount": "-128.94",
+        "balance": "11,267.56"
+      },
+      {
+        "date": "2026-11-02",
+        "description": "Coffee Corner",
+        "amount": "-68.70",
+        "balance": "11,198.86"
+      },
+      {
+        "date": "2026-11-03",
+        "description": "Payroll Deposit 11",
+        "amount": "1,595.95",
+        "balance": "12,794.81"
+      },
+      {
+        "date": "2026-11-03",
+        "description": "Transit Card",
+        "amount": "-43.10",
+        "balance": "12,751.71"
+      },
+      {
+        "date": "2026-11-04",
+        "description": "Grocery Mart",
+        "amount": "-38.40",
+        "balance": "12,713.31"
+      },
+      {
+        "date": "2026-11-04",
+        "description": "Fuel Stop",
+        "amount": "-96.32",
+        "balance": "12,616.99"
+      },
+      {
+        "date": "2026-11-04",
+        "description": "Pharmacy Plus",
+        "amount": "-79.87",
+        "balance": "12,537.12"
+      },
+      {
+        "date": "2026-11-05",
+        "description": "Coffee Corner",
+        "amount": "-68.46",
+        "balance": "12,468.66"
+      },
+      {
+        "date": "2026-11-05",
+        "description": "Online Retail",
+        "amount": "-123.43",
+        "balance": "12,345.23"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Payroll Deposit 12",
+        "amount": "1,081.32",
+        "balance": "13,426.55"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Grocery Mart",
+        "amount": "-128.41",
+        "balance": "13,298.14"
+      },
+      {
+        "date": "2026-11-07",
+        "description": "Fuel Stop",
+        "amount": "-134.20",
+        "balance": "13,163.94"
+      },
+      {
+        "date": "2026-11-07",
+        "description": "Pharmacy Plus",
+        "amount": "-65.46",
+        "balance": "13,098.48"
+      },
+      {
+        "date": "2026-11-07",
+        "description": "Coffee Corner",
+        "amount": "-4.59",
+        "balance": "13,093.89"
+      },
+      {
+        "date": "2026-11-08",
+        "description": "Online Retail",
+        "amount": "-8.25",
+        "balance": "13,085.64"
+      },
+      {
+        "date": "2026-11-08",
+        "description": "Transit Card",
+        "amount": "-11.05",
+        "balance": "13,074.59"
+      },
+      {
+        "date": "2026-11-09",
+        "description": "Payroll Deposit 13",
+        "amount": "1,549.87",
+        "balance": "14,624.46"
+      },
+      {
+        "date": "2026-11-09",
+        "description": "Fuel Stop",
+        "amount": "-106.12",
+        "balance": "14,518.34"
+      },
+      {
+        "date": "2026-11-10",
+        "description": "Pharmacy Plus",
+        "amount": "-8.96",
+        "balance": "14,509.38"
+      },
+      {
+        "date": "2026-11-10",
+        "description": "Coffee Corner",
+        "amount": "-124.69",
+        "balance": "14,384.69"
+      },
+      {
+        "date": "2026-11-10",
+        "description": "Online Retail",
+        "amount": "-61.16",
+        "balance": "14,323.53"
+      },
+      {
+        "date": "2026-11-11",
+        "description": "Transit Card",
+        "amount": "-127.04",
+        "balance": "14,196.49"
+      },
+      {
+        "date": "2026-11-11",
+        "description": "Grocery Mart",
+        "amount": "-73.41",
+        "balance": "14,123.08"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Payroll Deposit 14",
+        "amount": "1,054.53",
+        "balance": "15,177.61"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Pharmacy Plus",
+        "amount": "-44.44",
+        "balance": "15,133.17"
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Coffee Corner",
+        "amount": "-85.07",
+        "balance": "15,048.10"
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Online Retail",
+        "amount": "-94.71",
+        "balance": "14,953.39"
+      },
+      {
+        "date": "2026-11-13",
+        "description": "Transit Card",
+        "amount": "-115.26",
+        "balance": "14,838.13"
+      },
+      {
+        "date": "2026-11-14",
+        "description": "Grocery Mart",
+        "amount": "-82.59",
+        "balance": "14,755.54"
+      },
+      {
+        "date": "2026-11-14",
+        "description": "Fuel Stop",
+        "amount": "-11.66",
+        "balance": "14,743.88"
+      },
+      {
+        "date": "2026-11-15",
+        "description": "Payroll Deposit 15",
+        "amount": "1,518.02",
+        "balance": "16,261.90"
+      },
+      {
+        "date": "2026-11-15",
+        "description": "Coffee Corner",
+        "amount": "-137.27",
+        "balance": "16,124.63"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Online Retail",
+        "amount": "-115.86",
+        "balance": "16,008.77"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Transit Card",
+        "amount": "-109.73",
+        "balance": "15,899.04"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Grocery Mart",
+        "amount": "-18.09",
+        "balance": "15,880.95"
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Fuel Stop",
+        "amount": "-26.65",
+        "balance": "15,854.30"
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Pharmacy Plus",
+        "amount": "-51.36",
+        "balance": "15,802.94"
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Payroll Deposit 16",
+        "amount": "1,596.22",
+        "balance": "17,399.16"
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Online Retail",
+        "amount": "-17.54",
+        "balance": "17,381.62"
+      },
+      {
+        "date": "2026-11-19",
+        "description": "Transit Card",
+        "amount": "-5.31",
+        "balance": "17,376.31"
+      },
+      {
+        "date": "2026-11-19",
+        "description": "Grocery Mart",
+        "amount": "-82.04",
+        "balance": "17,294.27"
+      },
+      {
+        "date": "2026-11-19",
+        "description": "Fuel Stop",
+        "amount": "-60.32",
+        "balance": "17,233.95"
+      },
+      {
+        "date": "2026-11-20",
+        "description": "Pharmacy Plus",
+        "amount": "-136.07",
+        "balance": "17,097.88"
+      },
+      {
+        "date": "2026-11-20",
+        "description": "Coffee Corner",
+        "amount": "-125.50",
+        "balance": "16,972.38"
+      },
+      {
+        "date": "2026-11-21",
+        "description": "Payroll Deposit 17",
+        "amount": "1,444.57",
+        "balance": "18,416.95"
+      },
+      {
+        "date": "2026-11-21",
+        "description": "Transit Card",
+        "amount": "-96.80",
+        "balance": "18,320.15"
+      },
+      {
+        "date": "2026-11-22",
+        "description": "Grocery Mart",
+        "amount": "-2.61",
+        "balance": "18,317.54"
+      },
+      {
+        "date": "2026-11-22",
+        "description": "Fuel Stop",
+        "amount": "-12.69",
+        "balance": "18,304.85"
+      },
+      {
+        "date": "2026-11-22",
+        "description": "Pharmacy Plus",
+        "amount": "-132.60",
+        "balance": "18,172.25"
+      },
+      {
+        "date": "2026-11-23",
+        "description": "Coffee Corner",
+        "amount": "-81.37",
+        "balance": "18,090.88"
+      },
+      {
+        "date": "2026-11-23",
+        "description": "Online Retail",
+        "amount": "-26.49",
+        "balance": "18,064.39"
+      },
+      {
+        "date": "2026-11-24",
+        "description": "Payroll Deposit 18",
+        "amount": "935.03",
+        "balance": "18,999.42"
+      },
+      {
+        "date": "2026-11-24",
+        "description": "Grocery Mart",
+        "amount": "-117.35",
+        "balance": "18,882.07"
+      },
+      {
+        "date": "2026-11-25",
+        "description": "Fuel Stop",
+        "amount": "-3.84",
+        "balance": "18,878.23"
+      },
+      {
+        "date": "2026-11-25",
+        "description": "Pharmacy Plus",
+        "amount": "-41.80",
+        "balance": "18,836.43"
+      },
+      {
+        "date": "2026-11-25",
+        "description": "Coffee Corner",
+        "amount": "-16.94",
+        "balance": "18,819.49"
+      },
+      {
+        "date": "2026-11-26",
+        "description": "Online Retail",
+        "amount": "-111.70",
+        "balance": "18,707.79"
+      },
+      {
+        "date": "2026-11-26",
+        "description": "Transit Card",
+        "amount": "-78.89",
+        "balance": "18,628.90"
+      },
+      {
+        "date": "2026-11-27",
+        "description": "Payroll Deposit 19",
+        "amount": "1,048.70",
+        "balance": "19,677.60"
+      },
+      {
+        "date": "2026-11-27",
+        "description": "Fuel Stop",
+        "amount": "-66.43",
+        "balance": "19,611.17"
+      },
+      {
+        "date": "2026-11-28",
+        "description": "Pharmacy Plus",
+        "amount": "-80.47",
+        "balance": "19,530.70"
+      },
+      {
+        "date": "2026-11-28",
+        "description": "Coffee Corner",
+        "amount": "-19.39",
+        "balance": "19,511.31"
+      }
+    ]
+  }
+}

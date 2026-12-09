@@ -1,0 +1,66 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Larchmont Print & Pack Corp.",
+    "merchant_address": "564 Mercer Road, Ottawa, ON K1P 5G4",
+    "receipt_number": "04-85835",
+    "transaction_date": "2026-08-30",
+    "currency": "CAD",
+    "subtotal": "2,017.33",
+    "tax_amount": "262.25",
+    "total_amount": "2,279.58",
+    "payment_method": "Cash",
+    "amount_tendered": "2,287.90",
+    "change_due": "8.32"
+  },
+  "line_items": [
+    {
+      "description": "Lever arch files",
+      "quantity": "18",
+      "unit_price": "14.38",
+      "amount": "258.84"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "13",
+      "unit_price": "13.88",
+      "amount": "180.44"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "2",
+      "unit_price": "23.62",
+      "amount": "47.24"
+    },
+    {
+      "description": "Monitor riser",
+      "quantity": "9",
+      "unit_price": "30.32",
+      "amount": "272.88"
+    },
+    {
+      "description": "Desk organiser mesh",
+      "quantity": "21",
+      "unit_price": "14.65",
+      "amount": "307.65"
+    },
+    {
+      "description": "Sticky notes 76x76 12pk",
+      "quantity": "1",
+      "unit_price": "9.21",
+      "amount": "9.21"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "19",
+      "unit_price": "40.77",
+      "amount": "774.63"
+    },
+    {
+      "description": "Envelopes C4 250",
+      "quantity": "4",
+      "unit_price": "41.61",
+      "amount": "166.44"
+    }
+  ]
+}

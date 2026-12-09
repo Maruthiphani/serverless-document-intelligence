@@ -1,0 +1,100 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Evergreen Card Services",
+    "cardholder_name": "Priya Raman",
+    "card_number": "XXXX XXXX XXXX 4821",
+    "statement_date": "2026-11-28",
+    "payment_due_date": "2026-12-23",
+    "previous_balance": "1,245.60",
+    "payments_credits": "-1,042.19",
+    "purchases_total": "719.36",
+    "fees_total": "95.00",
+    "interest_total": "18.42",
+    "new_balance": "1,036.19",
+    "minimum_payment": "35.00",
+    "credit_limit": "5,000.00",
+    "available_credit": "3,963.81"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-10-30",
+        "posting_date": "2026-10-31",
+        "description": "Whole Harvest Market",
+        "reference": "7420118",
+        "amount": "86.42"
+      },
+      {
+        "date": "2026-11-02",
+        "posting_date": "2026-11-03",
+        "description": "Payment - Thank You",
+        "reference": "PMT55810",
+        "amount": "-1,000.00"
+      },
+      {
+        "date": "2026-11-04",
+        "posting_date": "2026-11-05",
+        "description": "Pinecrest Hardware",
+        "reference": "7420377",
+        "amount": "142.19"
+      },
+      {
+        "date": "2026-11-07",
+        "posting_date": "2026-11-08",
+        "description": "Skyline Airways",
+        "reference": "7420502",
+        "amount": "318.60"
+      },
+      {
+        "date": "2026-11-10",
+        "posting_date": "2026-11-11",
+        "description": "Bayside Pharmacy",
+        "reference": "7420688",
+        "amount": "23.75"
+      },
+      {
+        "date": "2026-11-14",
+        "posting_date": "2026-11-15",
+        "description": "Return - Pinecrest Hardware",
+        "reference": "7420911",
+        "amount": "-42.19"
+      },
+      {
+        "date": "2026-11-17",
+        "posting_date": "2026-11-18",
+        "description": "Lumen Streaming",
+        "reference": "7421044",
+        "amount": "15.99"
+      },
+      {
+        "date": "2026-11-20",
+        "posting_date": "2026-11-21",
+        "description": "Harbor Grill",
+        "reference": "7421230",
+        "amount": "74.30"
+      },
+      {
+        "date": "2026-11-24",
+        "posting_date": "2026-11-25",
+        "description": "Metro Fuel 22",
+        "reference": "7421397",
+        "amount": "58.11"
+      },
+      {
+        "date": "2026-11-26",
+        "posting_date": "2026-11-26",
+        "description": "Annual Fee",
+        "reference": "FEE00112",
+        "amount": "95.00"
+      },
+      {
+        "date": "2026-11-28",
+        "posting_date": "2026-11-28",
+        "description": "Interest Charge on Purchases",
+        "reference": "INT00281",
+        "amount": "18.42"
+      }
+    ]
+  }
+}

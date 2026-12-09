@@ -1,0 +1,47 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "FRESHWAY MARKET",
+    "transaction_date": "2026-11-18",
+    "receipt_number": "0217-03-58841",
+    "subtotal": "23.84",
+    "discount_amount": "-1.50",
+    "tax_amount": "1.79",
+    "total_amount": "24.13",
+    "amount_tendered": "30.00",
+    "change_due": "5.87",
+    "payment_method": "CASH"
+  },
+  "line_items": [
+    {
+      "description": "WHOLE MILK 1GAL",
+      "quantity": "1",
+      "unit_price": "4.29",
+      "amount": "4.29"
+    },
+    {
+      "description": "SOURDOUGH LOAF",
+      "quantity": "1",
+      "unit_price": "5.49",
+      "amount": "5.49"
+    },
+    {
+      "description": "EGGS LARGE 12CT",
+      "quantity": "2",
+      "unit_price": "3.79",
+      "amount": "7.58"
+    },
+    {
+      "description": "BANANAS",
+      "quantity": "2",
+      "unit_price": "1.49",
+      "amount": "2.98"
+    },
+    {
+      "description": "GROUND COFFEE",
+      "quantity": "1",
+      "unit_price": "3.50",
+      "amount": "3.50"
+    }
+  ]
+}

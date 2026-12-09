@@ -1,0 +1,29 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Greenfield Foods Pvt Ltd",
+    "debit_note_number": "DN/26-27/037",
+    "debit_note_date": "2026-12-05",
+    "recipient_name": "Sunrise Packaging Co.",
+    "original_invoice_number": "SP-7731",
+    "reason": "Short supply and price difference",
+    "subtotal": "1070.00",
+    "tax_amount": "192.60",
+    "total_amount": "1262.60",
+    "currency": "INR"
+  },
+  "line_items": [
+    {
+      "description": "Corrugated boxes - short supply",
+      "quantity": "200",
+      "unit_price": "4.75",
+      "amount": "950.00"
+    },
+    {
+      "description": "Price difference on stretch film",
+      "quantity": "1",
+      "unit_price": "120.00",
+      "amount": "120.00"
+    }
+  ]
+}

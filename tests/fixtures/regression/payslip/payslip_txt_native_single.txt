@@ -1,0 +1,53 @@
+PAYSLIP
+Fernhollow Holdings Limited
+PPSN: 4467053T
+IBAN: IE64 BOFI 9034 8877 3647 73
+
+Employee                  Colm Quaresma
+Employee No               32055
+Department                Finance
+Job Title                 Technician
+Pay Period Start          1 August 2026
+Pay Period End            31 August 2026
+Pay Date                  5 September 2026
+Pay Frequency             Monthly
+Currency                  EUR
+
+Earnings
+| Description | Hours | Rate | Current | YTD |
+|---|---|---|---|---|
+| Basic Salary |  |  | 3,271.40 | 22,899.80 |
+| Overtime | 7 | 32.99 | 230.93 | 1,654.94 |
+
+Taxes
+| Description | Current | YTD |
+|---|---|---|
+| PAYE | 700.47 | 4,903.29 |
+| USC | 105.07 | 735.49 |
+| PRSI | 143.60 | 1,005.20 |
+
+Deductions
+| Description | Current | YTD |
+|---|---|---|
+| Pension | 175.12 | 1,225.84 |
+
+Employer Contributions
+| Description | Current | YTD |
+|---|---|---|
+| Employer PRSI | 387.01 | 2,709.07 |
+
+Summary
+Gross Pay                 3,502.33
+Total Deductions          1,124.26
+Net Pay                   2,378.07
+Employer Contributions    387.01
+YTD Gross                 24,554.74
+YTD Taxes                 6,643.98
+YTD Deductions            1,225.84
+YTD Net                   16,684.92
+YTD Employer Contributions  2,709.07
+
+Payment
+Payment Method            SEPA
+Bank                      Thornbury Bank
+Account                   ****4589

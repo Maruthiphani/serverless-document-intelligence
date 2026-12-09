@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Vantor Logistics Ltd",
+    "currency": "GBP",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "509,183",
+    "net_cash_investing": "-284,597",
+    "net_cash_financing": "-175,607",
+    "fx_effect": "681",
+    "net_change_in_cash": "49,660",
+    "cash_beginning": "356,520",
+    "cash_end": "406,180"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "462,477",
+        "prior_amount": "527,223"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "53,863",
+        "prior_amount": "53,863"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-23,588",
+        "prior_amount": "-25,475"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "34,684",
+        "prior_amount": "29,828"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "50,724",
+        "prior_amount": "56,810"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-68,977",
+        "prior_amount": "-60,699"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-299,628",
+        "prior_amount": "-251,687"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "12,682",
+        "prior_amount": "13,569"
+      },
+      {
+        "description": "Interest received",
+        "amount": "2,349",
+        "prior_amount": "2,795"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "54,324",
+        "prior_amount": "52,694"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-144,257",
+        "prior_amount": "-118,290"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-42,607",
+        "prior_amount": "-41,328"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-43,067",
+        "prior_amount": "-40,052"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Emberline Office Supplies Ltd",
+    "merchant_address": "833 Ropewalk Street, Galway H91 E2K7",
+    "receipt_number": "06-40252",
+    "transaction_date": "2026-02-12",
+    "currency": "EUR",
+    "subtotal": "2,661.02",
+    "discount_amount": "133.05",
+    "tax_amount": "581.43",
+    "total_amount": "3,109.40",
+    "payment_method": "Cash",
+    "amount_tendered": "3,109.60",
+    "change_due": "0.20"
+  },
+  "line_items": [
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "3",
+      "unit_price": "7.14",
+      "amount": "21.42"
+    },
+    {
+      "description": "Whiteboard markers 4pk",
+      "quantity": "4",
+      "unit_price": "4.90",
+      "amount": "19.60"
+    },
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "15",
+      "unit_price": "20.84",
+      "amount": "312.60"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "5",
+      "unit_price": "47.50",
+      "amount": "237.50"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "23",
+      "unit_price": "13.61",
+      "amount": "313.03"
+    },
+    {
+      "description": "Monitor riser",
+      "quantity": "18",
+      "unit_price": "39.08",
+      "amount": "703.44"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "23",
+      "unit_price": "34.74",
+      "amount": "799.02"
+    },
+    {
+      "description": "Desk organiser mesh",
+      "quantity": "19",
+      "unit_price": "13.39",
+      "amount": "254.41"
+    }
+  ]
+}

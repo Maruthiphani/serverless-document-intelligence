@@ -1,0 +1,111 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Glenmara Bank",
+    "account_holder": "Bruno Marchetti",
+    "account_number": "****2891",
+    "statement_date": "2026-02-01",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "currency": "CAD",
+    "opening_balance": "8,795.98",
+    "total_credits": "4,331.99",
+    "total_debits": "3,055.96",
+    "closing_balance": "10,072.01"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-01-02",
+        "description": "Interac purchase Vantor",
+        "reference": "981877",
+        "debit": "225.93",
+        "balance": "8,570.05"
+      },
+      {
+        "date": "2026-01-02",
+        "description": "Interac e-Transfer Jessamine",
+        "reference": "464875",
+        "debit": "462.82",
+        "balance": "8,107.23"
+      },
+      {
+        "date": "2026-01-06",
+        "description": "ABM withdrawal Silverbirch",
+        "reference": "508830",
+        "debit": "279.87",
+        "balance": "7,827.36"
+      },
+      {
+        "date": "2026-01-08",
+        "description": "Bill payment Larchmont",
+        "reference": "875621",
+        "debit": "38.41",
+        "balance": "7,788.95"
+      },
+      {
+        "date": "2026-01-10",
+        "description": "Interac purchase Zephyrine",
+        "reference": "874089",
+        "debit": "95.79",
+        "balance": "7,693.16"
+      },
+      {
+        "date": "2026-01-14",
+        "description": "Interac purchase Duskvale",
+        "reference": "448569",
+        "credit": "398.59",
+        "balance": "8,091.75"
+      },
+      {
+        "date": "2026-01-16",
+        "description": "Salary Saltmarsh",
+        "reference": "780279",
+        "credit": "3,933.40",
+        "balance": "12,025.15"
+      },
+      {
+        "date": "2026-01-17",
+        "description": "Interac purchase Duskvale",
+        "reference": "837357",
+        "debit": "59.45",
+        "balance": "11,965.70"
+      },
+      {
+        "date": "2026-01-18",
+        "description": "Bill payment Yarrowby",
+        "reference": "437618",
+        "debit": "464.98",
+        "balance": "11,500.72"
+      },
+      {
+        "date": "2026-01-20",
+        "description": "Interac purchase Fernhollow",
+        "reference": "604515",
+        "debit": "409.14",
+        "balance": "11,091.58"
+      },
+      {
+        "date": "2026-01-27",
+        "description": "Pre-authorized debit Silverbirch",
+        "reference": "984834",
+        "debit": "230.77",
+        "balance": "10,860.81"
+      },
+      {
+        "date": "2026-01-29",
+        "description": "Pre-authorized debit Larchmont",
+        "reference": "336004",
+        "debit": "415.54",
+        "balance": "10,445.27"
+      },
+      {
+        "date": "2026-01-30",
+        "description": "Interac e-Transfer Wolfridge",
+        "reference": "139768",
+        "debit": "373.26",
+        "balance": "10,072.01"
+      }
+    ]
+  }
+}

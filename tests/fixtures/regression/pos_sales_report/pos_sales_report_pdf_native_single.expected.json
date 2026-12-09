@@ -1,0 +1,68 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Wolfridge Catering Supplies Corp.",
+    "report_date": "2026-11-21",
+    "report_number": "Z-6277",
+    "terminal_id": "T04",
+    "gross_sales": "3,198.05",
+    "discounts_total": "63.96",
+    "refunds_total": "45.64",
+    "net_sales": "3,088.45",
+    "tax_total": "254.80",
+    "total_collected": "3,343.25",
+    "currency": "USD",
+    "transaction_count": "387"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Bakery",
+        "quantity": "124",
+        "amount": "455.36"
+      },
+      {
+        "category": "Gift cards",
+        "quantity": "227",
+        "amount": "428.74"
+      },
+      {
+        "category": "Sandwiches",
+        "quantity": "76",
+        "amount": "883.79"
+      },
+      {
+        "category": "Breakfast",
+        "quantity": "51",
+        "amount": "471.19"
+      },
+      {
+        "category": "Desserts",
+        "quantity": "125",
+        "amount": "870.20"
+      },
+      {
+        "category": "Merchandise",
+        "quantity": "110",
+        "amount": "88.77"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "119",
+        "amount": "1,086.51"
+      },
+      {
+        "method": "Card",
+        "count": "145",
+        "amount": "1,461.53"
+      },
+      {
+        "method": "Apple Pay",
+        "count": "123",
+        "amount": "795.21"
+      }
+    ]
+  }
+}

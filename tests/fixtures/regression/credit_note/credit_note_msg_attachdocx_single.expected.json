@@ -1,0 +1,29 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Upland Fine Foods LLC",
+    "credit_note_number": "CN-2026-806",
+    "credit_note_date": "2026-06-14",
+    "original_invoice_number": "INV-2026-4281",
+    "customer_name": "Marrowgate Holdings Inc.",
+    "reason": "Pricing error on original invoice",
+    "currency": "USD",
+    "subtotal": "96.85",
+    "tax_amount": "7.99",
+    "total_amount": "104.84"
+  },
+  "line_items": [
+    {
+      "description": "Plain flour 16kg",
+      "quantity": "6",
+      "unit_price": "14.45",
+      "amount": "86.70"
+    },
+    {
+      "description": "Oat milk 1L",
+      "quantity": "5",
+      "unit_price": "2.03",
+      "amount": "10.15"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Lakeview Home & Garden",
+    "report_date": "2026-12-01",
+    "total_refunds": "186.45",
+    "refund_count": "5"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-12-01",
+        "receipt_number": "R-48810",
+        "item": "Wool Scarf",
+        "reason": "Damaged",
+        "amount": "24.99"
+      },
+      {
+        "date": "2026-12-01",
+        "receipt_number": "R-48802",
+        "item": "Desk Lamp",
+        "reason": "Wrong item",
+        "amount": "39.00"
+      },
+      {
+        "date": "2026-12-02",
+        "receipt_number": "R-48931",
+        "item": "Phone Case",
+        "reason": "Changed mind",
+        "amount": "14.50"
+      },
+      {
+        "date": "2026-12-03",
+        "receipt_number": "R-49007",
+        "item": "Hiking Boots",
+        "reason": "Wrong size",
+        "amount": "89.96"
+      },
+      {
+        "date": "2026-12-04",
+        "receipt_number": "R-49120",
+        "item": "Water Bottle",
+        "reason": "Defective",
+        "amount": "18.00"
+      }
+    ]
+  }
+}

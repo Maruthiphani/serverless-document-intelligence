@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Wolfridge Holdings Private Limited",
+    "currency": "INR",
+    "period_end": "2026-03-31",
+    "net_cash_operating": "7,40,79,243",
+    "net_cash_investing": "-2,84,97,552",
+    "net_cash_financing": "-1,78,05,990",
+    "fx_effect": "-1,40,768",
+    "net_change_in_cash": "2,76,34,933",
+    "cash_beginning": "3,83,23,258",
+    "cash_end": "6,59,58,191"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "6,58,79,009",
+        "prior_amount": "6,58,79,009"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "1,23,47,163",
+        "prior_amount": "1,23,47,163"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-55,07,548",
+        "prior_amount": "-52,87,246"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "28,63,251",
+        "prior_amount": "26,34,190"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "43,34,924",
+        "prior_amount": "43,78,273"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-58,37,556",
+        "prior_amount": "-53,12,175"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-3,04,95,445",
+        "prior_amount": "-2,89,70,672"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "18,09,981",
+        "prior_amount": "18,09,981"
+      },
+      {
+        "description": "Interest received",
+        "amount": "1,87,912",
+        "prior_amount": "2,10,461"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "64,13,659",
+        "prior_amount": "67,34,341"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-1,73,05,998",
+        "prior_amount": "-1,95,55,777"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-32,65,718",
+        "prior_amount": "-31,02,432"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-36,47,933",
+        "prior_amount": "-41,95,122"
+      }
+    ]
+  }
+}

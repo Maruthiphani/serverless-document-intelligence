@@ -1,0 +1,456 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Odette Varga",
+    "company_name": "Glenmara Dental Clinic Pty Ltd",
+    "employee_id": "E98627",
+    "report_number": "EXP-4301",
+    "report_date": "2026-11-03",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "department": "Sales",
+    "approver": "Jonah Achterberg",
+    "purpose": "Project delivery",
+    "currency": "AUD",
+    "subtotal": "6,020.80",
+    "tax_total": "384.04",
+    "total_expenses": "6,404.84",
+    "non_reimbursable_total": "1,227.34",
+    "advance_amount": "0.00",
+    "amount_due": "5,177.50"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-10-02",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "90.72",
+        "tax": "9.07",
+        "total": "99.79",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-02",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "49.51",
+        "tax": "0.00",
+        "total": "49.51",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-02",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "30.02",
+        "tax": "3.00",
+        "total": "33.02",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-03",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "48.66",
+        "tax": "0.00",
+        "total": "48.66",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-03",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "111.14",
+        "tax": "11.11",
+        "total": "122.25",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-04",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "22.44",
+        "tax": "2.24",
+        "total": "24.68",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-04",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "44.42",
+        "tax": "4.44",
+        "total": "48.86",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-06",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "43.64",
+        "tax": "4.36",
+        "total": "48.00",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-08",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "18.02",
+        "tax": "1.80",
+        "total": "19.82",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-08",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "310.65",
+        "tax": "0.00",
+        "total": "310.65",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-09",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "26.05",
+        "tax": "0.00",
+        "total": "26.05",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-09",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "21.13",
+        "tax": "2.11",
+        "total": "23.24",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-10",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "105.84",
+        "tax": "10.58",
+        "total": "116.42",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-12",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "29.10",
+        "tax": "2.91",
+        "total": "32.01",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-12",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "30.36",
+        "tax": "3.04",
+        "total": "33.40",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-12",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "36.24",
+        "tax": "0.00",
+        "total": "36.24",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-12",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "43.71",
+        "tax": "0.00",
+        "total": "43.71",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-13",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "113.61",
+        "tax": "11.36",
+        "total": "124.97",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-13",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "74.03",
+        "tax": "7.40",
+        "total": "81.43",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-15",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "362.49",
+        "tax": "36.25",
+        "total": "398.74",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-15",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "63.30",
+        "tax": "6.33",
+        "total": "69.63",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-16",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "84.77",
+        "tax": "8.48",
+        "total": "93.25",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-16",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "241.79",
+        "tax": "24.18",
+        "total": "265.97",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-17",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "118.09",
+        "tax": "11.81",
+        "total": "129.90",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-17",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "401.76",
+        "tax": "40.18",
+        "total": "441.94",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-18",
+        "category": "Taxi",
+        "description": "Airport transfer",
+        "amount": "65.66",
+        "tax": "6.57",
+        "total": "72.23",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-19",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "105.75",
+        "tax": "10.58",
+        "total": "116.33",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-19",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "49.06",
+        "tax": "4.91",
+        "total": "53.97",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-20",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "562.27",
+        "tax": "0.00",
+        "total": "562.27",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-22",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "452.82",
+        "tax": "45.28",
+        "total": "498.10",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-23",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "290.29",
+        "tax": "0.00",
+        "total": "290.29",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-24",
+        "category": "Taxi",
+        "description": "Airport transfer",
+        "amount": "76.90",
+        "tax": "7.69",
+        "total": "84.59",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-25",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "537.56",
+        "tax": "0.00",
+        "total": "537.56",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-25",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "41.22",
+        "tax": "4.12",
+        "total": "45.34",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-27",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "62.36",
+        "tax": "6.24",
+        "total": "68.60",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-29",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "125.86",
+        "tax": "0.00",
+        "total": "125.86",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-10-29",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "149.62",
+        "tax": "0.00",
+        "total": "149.62",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-29",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "71.69",
+        "tax": "7.17",
+        "total": "78.86",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-29",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "105.00",
+        "tax": "10.50",
+        "total": "115.50",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-30",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "499.50",
+        "tax": "49.95",
+        "total": "549.45",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-31",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "118.39",
+        "tax": "11.84",
+        "total": "130.23",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-10-31",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "65.16",
+        "tax": "6.52",
+        "total": "71.68",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-10-31",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "120.20",
+        "tax": "12.02",
+        "total": "132.22",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      }
+    ]
+  }
+}

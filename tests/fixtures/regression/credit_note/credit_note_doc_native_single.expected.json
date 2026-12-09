@@ -1,0 +1,29 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Yarrowby Healthcare Inc.",
+    "credit_note_number": "CN-2026-287",
+    "credit_note_date": "2026-01-15",
+    "original_invoice_number": "INV-2026-6842",
+    "customer_name": "Tarnwick Holdings Inc.",
+    "reason": "Pricing error on original invoice",
+    "currency": "CAD",
+    "subtotal": "868.68",
+    "tax_amount": "112.93",
+    "total_amount": "981.61"
+  },
+  "line_items": [
+    {
+      "description": "Pulse oximeter",
+      "quantity": "6",
+      "unit_price": "48.30",
+      "amount": "289.80"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "24",
+      "unit_price": "24.12",
+      "amount": "578.88"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+PURCHASE ORDER
+Pellucid Holdings Corp.
+"547 Kiln Road, Columbus, OH 43215"
+PO Number,PO-254439
+Order Date,"Oct 3, 2026"
+Required By,"Oct 26, 2026"
+Supplier,Jessamine Network Solutions Inc.
+Currency,USD
+
+Order lines
+Description,Qty,Unit Price,Amount
+Cat6 patch cable 2m - grade A,3,5.23,15.69
+Rack UPS 1500VA - bulk,20,554.70,"11,094.00"
+Rack UPS 1500VA - grade A,8,595.84,"4,766.72"
+27in IPS monitor - bulk,20,244.36,"4,887.20"
+Laser printer toner - large,4,70.37,281.48
+Headset noise cancelling - twin pack,15,117.10,"1,756.50"
+Laptop docking station - grade A,18,184.90,"3,328.20"
+Rack UPS 1500VA - large,11,675.13,"7,426.43"
+Helpdesk support - large,10,90.37,903.70
+27in IPS monitor - twin pack,8,237.49,"1,899.92"
+Network cabling install,4,75.89,303.56
+Managed switch 24-port,8,527.40,"4,219.20"
+Wireless keyboard and mouse,3,48.77,146.31
+Endpoint security licence 12m - small,16,39.55,632.80
+Cat6 patch cable 2m,5,5.88,29.40
+Rack UPS 1500VA,10,714.05,"7,140.50"
+27in IPS monitor - blue,7,341.12,"2,387.84"
+Headset noise cancelling - grey,23,182.11,"4,188.53"
+Helpdesk support - bulk,15,127.60,"1,914.00"
+Network cabling install - grade A,3,64.22,192.66
+Cat6 patch cable 2m - large,3,4.97,14.91
+Headset noise cancelling - grade A,6,161.37,968.22
+SSD 1TB NVMe,8,127.51,"1,020.08"
+Managed switch 24-port - small,17,514.76,"8,750.92"
+Helpdesk support - twin pack,7,99.99,699.93
+Cloud backup 500GB monthly - large,11,22.75,250.25
+Wireless keyboard and mouse - bulk,5,40.94,204.70
+Cloud backup 500GB monthly - bulk,21,29.78,625.38
+Laptop docking station - blue,18,173.26,"3,118.68"
+Network cabling install - small,14,101.41,"1,419.74"
+Laser printer toner - grey,10,96.47,964.70
+Laptop docking station - small,24,220.09,"5,282.16"
+SSD 1TB NVMe - grey,2,110.31,220.62
+SSD 1TB NVMe - grade A,13,72.94,948.22
+27in IPS monitor,17,272.44,"4,631.48"
+27in IPS monitor - grade A,23,315.19,"7,249.37"
+USB-C travel adapter - blue,15,35.33,529.95
+Laptop docking station - grey,1,97.67,97.67
+USB-C travel adapter - bulk,5,42.07,210.35
+Rack UPS 1500VA - grey,13,446.45,"5,803.85"
+Cloud backup 500GB monthly - blue,2,18.09,36.18
+SSD 1TB NVMe - blue,10,89.20,892.00
+Wireless access point - bulk,24,123.35,"2,960.40"
+27in IPS monitor - small,9,164.77,"1,482.93"
+Helpdesk support - blue,2,66.23,132.46
+Laptop docking station - twin pack,6,187.76,"1,126.56"
+Endpoint security licence 12m - grey,13,44.02,572.26
+
+Subtotal,"107,728.61"
+Discount,"2,154.57"
+Sales Tax,"8,709.86"
+Freight,28.70
+Order Total,"114,312.60"

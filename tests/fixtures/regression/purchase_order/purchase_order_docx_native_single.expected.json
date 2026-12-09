@@ -1,0 +1,53 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Thornbury Dental Clinic DAC",
+    "po_number": "PO-908390",
+    "order_date": "2026-02-03",
+    "delivery_date": "2026-02-23",
+    "supplier_name": "Fernhollow Provisions Ltd",
+    "currency": "EUR",
+    "subtotal": "1,297.18",
+    "tax_amount": "298.35",
+    "shipping_amount": "53.19",
+    "total_amount": "1,648.72"
+  },
+  "line_items": [
+    {
+      "description": "Unsalted butter 250g",
+      "quantity": "18",
+      "unit_price": "3.12",
+      "amount": "56.16"
+    },
+    {
+      "description": "Free-range eggs 30",
+      "quantity": "9",
+      "unit_price": "8.35",
+      "amount": "75.15"
+    },
+    {
+      "description": "Sea salt flakes 1kg",
+      "quantity": "8",
+      "unit_price": "10.58",
+      "amount": "84.64"
+    },
+    {
+      "description": "Frozen peas 2.5kg",
+      "quantity": "13",
+      "unit_price": "5.43",
+      "amount": "70.59"
+    },
+    {
+      "description": "Olive oil extra virgin 5L",
+      "quantity": "16",
+      "unit_price": "32.69",
+      "amount": "523.04"
+    },
+    {
+      "description": "Basmati rice 10kg",
+      "quantity": "20",
+      "unit_price": "24.38",
+      "amount": "487.60"
+    }
+  ]
+}

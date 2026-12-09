@@ -1,0 +1,21 @@
+Marlow Fresh Produce
+PACKING SLIP
+
+Packing Slip No: PS-118204
+Dispatch Date: 03 Dec 2026
+Order No: 4471
+Ship To: The Copper Kettle Bistro
+Cartons: 11
+
+| Code | Description | Unit | Delivered | Rejected | Accepted |
+|---|---|---|---|---|---|
+| VEG-014 | Vine tomatoes | kg | 24.5 | 1.5 | 23 |
+| VEG-022 | Red onions | kg | 40 | - | 40 |
+| FRU-101 | Lemons | box | 6 | 1 | 5 |
+| HRB-007 | Flat-leaf parsley | bunch | 30 | - | 30 |
+| DRY-310 | Arborio rice | kg | 25 | - | 25 |
+| DAI-045 | Double cream 1L | each | 18 | 2 | 16 |
+| FRU-118 | Avocados | tray | 4 | - | 4 |
+
+Rejected items returned with the driver (damaged in transit).
+Received by: ____________

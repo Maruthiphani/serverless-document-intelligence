@@ -1,0 +1,35 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Ashcombe Fine Foods Ltd",
+    "debit_note_number": "DN-2026-382",
+    "debit_note_date": "2026-05-08",
+    "original_invoice_number": "INV-2026-3035",
+    "recipient_name": "Pellucid Architects Limited",
+    "reason": "Additional units shipped",
+    "currency": "EUR",
+    "subtotal": "257.69",
+    "tax_amount": "59.27",
+    "total_amount": "316.96"
+  },
+  "line_items": [
+    {
+      "description": "Olive oil extra virgin 5L",
+      "quantity": "5",
+      "unit_price": "43.00",
+      "amount": "215.00"
+    },
+    {
+      "description": "Smoked paprika 500g",
+      "quantity": "3",
+      "unit_price": "8.16",
+      "amount": "24.48"
+    },
+    {
+      "description": "Tinned tomatoes 2.5kg",
+      "quantity": "3",
+      "unit_price": "6.07",
+      "amount": "18.21"
+    }
+  ]
+}

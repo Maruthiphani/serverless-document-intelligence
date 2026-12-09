@@ -1,0 +1,47 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Vantor Industrial Supply LLP",
+    "credit_note_number": "CN-2026-394",
+    "credit_note_date": "2026-02-22",
+    "original_invoice_number": "INV-2026-6548",
+    "customer_name": "Saltmarsh Architects LLP",
+    "reason": "Short delivery credited",
+    "currency": "INR",
+    "subtotal": "1,04,467.36",
+    "tax_amount": "18,804.12",
+    "total_amount": "1,23,271.48"
+  },
+  "line_items": [
+    {
+      "description": "Hex bolt M10x40 zinc",
+      "quantity": "21",
+      "unit_price": "1,724.68",
+      "amount": "36,218.28"
+    },
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "4",
+      "unit_price": "10,382.51",
+      "amount": "41,530.04"
+    },
+    {
+      "description": "Pipe clamp 50mm",
+      "quantity": "3",
+      "unit_price": "426.55",
+      "amount": "1,279.65"
+    },
+    {
+      "description": "Ear defenders SNR 30",
+      "quantity": "19",
+      "unit_price": "856.69",
+      "amount": "16,277.11"
+    },
+    {
+      "description": "Pallet stretch film",
+      "quantity": "4",
+      "unit_price": "2,290.57",
+      "amount": "9,162.28"
+    }
+  ]
+}

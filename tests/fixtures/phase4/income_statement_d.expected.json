@@ -1,0 +1,28 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Calder & Finch Ltd",
+    "period_end": "2026-06-30",
+    "revenue": "52,000",
+    "cost_of_sales": "(31,200)",
+    "gross_profit": "20,800",
+    "total_operating_expenses": "(14,300)",
+    "operating_income": "6,500",
+    "interest_expense": "(900)",
+    "income_before_tax": "5,600",
+    "income_tax": "(1,400)",
+    "net_income": "4,200"
+  },
+  "tables": {
+    "operating_expenses": [
+      {
+        "description": "Distribution costs",
+        "amount": "(5,900)"
+      },
+      {
+        "description": "Administrative expenses",
+        "amount": "(8,400)"
+      }
+    ]
+  }
+}

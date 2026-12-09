@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1474 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (DEBIT NOTE) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Verdance Catering Supplies Pvt Ltd) Tj
+/F1 9 Tf 1 0 0 1 36.0 722.0 Tm (809 Cooper Avenue, Ahmedabad 380009) Tj
+/F1 9 Tf 1 0 0 1 36.0 706.0 Tm (Debit Note No: DN-2026-484) Tj
+/F1 9 Tf 1 0 0 1 36.0 694.0 Tm (Date: 19-Oct-2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 682.0 Tm (Original Invoice: INV-2026-2187) Tj
+/F1 9 Tf 1 0 0 1 36.0 670.0 Tm (Customer: Corrowan Property Services Private Limited) Tj
+/F1 9 Tf 1 0 0 1 36.0 658.0 Tm (Reason: Price variance on contract rate) Tj
+/F1 9 Tf 1 0 0 1 36.0 646.0 Tm (Currency: INR) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 628.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 158.3 628.0 Tm (Qty) Tj
+/F1 9.0 Tf 1 0 0 1 182.4 628.0 Tm (Unit Price) Tj
+/F1 9.0 Tf 1 0 0 1 243.8 628.0 Tm (Amount) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 614.0 Tm (Dark chocolate 70% 2.5kg) Tj
+/F1 9.0 Tf 1 0 0 1 158.3 614.0 Tm (24) Tj
+/F1 9.0 Tf 1 0 0 1 182.4 614.0 Tm (2,109.09) Tj
+/F1 9.0 Tf 1 0 0 1 243.8 614.0 Tm (50,618.16) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 600.0 Tm (Tinned tomatoes 2.5kg) Tj
+/F1 9.0 Tf 1 0 0 1 158.3 600.0 Tm (5) Tj
+/F1 9.0 Tf 1 0 0 1 182.4 600.0 Tm (396.69) Tj
+/F1 9.0 Tf 1 0 0 1 243.8 600.0 Tm (1,983.45) Tj
+/F1 9.0 Tf 1 0 0 1 182.4 584.0 Tm (Subtotal) Tj
+/F1 9.0 Tf 1 0 0 1 243.8 584.0 Tm (52,601.61) Tj
+/F1 9.0 Tf 1 0 0 1 182.4 568.0 Tm (GST 18%) Tj
+/F1 9.0 Tf 1 0 0 1 243.8 568.0 Tm (9,468.29) Tj
+/F1 9.0 Tf 1 0 0 1 182.4 552.0 Tm (Total Debit) Tj
+/F1 9.0 Tf 1 0 0 1 243.8 552.0 Tm (62,069.90) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001767 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1864
+%%EOF

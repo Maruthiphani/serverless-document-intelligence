@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenv
+.venv/
+venv/
+
+# Dev artefacts
+praj_dev.sqlite
+praj_dev.sqlite-journal
+_extracted.txt
+graphify-out/
+
+# Local secrets / env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.der
+*.p12
+*.pfx
+.aws/
+credentials
+*.local.json
+*.local
+docker/postgres_password.local
+scripts/deploy/params.*.json
+!scripts/deploy/params.staging.json
+
+# Local AI-assistant / editor tooling
+.claude/
+CLAUDE.md
+.impeccable/
+*.sqlite
+*.sqlite-journal
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+
+# CFN rendered artifacts
+main.rendered.yaml
+
+.deploy/
+
+# E2E run artefacts (evidence packs, comparison reports, resume log)
+tests/fixtures/out/
+tests/fixtures/.test-e2e-resume.json

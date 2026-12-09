@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Yarrowby Holdings LLC",
+    "currency": "USD",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "1,735,261",
+    "total_non_current_assets": "1,435,361",
+    "total_assets": "3,170,622",
+    "total_current_liabilities": "564,725",
+    "total_non_current_liabilities": "893,573",
+    "total_liabilities": "1,458,298",
+    "total_equity": "1,712,324",
+    "total_liabilities_and_equity": "3,170,622"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "532,356",
+        "prior_amount": "484,443"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "595,184",
+        "prior_amount": "559,472"
+      },
+      {
+        "description": "Inventories",
+        "amount": "67,566",
+        "prior_amount": "62,836"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "540,155",
+        "prior_amount": "604,973"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "535,583",
+        "prior_amount": "503,448"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "571,114",
+        "prior_amount": "508,291"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "328,664",
+        "prior_amount": "361,530"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "175,694",
+        "prior_amount": "147,582"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "40,644",
+        "prior_amount": "36,173"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "117,497",
+        "prior_amount": "118,671"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "230,890",
+        "prior_amount": "191,638"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "481,816",
+        "prior_amount": "438,452"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "411,757",
+        "prior_amount": "378,816"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "500,000",
+        "prior_amount": "500,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "1,212,324",
+        "prior_amount": "1,273,661"
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Glenmara Property Services Ltd",
+    "po_number": "PO-987182",
+    "order_date": "2026-11-08",
+    "delivery_date": "2026-11-18",
+    "supplier_name": "Thornbury Healthcare Ltd",
+    "currency": "GBP",
+    "subtotal": "6,806.75",
+    "tax_amount": "1,361.35",
+    "shipping_amount": "86.36",
+    "total_amount": "8,254.46"
+  },
+  "line_items": [
+    {
+      "description": "Digital thermometer - grey",
+      "quantity": "12",
+      "unit_price": "13.28",
+      "amount": "159.36"
+    },
+    {
+      "description": "Alcohol wipes 200 - large",
+      "quantity": "13",
+      "unit_price": "3.29",
+      "amount": "42.77"
+    },
+    {
+      "description": "Nitrile exam gloves M 100 - large",
+      "quantity": "23",
+      "unit_price": "5.48",
+      "amount": "126.04"
+    },
+    {
+      "description": "Syringes 5ml 100 - bulk",
+      "quantity": "7",
+      "unit_price": "14.02",
+      "amount": "98.14"
+    },
+    {
+      "description": "Nitrile exam gloves M 100 - grey",
+      "quantity": "9",
+      "unit_price": "6.22",
+      "amount": "55.98"
+    },
+    {
+      "description": "Pulse oximeter - twin pack",
+      "quantity": "11",
+      "unit_price": "25.40",
+      "amount": "279.40"
+    },
+    {
+      "description": "Sterile gauze 10x10 100 - small",
+      "quantity": "8",
+      "unit_price": "7.13",
+      "amount": "57.04"
+    },
+    {
+      "description": "Disposable aprons 100 - small",
+      "quantity": "17",
+      "unit_price": "6.55",
+      "amount": "111.35"
+    },
+    {
+      "description": "Sharps container 5L - small",
+      "quantity": "4",
+      "unit_price": "3.70",
+      "amount": "14.80"
+    },
+    {
+      "description": "Cotton swabs sterile 100",
+      "quantity": "24",
+      "unit_price": "2.83",
+      "amount": "67.92"
+    },
+    {
+      "description": "Blood pressure cuff adult - twin pack",
+      "quantity": "21",
+      "unit_price": "34.58",
+      "amount": "726.18"
+    },
+    {
+      "description": "Nitrile exam gloves M 100 - small",
+      "quantity": "5",
+      "unit_price": "6.33",
+      "amount": "31.65"
+    },
+    {
+      "description": "Digital thermometer - small",
+      "quantity": "23",
+      "unit_price": "13.09",
+      "amount": "301.07"
+    },
+    {
+      "description": "Sharps container 5L - large",
+      "quantity": "4",
+      "unit_price": "6.37",
+      "amount": "25.48"
+    },
+    {
+      "description": "Nitrile exam gloves M 100",
+      "quantity": "19",
+      "unit_price": "4.24",
+      "amount": "80.56"
+    },
+    {
+      "description": "Hand sanitiser 5L - twin pack",
+      "quantity": "10",
+      "unit_price": "24.44",
+      "amount": "244.40"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "9",
+      "unit_price": "9.52",
+      "amount": "85.68"
+    },
+    {
+      "description": "Saline ampoules 20x10ml - grade A",
+      "quantity": "23",
+      "unit_price": "10.07",
+      "amount": "231.61"
+    },
+    {
+      "description": "Hand sanitiser 5L - bulk",
+      "quantity": "15",
+      "unit_price": "15.89",
+      "amount": "238.35"
+    },
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "4",
+      "unit_price": "9.16",
+      "amount": "36.64"
+    },
+    {
+      "description": "Saline ampoules 20x10ml - bulk",
+      "quantity": "8",
+      "unit_price": "9.84",
+      "amount": "78.72"
+    },
+    {
+      "description": "Surgical masks IIR 50 - twin pack",
+      "quantity": "1",
+      "unit_price": "6.97",
+      "amount": "6.97"
+    },
+    {
+      "description": "Saline ampoules 20x10ml - small",
+      "quantity": "19",
+      "unit_price": "7.13",
+      "amount": "135.47"
+    },
+    {
+      "description": "Sterile gauze 10x10 100 - blue",
+      "quantity": "13",
+      "unit_price": "4.90",
+      "amount": "63.70"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "8",
+      "unit_price": "4.05",
+      "amount": "32.40"
+    },
+    {
+      "description": "Disposable aprons 100 - blue",
+      "quantity": "9",
+      "unit_price": "10.94",
+      "amount": "98.46"
+    },
+    {
+      "description": "Sterile gauze 10x10 100",
+      "quantity": "20",
+      "unit_price": "8.75",
+      "amount": "175.00"
+    },
+    {
+      "description": "Alcohol wipes 200 - blue",
+      "quantity": "19",
+      "unit_price": "6.35",
+      "amount": "120.65"
+    },
+    {
+      "description": "Blood pressure cuff adult - blue",
+      "quantity": "13",
+      "unit_price": "35.71",
+      "amount": "464.23"
+    },
+    {
+      "description": "Disposable aprons 100 - large",
+      "quantity": "5",
+      "unit_price": "7.38",
+      "amount": "36.90"
+    },
+    {
+      "description": "Wound dressing 10cm - grade A",
+      "quantity": "17",
+      "unit_price": "8.98",
+      "amount": "152.66"
+    },
+    {
+      "description": "Examination couch roll",
+      "quantity": "24",
+      "unit_price": "4.55",
+      "amount": "109.20"
+    },
+    {
+      "description": "Cotton swabs sterile 100 - grey",
+      "quantity": "14",
+      "unit_price": "3.43",
+      "amount": "48.02"
+    },
+    {
+      "description": "Digital thermometer - large",
+      "quantity": "7",
+      "unit_price": "12.85",
+      "amount": "89.95"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "10",
+      "unit_price": "25.05",
+      "amount": "250.50"
+    },
+    {
+      "description": "Pulse oximeter - bulk",
+      "quantity": "18",
+      "unit_price": "36.82",
+      "amount": "662.76"
+    },
+    {
+      "description": "Cotton swabs sterile 100 - twin pack",
+      "quantity": "3",
+      "unit_price": "2.66",
+      "amount": "7.98"
+    },
+    {
+      "description": "Hand sanitiser 5L - blue",
+      "quantity": "3",
+      "unit_price": "19.96",
+      "amount": "59.88"
+    },
+    {
+      "description": "Saline ampoules 20x10ml - twin pack",
+      "quantity": "22",
+      "unit_price": "9.30",
+      "amount": "204.60"
+    },
+    {
+      "description": "Sterile gauze 10x10 100 - twin pack",
+      "quantity": "6",
+      "unit_price": "8.19",
+      "amount": "49.14"
+    },
+    {
+      "description": "Wound dressing 10cm - grey",
+      "quantity": "2",
+      "unit_price": "10.50",
+      "amount": "21.00"
+    },
+    {
+      "description": "Surgical masks IIR 50 - grey",
+      "quantity": "22",
+      "unit_price": "7.81",
+      "amount": "171.82"
+    },
+    {
+      "description": "Disposable aprons 100 - bulk",
+      "quantity": "2",
+      "unit_price": "9.57",
+      "amount": "19.14"
+    },
+    {
+      "description": "Cotton swabs sterile 100 - grade A",
+      "quantity": "23",
+      "unit_price": "5.21",
+      "amount": "119.83"
+    },
+    {
+      "description": "Wound dressing 10cm - twin pack",
+      "quantity": "21",
+      "unit_price": "12.53",
+      "amount": "263.13"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "4",
+      "unit_price": "14.56",
+      "amount": "58.24"
+    },
+    {
+      "description": "Saline ampoules 20x10ml - blue",
+      "quantity": "18",
+      "unit_price": "9.50",
+      "amount": "171.00"
+    },
+    {
+      "description": "Alcohol wipes 200 - bulk",
+      "quantity": "23",
+      "unit_price": "5.26",
+      "amount": "120.98"
+    }
+  ]
+}

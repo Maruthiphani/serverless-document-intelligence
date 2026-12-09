@@ -1,0 +1,120 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 4170 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (PAYSLIP) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Umberfield Construction Pty Ltd) Tj
+/F1 9 Tf 1 0 0 1 36.0 722.0 Tm (TFN: 331 123 379) Tj
+/F1 9 Tf 1 0 0 1 36.0 706.0 Tm (Employee) Tj
+/F1 9 Tf 1 0 0 1 200.0 706.0 Tm (Ines Castellano) Tj
+/F1 9 Tf 1 0 0 1 36.0 694.0 Tm (Employee No) Tj
+/F1 9 Tf 1 0 0 1 200.0 694.0 Tm (42834) Tj
+/F1 9 Tf 1 0 0 1 36.0 682.0 Tm (Department) Tj
+/F1 9 Tf 1 0 0 1 200.0 682.0 Tm (Engineering) Tj
+/F1 9 Tf 1 0 0 1 36.0 670.0 Tm (Job Title) Tj
+/F1 9 Tf 1 0 0 1 200.0 670.0 Tm (Associate) Tj
+/F1 9 Tf 1 0 0 1 36.0 658.0 Tm (Pay Period Start) Tj
+/F1 9 Tf 1 0 0 1 200.0 658.0 Tm (10 Oct 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 646.0 Tm (Pay Period End) Tj
+/F1 9 Tf 1 0 0 1 200.0 646.0 Tm (23 Oct 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 634.0 Tm (Pay Date) Tj
+/F1 9 Tf 1 0 0 1 200.0 634.0 Tm (26 Oct 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 622.0 Tm (Pay Frequency) Tj
+/F1 9 Tf 1 0 0 1 200.0 622.0 Tm (Fortnightly) Tj
+/F1 9 Tf 1 0 0 1 36.0 610.0 Tm (Currency) Tj
+/F1 9 Tf 1 0 0 1 200.0 610.0 Tm (AUD) Tj
+/F1 10 Tf 1 0 0 1 36.0 592.0 Tm (Earnings) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 578.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 578.0 Tm (Hours) Tj
+/F1 9.0 Tf 1 0 0 1 130.9 578.0 Tm (Rate) Tj
+/F1 9.0 Tf 1 0 0 1 169.0 578.0 Tm (Current) Tj
+/F1 9.0 Tf 1 0 0 1 216.4 578.0 Tm (YTD) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 564.0 Tm (Regular) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 564.0 Tm (80) Tj
+/F1 9.0 Tf 1 0 0 1 130.9 564.0 Tm (86.84) Tj
+/F1 9.0 Tf 1 0 0 1 169.0 564.0 Tm (6,947.20) Tj
+/F1 9.0 Tf 1 0 0 1 216.4 564.0 Tm (146,217.58) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 550.0 Tm (Overtime) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 550.0 Tm (2) Tj
+/F1 9.0 Tf 1 0 0 1 130.9 550.0 Tm (130.26) Tj
+/F1 9.0 Tf 1 0 0 1 169.0 550.0 Tm (260.52) Tj
+/F1 9.0 Tf 1 0 0 1 216.4 550.0 Tm (5,598.87) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 536.0 Tm (Bonus) Tj
+/F1 9.0 Tf 1 0 0 1 169.0 536.0 Tm (387.66) Tj
+/F1 9.0 Tf 1 0 0 1 216.4 536.0 Tm (8,282.84) Tj
+/F1 10 Tf 1 0 0 1 36.0 518.0 Tm (Taxes) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 504.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 120.9 504.0 Tm (Current) Tj
+/F1 9.0 Tf 1 0 0 1 168.3 504.0 Tm (YTD) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 490.0 Tm (PAYG Withholding) Tj
+/F1 9.0 Tf 1 0 0 1 120.9 490.0 Tm (1,595.03) Tj
+/F1 9.0 Tf 1 0 0 1 168.3 490.0 Tm (33,495.63) Tj
+/F1 10 Tf 1 0 0 1 36.0 472.0 Tm (Deductions) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 458.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 149.0 458.0 Tm (Current) Tj
+/F1 9.0 Tf 1 0 0 1 191.7 458.0 Tm (YTD) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 444.0 Tm (Salary Sacrifice Super) Tj
+/F1 9.0 Tf 1 0 0 1 149.0 444.0 Tm (227.86) Tj
+/F1 9.0 Tf 1 0 0 1 191.7 444.0 Tm (4,785.06) Tj
+/F1 10 Tf 1 0 0 1 36.0 426.0 Tm (Employer Contributions) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 412.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 158.3 412.0 Tm (Current) Tj
+/F1 9.0 Tf 1 0 0 1 201.1 412.0 Tm (YTD) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 398.0 Tm (Superannuation Guarantee) Tj
+/F1 9.0 Tf 1 0 0 1 158.3 398.0 Tm (873.47) Tj
+/F1 9.0 Tf 1 0 0 1 201.1 398.0 Tm (18,342.87) Tj
+/F1 10 Tf 1 0 0 1 36.0 380.0 Tm (Summary) Tj
+/F1 9 Tf 1 0 0 1 36.0 368.0 Tm (Gross Pay) Tj
+/F1 9 Tf 1 0 0 1 200.0 368.0 Tm (7,595.38) Tj
+/F1 9 Tf 1 0 0 1 36.0 356.0 Tm (Total Deductions) Tj
+/F1 9 Tf 1 0 0 1 200.0 356.0 Tm (1,822.89) Tj
+/F1 9 Tf 1 0 0 1 36.0 344.0 Tm (Net Pay) Tj
+/F1 9 Tf 1 0 0 1 200.0 344.0 Tm (5,772.49) Tj
+/F1 9 Tf 1 0 0 1 36.0 332.0 Tm (Employer Contributions) Tj
+/F1 9 Tf 1 0 0 1 200.0 332.0 Tm (873.47) Tj
+/F1 9 Tf 1 0 0 1 36.0 320.0 Tm (YTD Gross) Tj
+/F1 9 Tf 1 0 0 1 200.0 320.0 Tm (160,099.29) Tj
+/F1 9 Tf 1 0 0 1 36.0 308.0 Tm (YTD Taxes) Tj
+/F1 9 Tf 1 0 0 1 200.0 308.0 Tm (33,495.63) Tj
+/F1 9 Tf 1 0 0 1 36.0 296.0 Tm (YTD Deductions) Tj
+/F1 9 Tf 1 0 0 1 200.0 296.0 Tm (4,785.06) Tj
+/F1 9 Tf 1 0 0 1 36.0 284.0 Tm (YTD Net) Tj
+/F1 9 Tf 1 0 0 1 200.0 284.0 Tm (121,818.60) Tj
+/F1 9 Tf 1 0 0 1 36.0 272.0 Tm (YTD Employer Contributions) Tj
+/F1 9 Tf 1 0 0 1 200.0 272.0 Tm (18,342.87) Tj
+/F1 10 Tf 1 0 0 1 36.0 254.0 Tm (Payment) Tj
+/F1 9 Tf 1 0 0 1 36.0 242.0 Tm (Payment Method) Tj
+/F1 9 Tf 1 0 0 1 200.0 242.0 Tm (EFT) Tj
+/F1 9 Tf 1 0 0 1 36.0 230.0 Tm (Bank) Tj
+/F1 9 Tf 1 0 0 1 200.0 230.0 Tm (Larchmont Bank) Tj
+/F1 9 Tf 1 0 0 1 36.0 218.0 Tm (Account) Tj
+/F1 9 Tf 1 0 0 1 200.0 218.0 Tm (****5539) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000004463 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+4560
+%%EOF

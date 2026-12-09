@@ -1,0 +1,83 @@
+{
+  "kind": "payslip",
+  "fields": {
+    "employer_name": "Corrowan Hospitality Group Pvt Ltd",
+    "employee_name": "Saanvi Menon",
+    "employee_id": "59330",
+    "department": "Finance",
+    "job_title": "Analyst",
+    "pay_frequency": "Monthly",
+    "pay_period_start": "2026-02-01",
+    "pay_period_end": "2026-02-28",
+    "pay_date": "2026-03-04",
+    "currency": "INR",
+    "gross_pay": "91,098.75",
+    "net_pay": "76,340.74",
+    "total_employer_contributions": "7,661.41",
+    "ytd_gross": "1,62,345.40",
+    "ytd_net": "1,47,587.39",
+    "ytd_employer_contributions": "7,661.41",
+    "ytd_taxes": "9,292.08",
+    "ytd_deductions": "5,465.93",
+    "payment_method": "NEFT",
+    "bank_name": "Silverbirch Bank",
+    "payment_account": "****4501",
+    "total_taxes": "9,292.08",
+    "total_deductions": "5,465.93"
+  },
+  "tables": {
+    "earnings": [
+      {
+        "description": "Basic",
+        "amount": "52,646.32",
+        "ytd_amount": "74,057.65"
+      },
+      {
+        "description": "HRA",
+        "amount": "21,058.53",
+        "ytd_amount": "33,556.93"
+      },
+      {
+        "description": "Special Allowance",
+        "amount": "15,793.90",
+        "ytd_amount": "32,721.22"
+      },
+      {
+        "description": "Conveyance",
+        "amount": "1,600.00",
+        "ytd_amount": "22,009.60"
+      }
+    ],
+    "taxes": [
+      {
+        "description": "Income Tax (TDS)",
+        "amount": "9,109.88",
+        "ytd_amount": "9,109.88"
+      },
+      {
+        "description": "Professional Tax",
+        "amount": "182.20",
+        "ytd_amount": "182.20"
+      }
+    ],
+    "deductions": [
+      {
+        "description": "Provident Fund",
+        "amount": "5,465.93",
+        "ytd_amount": "5,465.93"
+      }
+    ],
+    "employer_contributions": [
+      {
+        "description": "Employer PF",
+        "amount": "5,465.93",
+        "ytd_amount": "5,465.93"
+      },
+      {
+        "description": "Gratuity",
+        "amount": "2,195.48",
+        "ytd_amount": "2,195.48"
+      }
+    ]
+  }
+}

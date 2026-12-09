@@ -1,0 +1,324 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Rookwell Dental Clinic Pvt Ltd",
+    "po_number": "PO-450855",
+    "order_date": "2026-07-02",
+    "delivery_date": "2026-07-13",
+    "supplier_name": "Glenmara Clinical Products Pvt Ltd",
+    "currency": "INR",
+    "subtotal": "6,39,496.88",
+    "discount_amount": "31,974.84",
+    "tax_amount": "1,09,353.97",
+    "shipping_amount": "5,741.07",
+    "total_amount": "7,22,617.08"
+  },
+  "line_items": [
+    {
+      "description": "Wound dressing 10cm - large",
+      "quantity": "11",
+      "unit_price": "790.48",
+      "amount": "8,695.28"
+    },
+    {
+      "description": "Nitrile exam gloves M 100 - small",
+      "quantity": "13",
+      "unit_price": "807.17",
+      "amount": "10,493.21"
+    },
+    {
+      "description": "Surgical masks IIR 50 - bulk",
+      "quantity": "3",
+      "unit_price": "550.91",
+      "amount": "1,652.73"
+    },
+    {
+      "description": "Sterile gauze 10x10 100 - grade A",
+      "quantity": "12",
+      "unit_price": "674.71",
+      "amount": "8,096.52"
+    },
+    {
+      "description": "Syringes 5ml 100 - small",
+      "quantity": "8",
+      "unit_price": "1,562.02",
+      "amount": "12,496.16"
+    },
+    {
+      "description": "Cotton swabs sterile 100 - grade A",
+      "quantity": "3",
+      "unit_price": "459.63",
+      "amount": "1,378.89"
+    },
+    {
+      "description": "Digital thermometer - twin pack",
+      "quantity": "19",
+      "unit_price": "723.64",
+      "amount": "13,749.16"
+    },
+    {
+      "description": "Cotton swabs sterile 100 - small",
+      "quantity": "3",
+      "unit_price": "256.33",
+      "amount": "768.99"
+    },
+    {
+      "description": "Disposable aprons 100 - blue",
+      "quantity": "7",
+      "unit_price": "667.56",
+      "amount": "4,672.92"
+    },
+    {
+      "description": "Digital thermometer - blue",
+      "quantity": "22",
+      "unit_price": "1,625.83",
+      "amount": "35,768.26"
+    },
+    {
+      "description": "Cotton swabs sterile 100 - twin pack",
+      "quantity": "4",
+      "unit_price": "471.55",
+      "amount": "1,886.20"
+    },
+    {
+      "description": "Alcohol wipes 200 - twin pack",
+      "quantity": "12",
+      "unit_price": "346.51",
+      "amount": "4,158.12"
+    },
+    {
+      "description": "Alcohol wipes 200 - grade A",
+      "quantity": "21",
+      "unit_price": "498.18",
+      "amount": "10,461.78"
+    },
+    {
+      "description": "Syringes 5ml 100 - grey",
+      "quantity": "15",
+      "unit_price": "1,039.08",
+      "amount": "15,586.20"
+    },
+    {
+      "description": "Hand sanitiser 5L - small",
+      "quantity": "11",
+      "unit_price": "2,050.52",
+      "amount": "22,555.72"
+    },
+    {
+      "description": "Disposable aprons 100 - small",
+      "quantity": "21",
+      "unit_price": "1,047.00",
+      "amount": "21,987.00"
+    },
+    {
+      "description": "Sharps container 5L - large",
+      "quantity": "8",
+      "unit_price": "509.92",
+      "amount": "4,079.36"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "14",
+      "unit_price": "1,297.86",
+      "amount": "18,170.04"
+    },
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "18",
+      "unit_price": "560.16",
+      "amount": "10,082.88"
+    },
+    {
+      "description": "Sharps container 5L - small",
+      "quantity": "5",
+      "unit_price": "595.52",
+      "amount": "2,977.60"
+    },
+    {
+      "description": "Blood pressure cuff adult - grey",
+      "quantity": "21",
+      "unit_price": "3,210.67",
+      "amount": "67,424.07"
+    },
+    {
+      "description": "Examination couch roll - twin pack",
+      "quantity": "6",
+      "unit_price": "441.26",
+      "amount": "2,647.56"
+    },
+    {
+      "description": "Pulse oximeter - grey",
+      "quantity": "12",
+      "unit_price": "2,368.73",
+      "amount": "28,424.76"
+    },
+    {
+      "description": "Wound dressing 10cm - small",
+      "quantity": "1",
+      "unit_price": "797.41",
+      "amount": "797.41"
+    },
+    {
+      "description": "Digital thermometer - bulk",
+      "quantity": "23",
+      "unit_price": "725.30",
+      "amount": "16,681.90"
+    },
+    {
+      "description": "Pulse oximeter - small",
+      "quantity": "10",
+      "unit_price": "1,986.94",
+      "amount": "19,869.40"
+    },
+    {
+      "description": "Digital thermometer - grade A",
+      "quantity": "12",
+      "unit_price": "1,175.66",
+      "amount": "14,107.92"
+    },
+    {
+      "description": "Disposable aprons 100 - bulk",
+      "quantity": "21",
+      "unit_price": "595.49",
+      "amount": "12,505.29"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "4",
+      "unit_price": "762.31",
+      "amount": "3,049.24"
+    },
+    {
+      "description": "Surgical masks IIR 50 - grey",
+      "quantity": "19",
+      "unit_price": "702.15",
+      "amount": "13,340.85"
+    },
+    {
+      "description": "Sharps container 5L - twin pack",
+      "quantity": "17",
+      "unit_price": "438.67",
+      "amount": "7,457.39"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "14",
+      "unit_price": "4,018.91",
+      "amount": "56,264.74"
+    },
+    {
+      "description": "Hand sanitiser 5L - twin pack",
+      "quantity": "1",
+      "unit_price": "1,261.33",
+      "amount": "1,261.33"
+    },
+    {
+      "description": "Blood pressure cuff adult - twin pack",
+      "quantity": "2",
+      "unit_price": "2,596.62",
+      "amount": "5,193.24"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "9",
+      "unit_price": "1,420.54",
+      "amount": "12,784.86"
+    },
+    {
+      "description": "Examination couch roll",
+      "quantity": "19",
+      "unit_price": "562.55",
+      "amount": "10,688.45"
+    },
+    {
+      "description": "Syringes 5ml 100 - twin pack",
+      "quantity": "1",
+      "unit_price": "775.09",
+      "amount": "775.09"
+    },
+    {
+      "description": "Pulse oximeter - grade A",
+      "quantity": "15",
+      "unit_price": "2,614.98",
+      "amount": "39,224.70"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "10",
+      "unit_price": "1,196.63",
+      "amount": "11,966.30"
+    },
+    {
+      "description": "Hand sanitiser 5L - bulk",
+      "quantity": "12",
+      "unit_price": "1,715.96",
+      "amount": "20,591.52"
+    },
+    {
+      "description": "Cotton swabs sterile 100",
+      "quantity": "21",
+      "unit_price": "461.41",
+      "amount": "9,689.61"
+    },
+    {
+      "description": "Nitrile exam gloves M 100 - grey",
+      "quantity": "10",
+      "unit_price": "444.84",
+      "amount": "4,448.40"
+    },
+    {
+      "description": "Examination couch roll - grey",
+      "quantity": "4",
+      "unit_price": "266.13",
+      "amount": "1,064.52"
+    },
+    {
+      "description": "Digital thermometer - small",
+      "quantity": "1",
+      "unit_price": "1,540.78",
+      "amount": "1,540.78"
+    },
+    {
+      "description": "Saline ampoules 20x10ml - blue",
+      "quantity": "17",
+      "unit_price": "969.16",
+      "amount": "16,475.72"
+    },
+    {
+      "description": "Nitrile exam gloves M 100 - large",
+      "quantity": "3",
+      "unit_price": "575.45",
+      "amount": "1,726.35"
+    },
+    {
+      "description": "Disposable aprons 100 - grey",
+      "quantity": "19",
+      "unit_price": "961.70",
+      "amount": "18,272.30"
+    },
+    {
+      "description": "Surgical masks IIR 50 - small",
+      "quantity": "19",
+      "unit_price": "459.62",
+      "amount": "8,732.78"
+    },
+    {
+      "description": "Nitrile exam gloves M 100 - grade A",
+      "quantity": "5",
+      "unit_price": "824.32",
+      "amount": "4,121.60"
+    },
+    {
+      "description": "Surgical masks IIR 50 - grade A",
+      "quantity": "7",
+      "unit_price": "821.55",
+      "amount": "5,750.85"
+    },
+    {
+      "description": "Saline ampoules 20x10ml - twin pack",
+      "quantity": "23",
+      "unit_price": "560.91",
+      "amount": "12,900.93"
+    }
+  ]
+}

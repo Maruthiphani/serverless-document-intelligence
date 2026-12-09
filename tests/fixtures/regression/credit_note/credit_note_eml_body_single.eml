@@ -1,0 +1,31 @@
+From: Jessamine Network Solutions Corp.
+ <noreply@jessamine-network-solutions-co.example>
+To: accounts@recipient.example
+Subject: Credit Note CN-2026-456
+Date: Mon, 16 Mar 2026 09:00:00 +0000
+Message-ID: <credit-note-cn-2026-456@fixtures.example>
+Content-Type: text/plain; charset="utf-8";
+ boundary="==credit-note-cn-2026-456=="
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+CREDIT NOTE
+Jessamine Network Solutions Corp.
+622 Kiln Road, Toronto, ON M5V 2T6
+
+Credit Note No: CN-2026-456
+Date: 2026-03-16
+Original Invoice: INV-2026-3948
+Customer: Wolfridge Hospitality Group Ltd.
+Reason: Short delivery credited
+Currency: CAD
+
+| Description | Qty | Unit Price | Amount |
+|---|---|---|---|
+| Headset noise cancelling | 21 | 184.32 | 3,870.72 |
+| SSD 1TB NVMe | 1 | 199.30 | 199.30 |
+| USB-C travel adapter | 4 | 62.34 | 249.36 |
+| 27in IPS monitor | 16 | 506.36 | 8,101.76 |
+Subtotal: 12,421.14
+HST 13%: 1,614.75
+Total Credit: 14,035.89

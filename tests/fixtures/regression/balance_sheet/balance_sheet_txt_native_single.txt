@@ -1,0 +1,48 @@
+STATEMENT OF FINANCIAL POSITION
+Yarrowby Holdings LLC
+As at Dec 31, 2025
+Amounts in USD
+
+
+Current assets
+|  | 2025 | 2024 |
+|---|---|---|
+| Cash and cash equivalents | 532,356 | 484,443 |
+| Trade receivables | 595,184 | 559,472 |
+| Inventories | 67,566 | 62,836 |
+| Prepayments | 540,155 | 604,973 |
+| Total current assets | 1,735,261 | 1,711,724 |
+
+Non-current assets
+|  | 2025 | 2024 |
+|---|---|---|
+| Property, plant and equipment | 535,583 | 503,448 |
+| Intangible assets | 571,114 | 508,291 |
+| Right-of-use assets | 328,664 | 361,530 |
+| Total non-current assets | 1,435,361 | 1,373,269 |
+| Total assets | 3,170,622 | 3,084,993 |
+
+Current liabilities
+|  | 2025 | 2024 |
+|---|---|---|
+| Trade payables | 175,694 | 147,582 |
+| Accrued expenses | 40,644 | 36,173 |
+| Current tax payable | 117,497 | 118,671 |
+| Short-term borrowings | 230,890 | 191,638 |
+| Total current liabilities | 564,725 | 494,064 |
+
+Non-current liabilities
+|  | 2025 | 2024 |
+|---|---|---|
+| Long-term borrowings | 481,816 | 438,452 |
+| Lease liabilities | 411,757 | 378,816 |
+| Total non-current liabilities | 893,573 | 817,268 |
+| Total liabilities | 1,458,298 | 1,311,332 |
+
+Equity
+|  | 2025 | 2024 |
+|---|---|---|
+| Share capital | 500,000 | 500,000 |
+| Retained earnings | 1,212,324 | 1,273,661 |
+| Total equity | 1,712,324 | 1,773,661 |
+| Total liabilities and equity | 3,170,622 | 3,084,993 |

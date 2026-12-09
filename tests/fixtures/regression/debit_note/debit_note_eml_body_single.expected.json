@@ -1,0 +1,47 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Yarrowby Medical Supplies Private Limited",
+    "debit_note_number": "DN-2026-753",
+    "debit_note_date": "2026-08-08",
+    "original_invoice_number": "INV-2026-4888",
+    "recipient_name": "Hollinbrook Architects LLP",
+    "reason": "Freight surcharge not invoiced",
+    "currency": "INR",
+    "subtotal": "1,02,881.91",
+    "tax_amount": "18,518.74",
+    "total_amount": "1,21,400.65"
+  },
+  "line_items": [
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "6",
+      "unit_price": "2,147.13",
+      "amount": "12,882.78"
+    },
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "24",
+      "unit_price": "806.66",
+      "amount": "19,359.84"
+    },
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "11",
+      "unit_price": "1,221.34",
+      "amount": "13,434.74"
+    },
+    {
+      "description": "Saline ampoules 20x10ml",
+      "quantity": "19",
+      "unit_price": "838.63",
+      "amount": "15,933.97"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "13",
+      "unit_price": "3,174.66",
+      "amount": "41,270.58"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Thornbury Engineering Inc.",
+    "credit_note_number": "CN-2026-507",
+    "credit_note_date": "2026-11-07",
+    "original_invoice_number": "INV-2026-3474",
+    "customer_name": "Marrowgate Hospitality Group Inc.",
+    "reason": "Goods returned damaged in transit",
+    "currency": "USD",
+    "subtotal": "463.40",
+    "tax_amount": "38.23",
+    "total_amount": "501.63"
+  },
+  "line_items": [
+    {
+      "description": "Steel shims assorted",
+      "quantity": "20",
+      "unit_price": "16.96",
+      "amount": "339.20"
+    },
+    {
+      "description": "Cable ties 300mm 100pk",
+      "quantity": "6",
+      "unit_price": "5.16",
+      "amount": "30.96"
+    },
+    {
+      "description": "Cutting disc 115mm",
+      "quantity": "18",
+      "unit_price": "2.54",
+      "amount": "45.72"
+    },
+    {
+      "description": "V-belt A42",
+      "quantity": "4",
+      "unit_price": "11.88",
+      "amount": "47.52"
+    }
+  ]
+}

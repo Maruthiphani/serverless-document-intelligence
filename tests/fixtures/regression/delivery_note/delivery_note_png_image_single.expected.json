@@ -1,0 +1,101 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Fernhollow Healthcare plc",
+    "delivery_note_number": "DN502886",
+    "delivery_date": "2026-03-18",
+    "po_number": "PO-49446",
+    "customer_name": "Corrowan Logistics Ltd",
+    "delivery_address": "224 Foundry Street, Glasgow G2 3BZ",
+    "carrier": "DPD Local",
+    "tracking_number": "X35789833813",
+    "total_packages": "2",
+    "total_quantity": "722",
+    "received_by": "Soren Nakagawa"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "ME35872",
+        "description": "Pulse oximeter - large",
+        "unit": "ea",
+        "ordered_qty": "13",
+        "delivered_qty": "13",
+        "backordered_qty": "0",
+        "batch_number": "B2679-65"
+      },
+      {
+        "item_code": "ME16220",
+        "description": "Cotton swabs sterile 100 - bulk",
+        "unit": "pk",
+        "ordered_qty": "102",
+        "delivered_qty": "102",
+        "backordered_qty": "0",
+        "batch_number": "B2654-18"
+      },
+      {
+        "item_code": "ME16852",
+        "description": "Sharps container 5L - blue",
+        "unit": "ea",
+        "ordered_qty": "107",
+        "delivered_qty": "107",
+        "backordered_qty": "0",
+        "batch_number": "B2648-32"
+      },
+      {
+        "item_code": "ME72612",
+        "description": "Sterile gauze 10x10 100 - small",
+        "unit": "pk",
+        "ordered_qty": "87",
+        "delivered_qty": "87",
+        "backordered_qty": "0",
+        "batch_number": "B2611-27"
+      },
+      {
+        "item_code": "ME23601",
+        "description": "Saline ampoules 20x10ml - large",
+        "unit": "pk",
+        "ordered_qty": "97",
+        "delivered_qty": "97",
+        "backordered_qty": "0",
+        "batch_number": "B2652-58"
+      },
+      {
+        "item_code": "ME61258",
+        "description": "Syringes 5ml 100 - twin pack",
+        "unit": "box",
+        "ordered_qty": "66",
+        "delivered_qty": "66",
+        "backordered_qty": "0",
+        "batch_number": "B2643-68"
+      },
+      {
+        "item_code": "ME76315",
+        "description": "Hand sanitiser 5L",
+        "unit": "ea",
+        "ordered_qty": "113",
+        "delivered_qty": "113",
+        "backordered_qty": "0",
+        "batch_number": "B2658-84"
+      },
+      {
+        "item_code": "ME14356",
+        "description": "Hand sanitiser 5L - twin pack",
+        "unit": "ea",
+        "ordered_qty": "112",
+        "delivered_qty": "112",
+        "backordered_qty": "0",
+        "batch_number": "B2683-59"
+      },
+      {
+        "item_code": "ME99744",
+        "description": "Nitrile exam gloves M 100 - twin pack",
+        "unit": "box",
+        "ordered_qty": "25",
+        "delivered_qty": "25",
+        "backordered_qty": "0",
+        "batch_number": "B2606-21"
+      }
+    ]
+  }
+}

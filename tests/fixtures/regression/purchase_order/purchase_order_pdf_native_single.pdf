@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2147 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (PURCHASE ORDER) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Bellmere Construction plc) Tj
+/F1 9 Tf 1 0 0 1 36.0 722.0 Tm (752 Ropewalk Lane, Leeds LS1 4DT) Tj
+/F1 9 Tf 1 0 0 1 36.0 706.0 Tm (PO Number) Tj
+/F1 9 Tf 1 0 0 1 200.0 706.0 Tm (PO-631259) Tj
+/F1 9 Tf 1 0 0 1 36.0 694.0 Tm (Order Date) Tj
+/F1 9 Tf 1 0 0 1 200.0 694.0 Tm (5 May 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 682.0 Tm (Required By) Tj
+/F1 9 Tf 1 0 0 1 200.0 682.0 Tm (23 May 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 670.0 Tm (Supplier) Tj
+/F1 9 Tf 1 0 0 1 200.0 670.0 Tm (Quillfeather Medical Supplies plc) Tj
+/F1 9 Tf 1 0 0 1 36.0 658.0 Tm (Currency) Tj
+/F1 9 Tf 1 0 0 1 200.0 658.0 Tm (GBP) Tj
+/F1 10 Tf 1 0 0 1 36.0 640.0 Tm (Order lines) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 626.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 163.0 626.0 Tm (Qty) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 626.0 Tm (Unit Price) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 626.0 Tm (Amount) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 612.0 Tm (Blood pressure cuff adult) Tj
+/F1 9.0 Tf 1 0 0 1 163.0 612.0 Tm (7) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 612.0 Tm (17.91) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 612.0 Tm (125.37) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 598.0 Tm (Pulse oximeter) Tj
+/F1 9.0 Tf 1 0 0 1 163.0 598.0 Tm (23) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 598.0 Tm (27.89) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 598.0 Tm (641.47) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 584.0 Tm (Sterile gauze 10x10 100) Tj
+/F1 9.0 Tf 1 0 0 1 163.0 584.0 Tm (7) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 584.0 Tm (7.16) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 584.0 Tm (50.12) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 570.0 Tm (Wound dressing 10cm) Tj
+/F1 9.0 Tf 1 0 0 1 163.0 570.0 Tm (18) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 570.0 Tm (10.73) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 570.0 Tm (193.14) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 554.0 Tm (Subtotal) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 554.0 Tm (1,010.10) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 538.0 Tm (Discount) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 538.0 Tm (50.51) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 522.0 Tm (VAT) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 522.0 Tm (191.92) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 506.0 Tm (Freight) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 506.0 Tm (51.71) Tj
+/F1 9.0 Tf 1 0 0 1 187.0 490.0 Tm (Order Total) Tj
+/F1 9.0 Tf 1 0 0 1 248.5 490.0 Tm (1,203.22) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002440 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2537
+%%EOF

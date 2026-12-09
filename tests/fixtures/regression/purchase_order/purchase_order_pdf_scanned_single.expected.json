@@ -1,0 +1,36 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Umberfield Retail DAC",
+    "po_number": "PO-822480",
+    "order_date": "2026-08-31",
+    "delivery_date": "2026-09-12",
+    "supplier_name": "Zephyrine Provisions DAC",
+    "currency": "EUR",
+    "subtotal": "793.82",
+    "discount_amount": "15.88",
+    "tax_amount": "178.93",
+    "shipping_amount": "64.39",
+    "total_amount": "1,021.26"
+  },
+  "line_items": [
+    {
+      "description": "Olive oil extra virgin 5L",
+      "quantity": "15",
+      "unit_price": "43.35",
+      "amount": "650.25"
+    },
+    {
+      "description": "Plain flour 16kg",
+      "quantity": "8",
+      "unit_price": "15.41",
+      "amount": "123.28"
+    },
+    {
+      "description": "Basmati rice 10kg",
+      "quantity": "1",
+      "unit_price": "20.29",
+      "amount": "20.29"
+    }
+  ]
+}

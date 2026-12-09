@@ -1,0 +1,35 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Verdance Print & Pack Pty Ltd",
+    "credit_note_number": "CN-2026-713",
+    "credit_note_date": "2026-11-01",
+    "original_invoice_number": "INV-2026-6138",
+    "customer_name": "Umberfield Construction Pty Ltd",
+    "reason": "Volume rebate Q3",
+    "currency": "AUD",
+    "subtotal": "485.97",
+    "tax_amount": "48.60",
+    "total_amount": "534.57"
+  },
+  "line_items": [
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "24",
+      "unit_price": "12.18",
+      "amount": "292.32"
+    },
+    {
+      "description": "Desk organiser mesh",
+      "quantity": "3",
+      "unit_price": "17.35",
+      "amount": "52.05"
+    },
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "8",
+      "unit_price": "17.70",
+      "amount": "141.60"
+    }
+  ]
+}

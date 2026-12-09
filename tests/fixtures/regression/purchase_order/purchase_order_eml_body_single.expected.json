@@ -1,0 +1,36 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Jessamine Construction Inc.",
+    "po_number": "PO-934778",
+    "order_date": "2026-06-18",
+    "delivery_date": "2026-07-09",
+    "supplier_name": "Saltmarsh Catering Supplies Inc.",
+    "currency": "CAD",
+    "subtotal": "722.96",
+    "discount_amount": "14.46",
+    "tax_amount": "92.11",
+    "shipping_amount": "56.84",
+    "total_amount": "857.45"
+  },
+  "line_items": [
+    {
+      "description": "Plain flour 16kg",
+      "quantity": "23",
+      "unit_price": "20.01",
+      "amount": "460.23"
+    },
+    {
+      "description": "Sea salt flakes 1kg",
+      "quantity": "16",
+      "unit_price": "12.05",
+      "amount": "192.80"
+    },
+    {
+      "description": "Unsalted butter 250g",
+      "quantity": "21",
+      "unit_price": "3.33",
+      "amount": "69.93"
+    }
+  ]
+}

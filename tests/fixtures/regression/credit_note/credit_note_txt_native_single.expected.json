@@ -1,0 +1,47 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Netherby Network Solutions Ltd",
+    "credit_note_number": "CN-2026-906",
+    "credit_note_date": "2026-06-08",
+    "original_invoice_number": "INV-2026-4973",
+    "customer_name": "Yarrowby Logistics Ltd",
+    "reason": "Pricing error on original invoice",
+    "currency": "GBP",
+    "subtotal": "3,127.28",
+    "tax_amount": "625.46",
+    "total_amount": "3,752.74"
+  },
+  "line_items": [
+    {
+      "description": "USB-C travel adapter",
+      "quantity": "1",
+      "unit_price": "22.38",
+      "amount": "22.38"
+    },
+    {
+      "description": "Helpdesk support",
+      "quantity": "9",
+      "unit_price": "80.15",
+      "amount": "721.35"
+    },
+    {
+      "description": "Network cabling install",
+      "quantity": "10",
+      "unit_price": "48.47",
+      "amount": "484.70"
+    },
+    {
+      "description": "Endpoint security licence 12m",
+      "quantity": "7",
+      "unit_price": "30.71",
+      "amount": "214.97"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "11",
+      "unit_price": "153.08",
+      "amount": "1,683.88"
+    }
+  ]
+}

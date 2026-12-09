@@ -1,0 +1,43 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Fernhollow Logistics LLP",
+    "merchant_address": "175 Weaver Way, Bengaluru 560001",
+    "receipt_number": "01-50565",
+    "transaction_date": "2026-10-31",
+    "currency": "INR",
+    "subtotal": "75,696.51",
+    "discount_amount": "3,784.83",
+    "tax_amount": "12,944.10",
+    "total_amount": "84,855.78",
+    "payment_method": "Cash",
+    "amount_tendered": "85,490.00",
+    "change_due": "634.22"
+  },
+  "line_items": [
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "14",
+      "unit_price": "1,150.73",
+      "amount": "16,110.22"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "19",
+      "unit_price": "965.18",
+      "amount": "18,338.42"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "15",
+      "unit_price": "2,265.97",
+      "amount": "33,989.55"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "9",
+      "unit_price": "806.48",
+      "amount": "7,258.32"
+    }
+  ]
+}

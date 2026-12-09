@@ -1,0 +1,84 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Orchardine Digital Services DAC",
+    "report_date": "2026-09-08",
+    "currency": "EUR",
+    "total_refunds": "700.27",
+    "refund_count": "10"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-09-03",
+        "receipt_number": "586-34862",
+        "item": "Cloud backup 500GB monthly",
+        "reason": "Duplicate charge",
+        "amount": "135.32"
+      },
+      {
+        "date": "2026-09-04",
+        "receipt_number": "343-35713",
+        "item": "SSD 1TB NVMe",
+        "reason": "Faulty",
+        "amount": "72.83"
+      },
+      {
+        "date": "2026-09-04",
+        "receipt_number": "417-53524",
+        "item": "USB-C travel adapter",
+        "reason": "Faulty",
+        "amount": "63.38"
+      },
+      {
+        "date": "2026-09-06",
+        "receipt_number": "149-59681",
+        "item": "Wireless access point",
+        "reason": "Changed mind",
+        "amount": "25.42"
+      },
+      {
+        "date": "2026-09-07",
+        "receipt_number": "873-81366",
+        "item": "27in IPS monitor",
+        "reason": "Changed mind",
+        "amount": "110.03"
+      },
+      {
+        "date": "2026-09-07",
+        "receipt_number": "140-32792",
+        "item": "Managed switch 24-port",
+        "reason": "Duplicate charge",
+        "amount": "32.73"
+      },
+      {
+        "date": "2026-09-07",
+        "receipt_number": "894-97738",
+        "item": "Laser printer toner",
+        "reason": "Wrong size",
+        "amount": "45.69"
+      },
+      {
+        "date": "2026-09-07",
+        "receipt_number": "498-41705",
+        "item": "Managed switch 24-port",
+        "reason": "Changed mind",
+        "amount": "19.18"
+      },
+      {
+        "date": "2026-09-07",
+        "receipt_number": "706-52311",
+        "item": "Laptop docking station",
+        "reason": "Faulty",
+        "amount": "79.46"
+      },
+      {
+        "date": "2026-09-08",
+        "receipt_number": "838-44313",
+        "item": "USB-C travel adapter",
+        "reason": "Damaged",
+        "amount": "116.23"
+      }
+    ]
+  }
+}

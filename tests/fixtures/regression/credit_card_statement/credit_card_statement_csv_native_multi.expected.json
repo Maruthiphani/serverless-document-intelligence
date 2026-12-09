@@ -1,0 +1,374 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Ivorydale Card Services",
+    "cardholder_name": "Celeste Fairbrother",
+    "card_number": "XXXX XXXX XXXX 8177",
+    "statement_date": "2026-02-28",
+    "payment_due_date": "2026-03-21",
+    "currency": "GBP",
+    "previous_balance": "1,297.38",
+    "payments_credits": "518.95",
+    "purchases_total": "4,622.67",
+    "fees_total": "0.00",
+    "interest_total": "14.79",
+    "new_balance": "5,415.89",
+    "minimum_payment": "162.48",
+    "credit_limit": "9,600.00",
+    "available_credit": "4,184.11"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-02-01",
+        "description": "Yarrowby Fuel",
+        "amount": "67.99",
+        "posting_date": "2026-02-02",
+        "reference": "TX74636735"
+      },
+      {
+        "date": "2026-02-01",
+        "description": "Rookwell Hardware",
+        "amount": "21.77",
+        "posting_date": "2026-02-02",
+        "reference": "TX39508223"
+      },
+      {
+        "date": "2026-02-01",
+        "description": "Bellmere Air",
+        "amount": "165.65",
+        "posting_date": "2026-02-02",
+        "reference": "TX90367174"
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Marrowgate Pharmacy",
+        "amount": "165.11",
+        "posting_date": "2026-02-04",
+        "reference": "TX63961237"
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Jessamine Cafe",
+        "amount": "91.37",
+        "posting_date": "2026-02-04",
+        "reference": "TX80874039"
+      },
+      {
+        "date": "2026-02-03",
+        "description": "Pellucid Books",
+        "amount": "191.69",
+        "posting_date": "2026-02-04",
+        "reference": "TX36014365"
+      },
+      {
+        "date": "2026-02-04",
+        "description": "Corrowan Books",
+        "amount": "152.66",
+        "posting_date": "2026-02-05",
+        "reference": "TX80208719"
+      },
+      {
+        "date": "2026-02-04",
+        "description": "Silverbirch Fuel",
+        "amount": "52.44",
+        "posting_date": "2026-02-05",
+        "reference": "TX59790109"
+      },
+      {
+        "date": "2026-02-05",
+        "description": "Bellmere Pharmacy",
+        "amount": "198.23",
+        "posting_date": "2026-02-06",
+        "reference": "TX22116729"
+      },
+      {
+        "date": "2026-02-06",
+        "description": "Ashcombe Air",
+        "amount": "82.91",
+        "posting_date": "2026-02-07",
+        "reference": "TX33628375"
+      },
+      {
+        "date": "2026-02-07",
+        "description": "Payment received - thank you",
+        "amount": "-518.95",
+        "posting_date": "2026-02-08",
+        "reference": "TX67080287"
+      },
+      {
+        "date": "2026-02-07",
+        "description": "Quillfeather Fuel",
+        "amount": "65.67",
+        "posting_date": "2026-02-08",
+        "reference": "TX99704850"
+      },
+      {
+        "date": "2026-02-07",
+        "description": "Tarnwick Hotels",
+        "amount": "38.19",
+        "posting_date": "2026-02-08",
+        "reference": "TX70330886"
+      },
+      {
+        "date": "2026-02-07",
+        "description": "Duskvale Hotels",
+        "amount": "16.92",
+        "posting_date": "2026-02-08",
+        "reference": "TX52307058"
+      },
+      {
+        "date": "2026-02-07",
+        "description": "Upland Cafe",
+        "amount": "113.05",
+        "posting_date": "2026-02-08",
+        "reference": "TX98764666"
+      },
+      {
+        "date": "2026-02-08",
+        "description": "Netherby Books",
+        "amount": "131.41",
+        "posting_date": "2026-02-09",
+        "reference": "TX39451225"
+      },
+      {
+        "date": "2026-02-08",
+        "description": "Fernhollow Fuel",
+        "amount": "53.88",
+        "posting_date": "2026-02-09",
+        "reference": "TX52807337"
+      },
+      {
+        "date": "2026-02-09",
+        "description": "Orchardine Books",
+        "amount": "118.44",
+        "posting_date": "2026-02-10",
+        "reference": "TX45726886"
+      },
+      {
+        "date": "2026-02-10",
+        "description": "Emberline Books",
+        "amount": "24.07",
+        "posting_date": "2026-02-11",
+        "reference": "TX26381284"
+      },
+      {
+        "date": "2026-02-11",
+        "description": "Wexcombe Air",
+        "amount": "168.96",
+        "posting_date": "2026-02-12",
+        "reference": "TX49396199"
+      },
+      {
+        "date": "2026-02-11",
+        "description": "Saltmarsh Pharmacy",
+        "amount": "168.83",
+        "posting_date": "2026-02-12",
+        "reference": "TX53231240"
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Netherby Air",
+        "amount": "203.67",
+        "posting_date": "2026-02-14",
+        "reference": "TX83128529"
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Wexcombe Hardware",
+        "amount": "23.16",
+        "posting_date": "2026-02-14",
+        "reference": "TX76218498"
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Wolfridge Hotels",
+        "amount": "87.63",
+        "posting_date": "2026-02-14",
+        "reference": "TX62989107"
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Pellucid Market",
+        "amount": "8.21",
+        "posting_date": "2026-02-14",
+        "reference": "TX15451077"
+      },
+      {
+        "date": "2026-02-13",
+        "description": "Emberline Pharmacy",
+        "amount": "96.42",
+        "posting_date": "2026-02-14",
+        "reference": "TX78220299"
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Wolfridge Hotels",
+        "amount": "59.12",
+        "posting_date": "2026-02-15",
+        "reference": "TX81628694"
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Corrowan Cafe",
+        "amount": "172.76",
+        "posting_date": "2026-02-15",
+        "reference": "TX91756516"
+      },
+      {
+        "date": "2026-02-14",
+        "description": "Wolfridge Air",
+        "amount": "156.47",
+        "posting_date": "2026-02-15",
+        "reference": "TX51515746"
+      },
+      {
+        "date": "2026-02-16",
+        "description": "Fernhollow Books",
+        "amount": "18.86",
+        "posting_date": "2026-02-17",
+        "reference": "TX86564321"
+      },
+      {
+        "date": "2026-02-16",
+        "description": "Yarrowby Market",
+        "amount": "9.37",
+        "posting_date": "2026-02-17",
+        "reference": "TX41084316"
+      },
+      {
+        "date": "2026-02-16",
+        "description": "Silverbirch Market",
+        "amount": "109.47",
+        "posting_date": "2026-02-17",
+        "reference": "TX51685119"
+      },
+      {
+        "date": "2026-02-16",
+        "description": "Tarnwick Pharmacy",
+        "amount": "5.21",
+        "posting_date": "2026-02-17",
+        "reference": "TX96013400"
+      },
+      {
+        "date": "2026-02-17",
+        "description": "Wolfridge Fuel",
+        "amount": "68.70",
+        "posting_date": "2026-02-18",
+        "reference": "TX95996036"
+      },
+      {
+        "date": "2026-02-17",
+        "description": "Kilnmoor Cafe",
+        "amount": "151.64",
+        "posting_date": "2026-02-18",
+        "reference": "TX43220100"
+      },
+      {
+        "date": "2026-02-18",
+        "description": "Vantor Books",
+        "amount": "98.42",
+        "posting_date": "2026-02-19",
+        "reference": "TX95157450"
+      },
+      {
+        "date": "2026-02-19",
+        "description": "Umberfield Market",
+        "amount": "111.56",
+        "posting_date": "2026-02-20",
+        "reference": "TX39498907"
+      },
+      {
+        "date": "2026-02-19",
+        "description": "Wexcombe Fuel",
+        "amount": "104.09",
+        "posting_date": "2026-02-20",
+        "reference": "TX83340550"
+      },
+      {
+        "date": "2026-02-19",
+        "description": "Corrowan Air",
+        "amount": "26.17",
+        "posting_date": "2026-02-20",
+        "reference": "TX21657228"
+      },
+      {
+        "date": "2026-02-19",
+        "description": "Ivorydale Cafe",
+        "amount": "123.11",
+        "posting_date": "2026-02-20",
+        "reference": "TX15938984"
+      },
+      {
+        "date": "2026-02-20",
+        "description": "Kilnmoor Fuel",
+        "amount": "201.25",
+        "posting_date": "2026-02-21",
+        "reference": "TX75748467"
+      },
+      {
+        "date": "2026-02-21",
+        "description": "Kilnmoor Books",
+        "amount": "47.37",
+        "posting_date": "2026-02-22",
+        "reference": "TX32305983"
+      },
+      {
+        "date": "2026-02-21",
+        "description": "Thornbury Pharmacy",
+        "amount": "54.99",
+        "posting_date": "2026-02-22",
+        "reference": "TX95414280"
+      },
+      {
+        "date": "2026-02-23",
+        "description": "Kilnmoor Fuel",
+        "amount": "105.44",
+        "posting_date": "2026-02-24",
+        "reference": "TX96020406"
+      },
+      {
+        "date": "2026-02-23",
+        "description": "Upland Fuel",
+        "amount": "149.97",
+        "posting_date": "2026-02-24",
+        "reference": "TX20701960"
+      },
+      {
+        "date": "2026-02-24",
+        "description": "Verdance Pharmacy",
+        "amount": "114.39",
+        "posting_date": "2026-02-25",
+        "reference": "TX38604282"
+      },
+      {
+        "date": "2026-02-25",
+        "description": "Quillfeather Books",
+        "amount": "50.87",
+        "posting_date": "2026-02-26",
+        "reference": "TX28919451"
+      },
+      {
+        "date": "2026-02-25",
+        "description": "Pellucid Air",
+        "amount": "77.19",
+        "posting_date": "2026-02-26",
+        "reference": "TX57333247"
+      },
+      {
+        "date": "2026-02-26",
+        "description": "Ivorydale Books",
+        "amount": "97.92",
+        "posting_date": "2026-02-27",
+        "reference": "TX44002529"
+      },
+      {
+        "date": "2026-02-28",
+        "description": "Interest charge on purchases",
+        "amount": "14.79",
+        "posting_date": "2026-03-01",
+        "reference": "TX98832438"
+      }
+    ]
+  }
+}

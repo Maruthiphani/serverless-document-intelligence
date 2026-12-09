@@ -1,0 +1,60 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Glenmara Construction Ltd.",
+    "po_number": "PO-431426",
+    "order_date": "2026-03-31",
+    "delivery_date": "2026-04-08",
+    "supplier_name": "Hollinbrook Clinical Products Corp.",
+    "currency": "CAD",
+    "subtotal": "1,253.60",
+    "discount_amount": "62.68",
+    "tax_amount": "154.82",
+    "shipping_amount": "122.81",
+    "total_amount": "1,468.55"
+  },
+  "line_items": [
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "13",
+      "unit_price": "13.00",
+      "amount": "169.00"
+    },
+    {
+      "description": "Saline ampoules 20x10ml",
+      "quantity": "1",
+      "unit_price": "15.32",
+      "amount": "15.32"
+    },
+    {
+      "description": "Surgical masks IIR 50",
+      "quantity": "15",
+      "unit_price": "7.43",
+      "amount": "111.45"
+    },
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "9",
+      "unit_price": "58.96",
+      "amount": "530.64"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "14",
+      "unit_price": "9.73",
+      "amount": "136.22"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "15",
+      "unit_price": "15.47",
+      "amount": "232.05"
+    },
+    {
+      "description": "Nitrile exam gloves M 100",
+      "quantity": "6",
+      "unit_price": "9.82",
+      "amount": "58.92"
+    }
+  ]
+}

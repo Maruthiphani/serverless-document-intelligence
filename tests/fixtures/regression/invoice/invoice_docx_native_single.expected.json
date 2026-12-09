@@ -1,0 +1,60 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Hollinbrook Print & Pack Ltd",
+    "vendor_address": "61 Tanner Way, Glasgow G2 3BZ",
+    "invoice_number": "INV-2026-1230",
+    "invoice_date": "2026-05-18",
+    "due_date": "2026-07-02",
+    "purchase_order_number": "PO-70904",
+    "customer_name": "Netherby Construction Ltd",
+    "currency": "GBP",
+    "subtotal": "882.32",
+    "tax_amount": "176.46",
+    "total_amount": "1,058.78"
+  },
+  "line_items": [
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "8",
+      "unit_price": "24.90",
+      "amount": "199.20"
+    },
+    {
+      "description": "Lever arch files",
+      "quantity": "11",
+      "unit_price": "9.52",
+      "amount": "104.72"
+    },
+    {
+      "description": "Envelopes C4 250",
+      "quantity": "7",
+      "unit_price": "14.02",
+      "amount": "98.14"
+    },
+    {
+      "description": "Laminating pouches A4",
+      "quantity": "7",
+      "unit_price": "10.03",
+      "amount": "70.21"
+    },
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "23",
+      "unit_price": "9.06",
+      "amount": "208.38"
+    },
+    {
+      "description": "Monitor riser",
+      "quantity": "5",
+      "unit_price": "20.57",
+      "amount": "102.85"
+    },
+    {
+      "description": "Label tape 12mm",
+      "quantity": "9",
+      "unit_price": "10.98",
+      "amount": "98.82"
+    }
+  ]
+}

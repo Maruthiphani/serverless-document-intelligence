@@ -1,0 +1,27 @@
+SAHYADRI CO-OPERATIVE BANK LTD
+Shivaji Nagar Branch, Pune 411005
+Statement of Account
+
+Account Name: Kavya Traders
+Account No: XXXXXX4417
+Statement Period: 01-Nov-2026 to 30-Nov-2026
+Currency: INR
+Opening Balance: 45,210.00 Cr
+
+Date | Narration | Chq/Ref No | Withdrawal | Deposit | Balance
+01-Nov-2026 | NEFT IN SHAH ENTERPRISES | NEFT88120 |  | 1,25,000.00 | 1,70,210.00 Cr
+03-Nov-2026 | RTGS OUT MAHALAXMI STEEL | RTGS55102 | 1,48,500.00 |  | 21,710.00 Cr
+05-Nov-2026 | UPI ELECTRICITY BOARD | UPI331870 | 6,420.00 |  | 15,290.00 Cr
+08-Nov-2026 | CHQ PAID VENDOR 104522 | CHQ104522 | 18,250.00 |  | 2,960.00 Dr
+11-Nov-2026 | NEFT IN PATIL DISTRIBUTORS | NEFT88311 |  | 32,000.00 | 29,040.00 Cr
+15-Nov-2026 | GST PAYMENT | GST77120 | 41,760.50 |  | 12,720.50 Dr
+18-Nov-2026 | CASH DEPOSIT BRANCH | CSH20118 |  | 50,000.00 | 37,279.50 Cr
+22-Nov-2026 | SALARY TRANSFER BATCH | SAL11202 | 38,400.00 |  | 1,120.50 Dr
+26-Nov-2026 | NEFT IN KULKARNI AND SONS | NEFT88602 |  | 61,875.25 | 60,754.75 Cr
+29-Nov-2026 | BANK CHARGES | CHG00291 | 354.00 |  | 60,400.75 Cr
+
+Total Withdrawals: 2,53,684.50
+Total Deposits: 2,68,875.25
+Closing Balance: 60,400.75 Cr
+
+This is a computer generated statement and does not require a signature.

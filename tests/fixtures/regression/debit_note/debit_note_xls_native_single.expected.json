@@ -1,0 +1,41 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Umberfield Fine Foods Inc.",
+    "debit_note_number": "DN-2026-730",
+    "debit_note_date": "2026-02-03",
+    "original_invoice_number": "INV-2026-2382",
+    "recipient_name": "Larchmont Construction Corp.",
+    "reason": "Price variance on contract rate",
+    "currency": "USD",
+    "subtotal": "919.61",
+    "tax_amount": "75.87",
+    "total_amount": "995.48"
+  },
+  "line_items": [
+    {
+      "description": "Olive oil extra virgin 5L",
+      "quantity": "13",
+      "unit_price": "30.14",
+      "amount": "391.82"
+    },
+    {
+      "description": "Plain flour 16kg",
+      "quantity": "3",
+      "unit_price": "18.09",
+      "amount": "54.27"
+    },
+    {
+      "description": "Parmesan wedge 1kg",
+      "quantity": "11",
+      "unit_price": "27.83",
+      "amount": "306.13"
+    },
+    {
+      "description": "Smoked paprika 500g",
+      "quantity": "19",
+      "unit_price": "8.81",
+      "amount": "167.39"
+    }
+  ]
+}

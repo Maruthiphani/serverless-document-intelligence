@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Glenmara Construction Inc.",
+    "currency": "CAD",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "681,342",
+    "net_cash_investing": "-511,503",
+    "net_cash_financing": "-287,422",
+    "fx_effect": "-7,054",
+    "net_change_in_cash": "-124,637",
+    "cash_beginning": "614,123",
+    "cash_end": "489,486"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "624,659",
+        "prior_amount": "668,385"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "224,278",
+        "prior_amount": "201,850"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-87,177",
+        "prior_amount": "-83,689"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "41,183",
+        "prior_amount": "35,005"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "11,728",
+        "prior_amount": "12,900"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-133,329",
+        "prior_amount": "-145,328"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-540,397",
+        "prior_amount": "-556,608"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "24,431",
+        "prior_amount": "23,942"
+      },
+      {
+        "description": "Interest received",
+        "amount": "4,463",
+        "prior_amount": "3,570"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "134,164",
+        "prior_amount": "122,089"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-277,363",
+        "prior_amount": "-280,136"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-72,201",
+        "prior_amount": "-58,482"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-72,022",
+        "prior_amount": "-59,058"
+      }
+    ]
+  }
+}

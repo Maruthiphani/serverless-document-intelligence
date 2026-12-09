@@ -1,0 +1,30 @@
+From: Kestrel Gadgets <receipts@kestrel-gadgets.example>
+To: customer@example.invalid
+Subject: Your Kestrel Gadgets receipt KG-448120
+Date: Fri, 27 Nov 2026 10:05:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi Sam,
+
+Thanks for your order - here is your receipt.
+
+Kestrel Gadgets Ltd
+Unit 4, Wharf Street, Leeds LS2 7EQ
+
+Receipt no: KG-448120
+Order date: 27 November 2026
+Currency: GBP
+
+  Slim phone case         x1   GBP   12.99
+  USB-C cable 2m          x2   GBP   17.00
+
+  Subtotal:          GBP 29.99
+  Delivery:          FREE
+  Total paid:        GBP 29.99
+  (includes VAT 20%: GBP 5.00)
+
+Paid with Mastercard ending 2291
+
+Questions? Reply to this email.

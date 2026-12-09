@@ -1,0 +1,63 @@
+TRANSACTION JOURNAL
+Bellmere Office Supplies LLP
+Date,28-Mar-2026
+Currency,INR
+
+Time,Receipt,Type,Tender,Amount
+07:21,R73855,sale,Mobile,"7,629.33"
+07:29,R73856,sale,Card,822.85
+07:34,R73857,sale,Card,"3,119.98"
+07:56,R73858,sale,Cash,"9,352.92"
+08:04,R73859,sale,Cash,"11,153.25"
+08:19,R73860,sale,Mobile,"4,216.47"
+08:22,R73861,refund,Card,"-8,229.91"
+08:43,R73862,sale,Card,"10,270.19"
+09:33,R73863,sale,Cash,"6,078.47"
+09:55,R73864,sale,Cash,"8,680.70"
+10:02,R73865,sale,Mobile,"7,007.82"
+10:06,R73866,sale,Cash,"2,549.63"
+10:35,R73867,sale,Mobile,"9,705.02"
+11:26,R73868,refund,Mobile,"-4,627.74"
+11:31,R73869,sale,Mobile,"8,543.38"
+11:45,R73870,return,Card,"-9,777.07"
+11:46,R73871,sale,Mobile,"3,721.87"
+12:04,R73872,refund,Cash,"-7,030.67"
+12:05,R73873,sale,Mobile,897.11
+12:17,R73874,sale,Mobile,"4,137.02"
+12:57,R73875,sale,Mobile,"11,013.43"
+13:04,R73876,sale,Mobile,"5,350.71"
+13:12,R73877,sale,Mobile,"7,863.47"
+13:25,R73878,sale,Mobile,"1,257.12"
+13:52,R73879,sale,Cash,"6,344.43"
+14:22,R73880,sale,Mobile,"10,544.69"
+14:41,R73881,refund,Cash,"-2,103.36"
+15:22,R73882,return,Cash,"-5,980.02"
+15:33,R73883,refund,Cash,"-2,728.95"
+15:50,R73884,sale,Cash,"7,300.35"
+15:58,R73885,sale,Mobile,"4,465.22"
+16:27,R73886,sale,Mobile,"3,206.57"
+16:33,R73887,sale,Mobile,959.21
+16:41,R73888,sale,Cash,"6,898.26"
+16:54,R73889,sale,Card,428.37
+17:00,R73890,sale,Card,"4,760.37"
+17:14,R73891,sale,Card,"10,211.51"
+17:47,R73892,sale,Mobile,"7,749.93"
+18:10,R73893,return,Mobile,"-2,919.70"
+18:24,R73894,sale,Mobile,"2,127.74"
+18:35,R73895,sale,Card,"4,654.10"
+18:50,R73896,sale,Cash,"4,067.91"
+18:56,R73897,sale,Cash,"1,449.55"
+19:25,R73898,sale,Card,"7,676.23"
+19:51,R73899,return,Card,"-5,925.86"
+20:12,R73900,return,Card,"-9,951.49"
+20:13,R73901,sale,Mobile,"10,053.43"
+20:17,R73902,return,Cash,"-11,373.97"
+20:25,R73903,sale,Card,"5,539.54"
+20:42,R73904,sale,Cash,"4,191.18"
+20:52,R73905,return,Mobile,"-3,353.23"
+
+Summary
+Total Sales,"2,25,999.33"
+Total Refunds,"74,001.97"
+Net Total,"1,51,997.36"
+Transactions,51

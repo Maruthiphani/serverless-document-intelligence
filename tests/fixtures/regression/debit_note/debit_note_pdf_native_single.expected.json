@@ -1,0 +1,29 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Verdance Catering Supplies Pvt Ltd",
+    "debit_note_number": "DN-2026-484",
+    "debit_note_date": "2026-10-19",
+    "original_invoice_number": "INV-2026-2187",
+    "recipient_name": "Corrowan Property Services Private Limited",
+    "reason": "Price variance on contract rate",
+    "currency": "INR",
+    "subtotal": "52,601.61",
+    "tax_amount": "9,468.29",
+    "total_amount": "62,069.90"
+  },
+  "line_items": [
+    {
+      "description": "Dark chocolate 70% 2.5kg",
+      "quantity": "24",
+      "unit_price": "2,109.09",
+      "amount": "50,618.16"
+    },
+    {
+      "description": "Tinned tomatoes 2.5kg",
+      "quantity": "5",
+      "unit_price": "396.69",
+      "amount": "1,983.45"
+    }
+  ]
+}

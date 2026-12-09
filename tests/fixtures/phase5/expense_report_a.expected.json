@@ -1,0 +1,104 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Dana Whitfield",
+    "employee_id": "E-10482",
+    "report_number": "EXP-2026-0381",
+    "report_date": "2026-11-09",
+    "period_start": "2026-11-02",
+    "period_end": "2026-11-06",
+    "department": "Solutions Engineering",
+    "approver": "Marcus Lee",
+    "currency": "USD",
+    "subtotal": "1,755.75",
+    "tax_total": "63.16",
+    "total_expenses": "1,818.91",
+    "non_reimbursable_total": "1,107.60",
+    "advance_amount": "300.00",
+    "amount_due": "411.31"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-11-02",
+        "category": "Airfare",
+        "description": "Delta Air Lines",
+        "amount": "412.60",
+        "tax": "0.00",
+        "total": "412.60",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-11-03",
+        "category": "Lodging",
+        "description": "Harbor View Hotel",
+        "amount": "537.00",
+        "tax": "64.44",
+        "total": "601.44",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-11-03",
+        "category": "Meals",
+        "description": "Blue Fin Grill",
+        "amount": "86.40",
+        "tax": "7.56",
+        "total": "93.96",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-11-04",
+        "category": "Ground transport",
+        "description": "Metro Cab Co",
+        "amount": "38.50",
+        "tax": "0.00",
+        "total": "38.50",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-11-04",
+        "category": "Meals",
+        "description": "Corner Deli",
+        "amount": "21.75",
+        "tax": "1.90",
+        "total": "23.65",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-11-05",
+        "category": "Conference fee",
+        "description": "DevSummit 2026",
+        "amount": "695.00",
+        "tax": "0.00",
+        "total": "695.00",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-11-06",
+        "category": "Lodging",
+        "description": "Harbor View Hotel refund",
+        "amount": "-89.50",
+        "tax": "-10.74",
+        "total": "-100.24",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-11-06",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "54.00",
+        "tax": "0.00",
+        "total": "54.00",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Zephyrine Provisions Ltd",
+    "report_date": "2026-10-21",
+    "currency": "GBP",
+    "total_sales": "969.43",
+    "total_refunds": "88.26",
+    "net_total": "881.17",
+    "transaction_count": "16"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "07:05",
+        "receipt_number": "R51298",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "91.64"
+      },
+      {
+        "time": "07:07",
+        "receipt_number": "R51299",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "78.67"
+      },
+      {
+        "time": "07:57",
+        "receipt_number": "R51300",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "82.79"
+      },
+      {
+        "time": "09:42",
+        "receipt_number": "R51301",
+        "type": "refund",
+        "payment_method": "Cash",
+        "amount": "-88.26"
+      },
+      {
+        "time": "10:14",
+        "receipt_number": "R51302",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "110.20"
+      },
+      {
+        "time": "10:22",
+        "receipt_number": "R51303",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "62.21"
+      },
+      {
+        "time": "12:02",
+        "receipt_number": "R51304",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "2.77"
+      },
+      {
+        "time": "14:47",
+        "receipt_number": "R51305",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "18.09"
+      },
+      {
+        "time": "15:05",
+        "receipt_number": "R51306",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "33.80"
+      },
+      {
+        "time": "16:19",
+        "receipt_number": "R51307",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "88.85"
+      },
+      {
+        "time": "17:13",
+        "receipt_number": "R51308",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "61.29"
+      },
+      {
+        "time": "17:52",
+        "receipt_number": "R51309",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "23.58"
+      },
+      {
+        "time": "17:53",
+        "receipt_number": "R51310",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "82.53"
+      },
+      {
+        "time": "18:32",
+        "receipt_number": "R51311",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "46.78"
+      },
+      {
+        "time": "20:12",
+        "receipt_number": "R51312",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "79.21"
+      },
+      {
+        "time": "20:56",
+        "receipt_number": "R51313",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "107.02"
+      }
+    ]
+  }
+}

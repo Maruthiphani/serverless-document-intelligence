@@ -1,0 +1,97 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Corrowan Office Supplies DAC",
+    "delivery_note_number": "DN401145",
+    "delivery_date": "2026-06-08",
+    "po_number": "PO-68505",
+    "customer_name": "Zephyrine Architects DAC",
+    "delivery_address": "6 Wharf Avenue, Cork T12 R2NC",
+    "carrier": "An Post Parcels",
+    "tracking_number": "J39046066587",
+    "total_packages": "2",
+    "total_quantity": "360",
+    "received_by": "Viktor Rathbone"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "OF74258",
+        "description": "Ergonomic footrest - small",
+        "unit": "ea",
+        "ordered_qty": "21",
+        "delivered_qty": "21",
+        "backordered_qty": "0",
+        "batch_number": "B2609-69",
+        "rejected_qty": "1",
+        "accepted_qty": "20"
+      },
+      {
+        "item_code": "OF35106",
+        "description": "Ergonomic footrest",
+        "unit": "ea",
+        "ordered_qty": "8",
+        "delivered_qty": "8",
+        "backordered_qty": "0",
+        "batch_number": "B2628-99",
+        "rejected_qty": "2",
+        "accepted_qty": "6"
+      },
+      {
+        "item_code": "OF49415",
+        "description": "A4 copier paper 80gsm - bulk",
+        "unit": "box",
+        "ordered_qty": "44",
+        "delivered_qty": "44",
+        "backordered_qty": "0",
+        "batch_number": "B2698-79",
+        "rejected_qty": "0",
+        "accepted_qty": "44"
+      },
+      {
+        "item_code": "OF38067",
+        "description": "Sticky notes 76x76 12pk - bulk",
+        "unit": "pk",
+        "ordered_qty": "73",
+        "delivered_qty": "73",
+        "backordered_qty": "0",
+        "batch_number": "B2692-54",
+        "rejected_qty": "2",
+        "accepted_qty": "71"
+      },
+      {
+        "item_code": "OF92086",
+        "description": "Shredder bags 100pk - large",
+        "unit": "pk",
+        "ordered_qty": "54",
+        "delivered_qty": "54",
+        "backordered_qty": "0",
+        "batch_number": "B2618-18",
+        "rejected_qty": "0",
+        "accepted_qty": "54"
+      },
+      {
+        "item_code": "OF55033",
+        "description": "Envelopes C4 250 - grey",
+        "unit": "box",
+        "ordered_qty": "65",
+        "delivered_qty": "65",
+        "backordered_qty": "0",
+        "batch_number": "B2692-76",
+        "rejected_qty": "1",
+        "accepted_qty": "64"
+      },
+      {
+        "item_code": "OF77336",
+        "description": "Sticky notes 76x76 12pk - grade A",
+        "unit": "pk",
+        "ordered_qty": "95",
+        "delivered_qty": "95",
+        "backordered_qty": "0",
+        "batch_number": "B2641-73",
+        "rejected_qty": "2",
+        "accepted_qty": "93"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Saltmarsh Digital Services LLC",
+    "vendor_address": "875 Kiln Road, Raleigh, NC 27601",
+    "invoice_number": "INV-2026-4608",
+    "invoice_date": "2026-10-01",
+    "due_date": "2026-10-15",
+    "purchase_order_number": "PO-77062",
+    "customer_name": "Umberfield Architects Inc.",
+    "currency": "USD",
+    "subtotal": "26,452.23",
+    "tax_amount": "2,182.31",
+    "total_amount": "28,634.54"
+  },
+  "line_items": [
+    {
+      "description": "Rack UPS 1500VA",
+      "quantity": "24",
+      "unit_price": "765.68",
+      "amount": "18,376.32"
+    },
+    {
+      "description": "Wireless keyboard and mouse",
+      "quantity": "3",
+      "unit_price": "62.88",
+      "amount": "188.64"
+    },
+    {
+      "description": "USB-C travel adapter",
+      "quantity": "24",
+      "unit_price": "36.12",
+      "amount": "866.88"
+    },
+    {
+      "description": "Helpdesk support",
+      "quantity": "4",
+      "unit_price": "118.27",
+      "amount": "473.08"
+    },
+    {
+      "description": "Managed switch 24-port",
+      "quantity": "18",
+      "unit_price": "359.90",
+      "amount": "6,478.20"
+    },
+    {
+      "description": "Network cabling install",
+      "quantity": "1",
+      "unit_price": "69.11",
+      "amount": "69.11"
+    }
+  ]
+}

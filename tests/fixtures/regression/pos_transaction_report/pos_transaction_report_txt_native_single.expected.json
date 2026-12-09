@@ -1,0 +1,142 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Yarrowby Fine Foods Pty Ltd",
+    "report_date": "2026-08-04",
+    "currency": "AUD",
+    "total_sales": "1,644.64",
+    "total_refunds": "459.66",
+    "net_total": "1,184.98",
+    "transaction_count": "18"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "07:01",
+        "receipt_number": "R27995",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "171.72"
+      },
+      {
+        "time": "07:09",
+        "receipt_number": "R27996",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "42.58"
+      },
+      {
+        "time": "07:16",
+        "receipt_number": "R27997",
+        "type": "refund",
+        "payment_method": "Mobile",
+        "amount": "-198.83"
+      },
+      {
+        "time": "07:39",
+        "receipt_number": "R27998",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "20.61"
+      },
+      {
+        "time": "07:40",
+        "receipt_number": "R27999",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "111.58"
+      },
+      {
+        "time": "09:25",
+        "receipt_number": "R28000",
+        "type": "return",
+        "payment_method": "Cash",
+        "amount": "-95.42"
+      },
+      {
+        "time": "11:14",
+        "receipt_number": "R28001",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "155.51"
+      },
+      {
+        "time": "11:35",
+        "receipt_number": "R28002",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "168.58"
+      },
+      {
+        "time": "12:39",
+        "receipt_number": "R28003",
+        "type": "refund",
+        "payment_method": "Mobile",
+        "amount": "-58.64"
+      },
+      {
+        "time": "13:19",
+        "receipt_number": "R28004",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "100.40"
+      },
+      {
+        "time": "13:56",
+        "receipt_number": "R28005",
+        "type": "refund",
+        "payment_method": "Cash",
+        "amount": "-106.77"
+      },
+      {
+        "time": "16:01",
+        "receipt_number": "R28006",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "96.46"
+      },
+      {
+        "time": "17:02",
+        "receipt_number": "R28007",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "62.28"
+      },
+      {
+        "time": "17:33",
+        "receipt_number": "R28008",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "165.58"
+      },
+      {
+        "time": "18:53",
+        "receipt_number": "R28009",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "100.39"
+      },
+      {
+        "time": "19:00",
+        "receipt_number": "R28010",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "195.74"
+      },
+      {
+        "time": "19:05",
+        "receipt_number": "R28011",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "108.87"
+      },
+      {
+        "time": "20:00",
+        "receipt_number": "R28012",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "144.34"
+      }
+    ]
+  }
+}

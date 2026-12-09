@@ -1,0 +1,121 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Larchmont Fine Foods Corp.",
+    "report_date": "2026-05-19",
+    "currency": "USD",
+    "total_sales": "802.14",
+    "total_refunds": "135.04",
+    "net_total": "667.10",
+    "transaction_count": "15"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "08:23",
+        "receipt_number": "R35335",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "30.93"
+      },
+      {
+        "time": "09:27",
+        "receipt_number": "R35336",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "135.18"
+      },
+      {
+        "time": "12:25",
+        "receipt_number": "R35337",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "34.16"
+      },
+      {
+        "time": "12:36",
+        "receipt_number": "R35338",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "121.03"
+      },
+      {
+        "time": "14:01",
+        "receipt_number": "R35339",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "87.70"
+      },
+      {
+        "time": "14:42",
+        "receipt_number": "R35340",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "18.69"
+      },
+      {
+        "time": "15:34",
+        "receipt_number": "R35341",
+        "type": "return",
+        "payment_method": "Mobile",
+        "amount": "-135.04"
+      },
+      {
+        "time": "15:43",
+        "receipt_number": "R35342",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "133.24"
+      },
+      {
+        "time": "16:13",
+        "receipt_number": "R35343",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "35.39"
+      },
+      {
+        "time": "16:33",
+        "receipt_number": "R35344",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "33.35"
+      },
+      {
+        "time": "17:54",
+        "receipt_number": "R35345",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "25.21"
+      },
+      {
+        "time": "18:04",
+        "receipt_number": "R35346",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "24.93"
+      },
+      {
+        "time": "18:14",
+        "receipt_number": "R35347",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "5.30"
+      },
+      {
+        "time": "19:51",
+        "receipt_number": "R35348",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "94.39"
+      },
+      {
+        "time": "20:09",
+        "receipt_number": "R35349",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "22.64"
+      }
+    ]
+  }
+}

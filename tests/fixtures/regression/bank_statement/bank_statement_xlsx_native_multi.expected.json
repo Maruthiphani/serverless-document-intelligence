@@ -1,0 +1,398 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Jessamine Credit Union",
+    "account_holder": "Aarav Joshi",
+    "account_number": "****6459",
+    "statement_date": "2026-08-01",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "currency": "INR",
+    "opening_balance": "4,54,630.40",
+    "total_credits": "3,29,993.05",
+    "total_debits": "5,76,211.08",
+    "closing_balance": "2,08,412.37"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-07-04",
+        "description": "NEFT Vantor",
+        "reference": "190920",
+        "debit": "14,115.96",
+        "balance": "4,40,514.44"
+      },
+      {
+        "date": "2026-07-04",
+        "description": "UPI Pellucid",
+        "reference": "741187",
+        "debit": "24,558.60",
+        "balance": "4,15,955.84"
+      },
+      {
+        "date": "2026-07-04",
+        "description": "NEFT Silverbirch",
+        "reference": "219113",
+        "debit": "3,065.76",
+        "balance": "4,12,890.08"
+      },
+      {
+        "date": "2026-07-05",
+        "description": "NEFT Tarnwick",
+        "reference": "786804",
+        "debit": "17,162.70",
+        "balance": "3,95,727.38"
+      },
+      {
+        "date": "2026-07-05",
+        "description": "UPI Pellucid",
+        "reference": "867368",
+        "debit": "31,281.45",
+        "balance": "3,64,445.93"
+      },
+      {
+        "date": "2026-07-06",
+        "description": "POS Ashcombe",
+        "reference": "551073",
+        "debit": "5,608.60",
+        "balance": "3,58,837.33"
+      },
+      {
+        "date": "2026-07-07",
+        "description": "ATM WDL Bellmere",
+        "reference": "475476",
+        "debit": "8,349.23",
+        "balance": "3,50,488.10"
+      },
+      {
+        "date": "2026-07-07",
+        "description": "NEFT Ivorydale",
+        "reference": "967899",
+        "debit": "12,666.19",
+        "balance": "3,37,821.91"
+      },
+      {
+        "date": "2026-07-08",
+        "description": "UPI Pellucid",
+        "reference": "153781",
+        "debit": "21,509.99",
+        "balance": "3,16,311.92"
+      },
+      {
+        "date": "2026-07-08",
+        "description": "IMPS Umberfield",
+        "reference": "118681",
+        "credit": "17,119.06",
+        "balance": "3,33,430.98"
+      },
+      {
+        "date": "2026-07-08",
+        "description": "ATM WDL Kilnmoor",
+        "reference": "911717",
+        "debit": "29,590.78",
+        "balance": "3,03,840.20"
+      },
+      {
+        "date": "2026-07-09",
+        "description": "UPI Verdance",
+        "reference": "167297",
+        "debit": "17,065.30",
+        "balance": "2,86,774.90"
+      },
+      {
+        "date": "2026-07-09",
+        "description": "UPI Netherby",
+        "reference": "506006",
+        "debit": "2,898.86",
+        "balance": "2,83,876.04"
+      },
+      {
+        "date": "2026-07-09",
+        "description": "UPI Bellmere",
+        "reference": "655342",
+        "debit": "3,679.35",
+        "balance": "2,80,196.69"
+      },
+      {
+        "date": "2026-07-10",
+        "description": "POS Orchardine",
+        "reference": "741682",
+        "debit": "2,292.71",
+        "balance": "2,77,903.98"
+      },
+      {
+        "date": "2026-07-10",
+        "description": "UPI Duskvale",
+        "reference": "418084",
+        "debit": "28,926.43",
+        "balance": "2,48,977.55"
+      },
+      {
+        "date": "2026-07-10",
+        "description": "ATM WDL Rookwell",
+        "reference": "294350",
+        "credit": "24,006.64",
+        "balance": "2,72,984.19"
+      },
+      {
+        "date": "2026-07-10",
+        "description": "NEFT Quillfeather",
+        "reference": "762551",
+        "debit": "6,906.21",
+        "balance": "2,66,077.98"
+      },
+      {
+        "date": "2026-07-11",
+        "description": "IMPS Glenmara",
+        "reference": "702388",
+        "debit": "7,026.98",
+        "balance": "2,59,051.00"
+      },
+      {
+        "date": "2026-07-11",
+        "description": "NEFT Zephyrine",
+        "reference": "182687",
+        "debit": "20,176.76",
+        "balance": "2,38,874.24"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "UPI Tarnwick",
+        "reference": "858840",
+        "debit": "17,513.83",
+        "balance": "2,21,360.41"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "NEFT Larchmont",
+        "reference": "645874",
+        "debit": "10,205.34",
+        "balance": "2,11,155.07"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "IMPS Pellucid",
+        "reference": "152308",
+        "debit": "27,864.72",
+        "balance": "1,83,290.35"
+      },
+      {
+        "date": "2026-07-13",
+        "description": "POS Emberline",
+        "reference": "604770",
+        "debit": "20,980.69",
+        "balance": "1,62,309.66"
+      },
+      {
+        "date": "2026-07-13",
+        "description": "IMPS Kilnmoor",
+        "reference": "859972",
+        "debit": "4,126.36",
+        "balance": "1,58,183.30"
+      },
+      {
+        "date": "2026-07-13",
+        "description": "ATM WDL Pellucid",
+        "reference": "831245",
+        "debit": "10,867.01",
+        "balance": "1,47,316.29"
+      },
+      {
+        "date": "2026-07-14",
+        "description": "NEFT Thornbury",
+        "reference": "747110",
+        "debit": "3,622.54",
+        "balance": "1,43,693.75"
+      },
+      {
+        "date": "2026-07-15",
+        "description": "Salary Corrowan",
+        "reference": "763679",
+        "credit": "1,57,238.18",
+        "balance": "3,00,931.93"
+      },
+      {
+        "date": "2026-07-15",
+        "description": "NEFT Glenmara",
+        "reference": "545887",
+        "credit": "27,501.93",
+        "balance": "3,28,433.86"
+      },
+      {
+        "date": "2026-07-15",
+        "description": "UPI Wolfridge",
+        "reference": "595448",
+        "debit": "1,902.56",
+        "balance": "3,26,531.30"
+      },
+      {
+        "date": "2026-07-16",
+        "description": "NEFT Upland",
+        "reference": "624252",
+        "debit": "9,568.80",
+        "balance": "3,16,962.50"
+      },
+      {
+        "date": "2026-07-16",
+        "description": "POS Larchmont",
+        "reference": "837121",
+        "debit": "5,542.68",
+        "balance": "3,11,419.82"
+      },
+      {
+        "date": "2026-07-16",
+        "description": "NEFT Marrowgate",
+        "reference": "546143",
+        "debit": "5,347.98",
+        "balance": "3,06,071.84"
+      },
+      {
+        "date": "2026-07-17",
+        "description": "UPI Umberfield",
+        "reference": "268528",
+        "credit": "12,310.66",
+        "balance": "3,18,382.50"
+      },
+      {
+        "date": "2026-07-18",
+        "description": "ATM WDL Corrowan",
+        "reference": "410236",
+        "debit": "16,878.45",
+        "balance": "3,01,504.05"
+      },
+      {
+        "date": "2026-07-18",
+        "description": "ATM WDL Marrowgate",
+        "reference": "999169",
+        "debit": "10,898.04",
+        "balance": "2,90,606.01"
+      },
+      {
+        "date": "2026-07-18",
+        "description": "UPI Tarnwick",
+        "reference": "347860",
+        "debit": "26,678.81",
+        "balance": "2,63,927.20"
+      },
+      {
+        "date": "2026-07-18",
+        "description": "NEFT Saltmarsh",
+        "reference": "578252",
+        "credit": "20,133.14",
+        "balance": "2,84,060.34"
+      },
+      {
+        "date": "2026-07-18",
+        "description": "POS Emberline",
+        "reference": "320439",
+        "debit": "6,238.54",
+        "balance": "2,77,821.80"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "POS Netherby",
+        "reference": "342995",
+        "credit": "26,176.27",
+        "balance": "3,03,998.07"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "IMPS Verdance",
+        "reference": "466588",
+        "credit": "3,650.18",
+        "balance": "3,07,648.25"
+      },
+      {
+        "date": "2026-07-20",
+        "description": "IMPS Fernhollow",
+        "reference": "921591",
+        "debit": "19,625.45",
+        "balance": "2,88,022.80"
+      },
+      {
+        "date": "2026-07-22",
+        "description": "POS Duskvale",
+        "reference": "900847",
+        "debit": "12,236.63",
+        "balance": "2,75,786.17"
+      },
+      {
+        "date": "2026-07-22",
+        "description": "IMPS Netherby",
+        "reference": "503861",
+        "debit": "12,516.36",
+        "balance": "2,63,269.81"
+      },
+      {
+        "date": "2026-07-25",
+        "description": "NEFT Jessamine",
+        "reference": "206787",
+        "debit": "16,060.60",
+        "balance": "2,47,209.21"
+      },
+      {
+        "date": "2026-07-25",
+        "description": "ATM WDL Silverbirch",
+        "reference": "885222",
+        "debit": "6,989.78",
+        "balance": "2,40,219.43"
+      },
+      {
+        "date": "2026-07-25",
+        "description": "UPI Quillfeather",
+        "reference": "260051",
+        "credit": "5,469.26",
+        "balance": "2,45,688.69"
+      },
+      {
+        "date": "2026-07-25",
+        "description": "UPI Rookwell",
+        "reference": "723882",
+        "credit": "10,400.89",
+        "balance": "2,56,089.58"
+      },
+      {
+        "date": "2026-07-26",
+        "description": "ATM WDL Emberline",
+        "reference": "996463",
+        "credit": "4,797.63",
+        "balance": "2,60,887.21"
+      },
+      {
+        "date": "2026-07-27",
+        "description": "ATM WDL Glenmara",
+        "reference": "363872",
+        "debit": "2,795.58",
+        "balance": "2,58,091.63"
+      },
+      {
+        "date": "2026-07-28",
+        "description": "UPI Bellmere",
+        "reference": "341346",
+        "debit": "29,980.69",
+        "balance": "2,28,110.94"
+      },
+      {
+        "date": "2026-07-30",
+        "description": "IMPS Duskvale",
+        "reference": "631459",
+        "debit": "27,934.10",
+        "balance": "2,00,176.84"
+      },
+      {
+        "date": "2026-07-31",
+        "description": "IMPS Orchardine",
+        "reference": "673160",
+        "debit": "12,953.68",
+        "balance": "1,87,223.16"
+      },
+      {
+        "date": "2026-07-31",
+        "description": "NEFT Kilnmoor",
+        "reference": "717816",
+        "credit": "21,189.21",
+        "balance": "2,08,412.37"
+      }
+    ]
+  }
+}

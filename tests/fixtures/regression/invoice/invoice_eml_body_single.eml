@@ -1,0 +1,32 @@
+From:
+ Saltmarsh Engineering Limited <noreply@saltmarsh-engineering-limited.example>
+To: accounts@recipient.example
+Subject: Invoice INV-2026-5545
+Date: Thu, 05 Mar 2026 09:00:00 +0000
+Message-ID: <invoice-inv-2026-5545@fixtures.example>
+Content-Type: text/plain; charset="utf-8";
+ boundary="==invoice-inv-2026-5545=="
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+INVOICE
+Saltmarsh Engineering Limited
+2 Tanner Street, Limerick V94 T9PX
+VAT No: IE1506941W
+
+Invoice No                INV-2026-5545
+Invoice Date              5 March 2026
+Due Date                  4 April 2026
+PO Number                 PO-42662
+Bill To                   Pellucid Dental Clinic Ltd
+Currency                  EUR
+
+| Item | Description | Qty | Unit Price | Amount |
+|---|---|---|---|---|
+| IN-3196 | Hi-vis vest class 2 | 14 | 3.68 | 51.52 |
+| IN-3053 | Bearing 6204-2RS | 3 | 3.68 | 11.04 |
+| IN-7763 | Cutting disc 115mm | 3 | 3.16 | 9.48 |
+| IN-5984 | Welding rod E6013 5kg | 11 | 31.02 | 341.22 |
+Subtotal                  413.26
+VAT 23%                   95.05
+Total Due                 508.31

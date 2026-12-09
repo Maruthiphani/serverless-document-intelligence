@@ -1,0 +1,96 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Celeste Jarrow",
+    "company_name": "Netherby Hospitality Group Pty Ltd",
+    "employee_id": "E60786",
+    "report_number": "EXP-9558",
+    "report_date": "2026-04-03",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "department": "Finance",
+    "approver": "Greta Fairbrother",
+    "purpose": "Trade show",
+    "currency": "AUD",
+    "subtotal": "349.40",
+    "tax_total": "34.94",
+    "total_expenses": "384.34",
+    "non_reimbursable_total": "60.08",
+    "advance_amount": "81.07",
+    "amount_due": "243.19"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-03-02",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "25.96",
+        "tax": "2.60",
+        "total": "28.56",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-03-07",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "31.31",
+        "tax": "3.13",
+        "total": "34.44",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-03-09",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "24.42",
+        "tax": "2.44",
+        "total": "26.86",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-03-16",
+        "category": "Meals",
+        "description": "Client dinner",
+        "amount": "70.65",
+        "tax": "7.07",
+        "total": "77.72",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-03-18",
+        "category": "Rail",
+        "description": "Rail fare",
+        "amount": "54.62",
+        "tax": "5.46",
+        "total": "60.08",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-03-25",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "25.73",
+        "tax": "2.57",
+        "total": "28.30",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-03-31",
+        "category": "Parking",
+        "description": "Airport parking",
+        "amount": "116.71",
+        "tax": "11.67",
+        "total": "128.38",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      }
+    ]
+  }
+}

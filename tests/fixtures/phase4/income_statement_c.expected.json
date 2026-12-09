@@ -1,0 +1,33 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Lumen Analytics Inc.",
+    "period_end": "2026-12-31",
+    "revenue": "18,450",
+    "cost_of_sales": "7,920",
+    "gross_profit": "10,530",
+    "total_operating_expenses": "18,200",
+    "operating_income": "(7,670)",
+    "other_income": "260",
+    "interest_expense": "410",
+    "income_before_tax": "(7,820)",
+    "income_tax": "(1,640)",
+    "net_income": "(6,180)"
+  },
+  "tables": {
+    "operating_expenses": [
+      {
+        "description": "Research and development",
+        "amount": "9,840"
+      },
+      {
+        "description": "Sales and marketing",
+        "amount": "5,210"
+      },
+      {
+        "description": "General and administrative",
+        "amount": "3,150"
+      }
+    ]
+  }
+}

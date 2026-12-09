@@ -1,0 +1,22 @@
+DELIVERY NOTE
+Upland Engineering Ltd.
+209 Linden Way, Toronto, ON M5V 2T6
+
+Delivery Note: DN222274
+Delivery Date: 2026-06-17
+Your PO: PO-76057
+Customer: Zephyrine Architects Ltd.
+Deliver To: 349 Cooper Avenue, Ottawa, ON K1P 5G4
+Carrier: Purolator
+Tracking: J27783256522
+
+| Item | Description | UOM | Ordered | Delivered | Backorder | Rejected | Accepted | Batch |
+|---|---|---|---|---|---|---|---|---|
+| IN81738 | Hex bolt M10x40 zinc | box | 22 | 20 | 2 | 0 | 20 | B2699-72 |
+| IN43674 | Welding rod E6013 5kg - twin pack | pk | 56 | 56 | 0 | 1 | 55 | B2624-86 |
+| IN14128 | Cutting disc 115mm - twin pack | ea | 115 | 115 | 0 | 2 | 113 | B2618-48 |
+| IN93773 | Nitrile safety gloves L | box | 105 | 105 | 0 | 0 | 105 | B2651-94 |
+Total quantity: 296
+
+Packages: 1
+Received by: Pavel Castellano

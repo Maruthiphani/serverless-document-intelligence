@@ -1,0 +1,16 @@
+Field,Value
+Vendor,Acme Widgets LLC
+Vendor Address,"123 Main St, Springfield, IL 62701"
+Invoice #,INV-E2E-001
+Date,2026-12-01
+Due Date,2026-12-31
+Bill To,Beta Corp
+
+Description,Qty,Unit Price,Amount
+Widget Model A,10,15.00,150.00
+Widget Model B,5,32.00,160.00
+Support (1 hour),2,95.00,190.00
+
+Subtotal,500.00
+Tax (7.25%),36.25
+Total Due,536.25

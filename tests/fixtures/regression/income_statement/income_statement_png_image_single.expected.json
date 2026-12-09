@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Umberfield Dental Clinic LLP",
+    "currency": "INR",
+    "period_end": "2026-03-31",
+    "revenue": "36,07,21,652",
+    "cost_of_sales": "20,92,18,558",
+    "gross_profit": "15,15,03,094",
+    "total_operating_expenses": "7,03,32,291",
+    "operating_income": "8,11,70,803",
+    "other_income": "17,57,525",
+    "interest_expense": "22,04,978",
+    "income_before_tax": "8,07,23,350",
+    "income_tax": "2,01,80,837",
+    "net_income": "6,05,42,513"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "8,85,52,368",
+        "prior_amount": "10,09,49,699"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "27,21,69,284",
+        "prior_amount": "26,94,47,591"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Rent and occupancy",
+        "amount": "92,58,401",
+        "prior_amount": "80,54,808"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "1,02,61,124",
+        "prior_amount": "1,09,79,402"
+      },
+      {
+        "description": "Entertainment",
+        "amount": "1,22,99,521",
+        "prior_amount": "1,15,61,549"
+      },
+      {
+        "description": "Professional fees",
+        "amount": "1,35,63,362",
+        "prior_amount": "1,42,41,530"
+      },
+      {
+        "description": "Utilities",
+        "amount": "1,50,92,222",
+        "prior_amount": "1,67,52,366"
+      },
+      {
+        "description": "Repairs and maintenance",
+        "amount": "98,57,661",
+        "prior_amount": "79,84,705"
+      }
+    ]
+  }
+}

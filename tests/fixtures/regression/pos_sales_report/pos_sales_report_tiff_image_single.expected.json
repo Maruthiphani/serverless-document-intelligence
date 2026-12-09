@@ -1,0 +1,68 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Duskvale Provisions LLP",
+    "report_date": "2026-08-27",
+    "report_number": "Z-8550",
+    "terminal_id": "T02",
+    "gross_sales": "4,76,270.20",
+    "discounts_total": "9,525.40",
+    "refunds_total": "2,439.23",
+    "net_sales": "4,64,305.57",
+    "tax_total": "83,575.00",
+    "total_collected": "5,47,880.57",
+    "currency": "INR",
+    "transaction_count": "267"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Sandwiches",
+        "quantity": "160",
+        "amount": "15,569.56"
+      },
+      {
+        "category": "Breakfast",
+        "quantity": "19",
+        "amount": "1,09,237.33"
+      },
+      {
+        "category": "Bakery",
+        "quantity": "55",
+        "amount": "1,12,641.98"
+      },
+      {
+        "category": "Gift cards",
+        "quantity": "201",
+        "amount": "62,994.13"
+      },
+      {
+        "category": "Cold drinks",
+        "quantity": "219",
+        "amount": "72,378.27"
+      },
+      {
+        "category": "Snacks",
+        "quantity": "132",
+        "amount": "1,03,448.93"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "134",
+        "amount": "1,34,249.01"
+      },
+      {
+        "method": "UPI",
+        "count": "82",
+        "amount": "1,05,488.87"
+      },
+      {
+        "method": "Card",
+        "count": "51",
+        "amount": "3,08,142.69"
+      }
+    ]
+  }
+}

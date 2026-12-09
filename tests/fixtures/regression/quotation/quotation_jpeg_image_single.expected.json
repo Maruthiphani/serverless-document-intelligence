@@ -1,0 +1,65 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Fernhollow Clinical Products DAC",
+    "quote_number": "Q-43787",
+    "quote_date": "2026-06-05",
+    "valid_until": "2026-07-05",
+    "customer_name": "Glenmara Property Services Limited",
+    "currency": "EUR",
+    "subtotal": "1,042.43",
+    "discount_amount": "31.27",
+    "tax_amount": "232.57",
+    "total_amount": "1,243.73"
+  },
+  "line_items": [
+    {
+      "description": "Sterile gauze 10x10 100",
+      "quantity": "14",
+      "unit_price": "11.32",
+      "amount": "158.48"
+    },
+    {
+      "description": "Surgical masks IIR 50",
+      "quantity": "22",
+      "unit_price": "10.07",
+      "amount": "221.54"
+    },
+    {
+      "description": "Examination couch roll",
+      "quantity": "6",
+      "unit_price": "3.97",
+      "amount": "23.82"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "3",
+      "unit_price": "44.49",
+      "amount": "133.47"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "3",
+      "unit_price": "12.94",
+      "amount": "38.82"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "13",
+      "unit_price": "20.06",
+      "amount": "260.78"
+    },
+    {
+      "description": "Saline ampoules 20x10ml",
+      "quantity": "4",
+      "unit_price": "6.32",
+      "amount": "25.28"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "24",
+      "unit_price": "7.51",
+      "amount": "180.24"
+    }
+  ]
+}

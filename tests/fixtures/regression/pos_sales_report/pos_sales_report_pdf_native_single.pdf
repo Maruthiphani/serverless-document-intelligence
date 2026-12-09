@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2439 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (Z REPORT - END OF DAY) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Wolfridge Catering Supplies Corp.) Tj
+/F1 9 Tf 1 0 0 1 36.0 722.0 Tm (871 Cooper Street, Austin, TX 78701) Tj
+/F1 9 Tf 1 0 0 1 36.0 706.0 Tm (Report: Z-6277) Tj
+/F1 9 Tf 1 0 0 1 36.0 694.0 Tm (Terminal: T04) Tj
+/F1 9 Tf 1 0 0 1 36.0 682.0 Tm (Business Date: Nov 21, 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 670.0 Tm (Currency: USD) Tj
+/F1 10 Tf 1 0 0 1 36.0 652.0 Tm (Sales by category) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 638.0 Tm (Category) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 638.0 Tm (Qty) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 638.0 Tm (Amount) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 624.0 Tm (Bakery) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 624.0 Tm (124) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 624.0 Tm (455.36) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 610.0 Tm (Gift cards) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 610.0 Tm (227) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 610.0 Tm (428.74) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 596.0 Tm (Sandwiches) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 596.0 Tm (76) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 596.0 Tm (883.79) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 582.0 Tm (Breakfast) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 582.0 Tm (51) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 582.0 Tm (471.19) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 568.0 Tm (Desserts) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 568.0 Tm (125) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 568.0 Tm (870.20) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 554.0 Tm (Merchandise) Tj
+/F1 9.0 Tf 1 0 0 1 97.5 554.0 Tm (110) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 554.0 Tm (88.77) Tj
+/F1 10 Tf 1 0 0 1 36.0 536.0 Tm (Totals) Tj
+/F1 9 Tf 1 0 0 1 36.0 524.0 Tm (Gross Sales: 3,198.05) Tj
+/F1 9 Tf 1 0 0 1 36.0 512.0 Tm (Discounts: 63.96) Tj
+/F1 9 Tf 1 0 0 1 36.0 500.0 Tm (Refunds: 45.64) Tj
+/F1 9 Tf 1 0 0 1 36.0 488.0 Tm (Net Sales: 3,088.45) Tj
+/F1 9 Tf 1 0 0 1 36.0 476.0 Tm (Sales Tax: 254.80) Tj
+/F1 9 Tf 1 0 0 1 36.0 464.0 Tm (Total Collected: 3,343.25) Tj
+/F1 9 Tf 1 0 0 1 36.0 452.0 Tm (Transactions: 387) Tj
+/F1 10 Tf 1 0 0 1 36.0 434.0 Tm (Payments) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 420.0 Tm (Tender) Tj
+/F1 9.0 Tf 1 0 0 1 88.1 420.0 Tm (Count) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 420.0 Tm (Amount) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 406.0 Tm (Cash) Tj
+/F1 9.0 Tf 1 0 0 1 88.1 406.0 Tm (119) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 406.0 Tm (1,086.51) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 392.0 Tm (Card) Tj
+/F1 9.0 Tf 1 0 0 1 88.1 392.0 Tm (145) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 392.0 Tm (1,461.53) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 378.0 Tm (Apple Pay) Tj
+/F1 9.0 Tf 1 0 0 1 88.1 378.0 Tm (123) Tj
+/F1 9.0 Tf 1 0 0 1 121.5 378.0 Tm (795.21) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002732 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2829
+%%EOF

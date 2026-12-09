@@ -1,0 +1,28 @@
+PAYROLL REGISTER
+Hollinbrook Architects Private Limited
+
+Pay Run: PR-2026-30
+Period From: 01-May-2026
+Period To: 31-May-2026
+Pay Date: 29-May-2026
+Currency: INR
+
+| Emp ID | Name | PAN | Dept | Gross | Tax | Deductions | Net | Employer |
+|---|---|---|---|---|---|---|---|---|
+| P1000 | Ananya Bhatt | ABCPH2552K | Engineering | 9,98,407.24 | 92,672.16 | 59,904.43 | 8,45,830.65 | 83,966.05 |
+| W1003 | Ananya Nair | ABCPE3385K | Engineering | 11,82,007.96 | 1,32,621.29 | 70,920.48 | 9,78,466.19 | 99,406.87 |
+| P1006 | Kavya Deshpande | ABCPH5302K | Finance | 5,19,630.24 | 48,232.08 | 31,177.81 | 4,40,220.35 | 43,700.90 |
+| W1009 | Meera Kulkarni | ABCPD1765K | Support | 11,93,385.44 | 1,20,508.06 | 71,603.13 | 10,01,274.25 | 1,00,363.72 |
+| W1012 | Ishaan Bhatt | ABCPD5975K | Operations | 10,03,541.50 | 1,09,526.52 | 60,212.49 | 8,33,802.49 | 84,397.84 |
+| W1015 | Aarav Chatterjee | ABCPF2800K | Sales | 7,37,745.92 | 69,230.08 | 44,264.76 | 6,24,251.08 | 62,044.43 |
+| E1018 | Vihaan Deshpande | ABCPF5473K | Support | 10,99,847.20 | 1,14,428.10 | 65,990.83 | 9,19,428.27 | 92,497.15 |
+| E1021 | Aarav Reddy | ABCPD7721K | Finance | 12,64,752.30 | 1,26,424.64 | 75,885.14 | 10,62,442.52 | 1,06,365.67 |
+
+Totals
+Employees paid: 8
+Total gross pay: 79,99,317.80
+Total taxes: 8,13,642.93
+Total deductions: 4,79,959.07
+Total net pay: 67,05,715.80
+Total employer contributions: 6,72,742.63
+Total employer cost: 86,72,060.43

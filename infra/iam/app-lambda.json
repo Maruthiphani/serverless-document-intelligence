@@ -1,0 +1,83 @@
+{
+  "Version": "2012-10-17",
+  "_comment": "Least-privilege policy for the application Lambda (FastAPI + SFN stage dispatcher). Mirrors the inline Policies block under LambdaExecutionRole in infra/cloudformation/main.yaml for parity so an operator can audit the two side-by-side. Template placeholders {Env}, {AccountId}, {Region} are substituted at deploy time. An earlier fix (2026-12-02): tenant-conditional S3/Bedrock/Textract/Comprehend/KMS-Sign perms moved OUT of this role and INTO AppStageExecutionRole (see infra/iam/app-stage-execution.json), which this role assumes with a tenant_id session tag per stage invoke. Kept here: secrets bootstrap, LogGroup write, SFN control-plane StartExecution and (Resource=*) callback actions, CloudWatch metrics, sts:AssumeRole on the stage role, and iam:PassRole on TextractPublishRole.",
+  "Statement": [
+    {
+      "Sid": "SecretsManagerReadScopedSecrets",
+      "Effect": "Allow",
+      "Action": "secretsmanager:GetSecretValue",
+      "Resource": [
+        "arn:aws:secretsmanager:{Region}:{AccountId}:secret:praj-{Env}-db-*",
+        "arn:aws:secretsmanager:{Region}:{AccountId}:secret:praj-{Env}-jwt-secret-*",
+        "arn:aws:secretsmanager:{Region}:{AccountId}:secret:praj-{Env}-migrate-token-*"
+      ]
+    },
+    {
+      "_comment": "Stage_deps.build_deps calls sts:AssumeRole on the stage role with tenant_id as a session tag. Tag keys limited to exactly 'tenant_id' (ForAllValues:StringEquals on sts:TagKeys) and value must be non-empty (StringLike aws:RequestTag/tenant_id). The target role's trust policy applies an identical restriction. Together: the only session this role can ever produce has one tag named tenant_id with a non-empty value.",
+      "Sid": "StsAssumeStageRoleWithTenantTag",
+      "Effect": "Allow",
+      "Action": [
+        "sts:AssumeRole",
+        "sts:TagSession"
+      ],
+      "Resource": "arn:aws:iam::{AccountId}:role/praj-{Env}-app-stage-execution",
+      "Condition": {
+        "ForAllValues:StringEquals": {
+          "sts:TagKeys": ["tenant_id"]
+        },
+        "StringLike": {
+          "aws:RequestTag/tenant_id": "*"
+        }
+      }
+    },
+    {
+      "_comment": "Iam:PassRole on TextractPublishRole. Textract assumes this role to post async-parse completion events to SNS when the Lambda calls start_document_analysis with NotificationChannel.RoleArn. iam:PassedToService condition restricts the pass to the textract service principal only.",
+      "Sid": "IamPassTextractPublishRole",
+      "Effect": "Allow",
+      "Action": "iam:PassRole",
+      "Resource": "arn:aws:iam::{AccountId}:role/praj-{Env}-textract-publish",
+      "Condition": {
+        "StringEquals": {
+          "iam:PassedToService": "textract.amazonaws.com"
+        }
+      }
+    },
+    {
+      "Sid": "CloudWatchMetricsNamespaceScoped",
+      "Effect": "Allow",
+      "Action": "cloudwatch:PutMetricData",
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "cloudwatch:namespace": "Praj/Pipeline"
+        }
+      }
+    },
+    {
+      "Sid": "CloudWatchLogs",
+      "Effect": "Allow",
+      "Action": [
+        "logs:CreateLogStream",
+        "logs:PutLogEvents"
+      ],
+      "Resource": "arn:aws:logs:{Region}:{AccountId}:log-group:/aws/lambda/praj-{Env}-app:*"
+    },
+    {
+      "_comment": "StartExecution scoped to the one pipeline SM. SendTaskSuccess/Failure/Heartbeat split off into a separate statement with Resource: * per the AWS IAM reference -- task-token actions do NOT support resource-level permissions, so a state-machine ARN there caused AccessDenied on the reviewer-callback path.",
+      "Sid": "StepFunctionsStartExecution",
+      "Effect": "Allow",
+      "Action": "states:StartExecution",
+      "Resource": "arn:aws:states:{Region}:{AccountId}:stateMachine:praj-{Env}-document-pipeline"
+    },
+    {
+      "Sid": "StepFunctionsTaskTokenCallbacks",
+      "Effect": "Allow",
+      "Action": [
+        "states:SendTaskSuccess",
+        "states:SendTaskFailure",
+        "states:SendTaskHeartbeat"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

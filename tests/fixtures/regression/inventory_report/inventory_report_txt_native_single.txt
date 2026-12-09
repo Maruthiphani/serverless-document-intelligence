@@ -1,0 +1,24 @@
+STOCK VALUATION REPORT
+Ashcombe Office Supplies Inc.
+
+Location: Warehouse C - Austin, TX 78701
+Report No: INV-202601-49
+Report Date: Jan 31, 2026
+Period From: Jan 1, 2026
+Period To: Jan 31, 2026
+Valuation: FIFO
+Currency: USD
+
+| SKU | Description | UOM | Opening | Received | Issued | Adj | Closing | Unit Cost | Value |
+|---|---|---|---|---|---|---|---|---|---|
+| OFF-1000 | Label tape 12mm - blue | ea | 274 | 209 | 40 | 0 | 443 | 7.88 | 3,490.84 |
+| OFF-1007 | Sticky notes 76x76 12pk - large | pk | 221 | 216 | 140 | 0 | 297 | 6.90 | 2,049.30 |
+| OFF-1014 | Whiteboard markers 4pk - twin pack | pk | 91 | 147 | 167 | -1 | 70 | 3.27 | 228.90 |
+| OFF-1021 | Gel pens black 12pk - blue | pk | 78 | 119 | 43 | 0 | 154 | 6.97 | 1,073.38 |
+| OFF-1028 | Gel pens black 12pk - grade A | pk | 98 | 127 | 62 | 0 | 163 | 7.81 | 1,273.03 |
+| OFF-1035 | Archive boxes 10pk - small | pk | 8 | 177 | 51 | 0 | 134 | 14.36 | 1,924.24 |
+| OFF-1042 | Stapler heavy duty - small | ea | 278 | 82 | 191 | 3 | 172 | 22.58 | 3,883.76 |
+| OFF-1049 | A4 copier paper 80gsm - grey | box | 51 | 38 | 89 | 0 | 0 | 15.50 | 0.00 |
+| OFF-1056 | Ergonomic footrest - small | ea | 310 | 119 | 193 | -2 | 234 | 31.46 | 7,361.64 |
+| OFF-1063 | Whiteboard markers 4pk - bulk | pk | 320 | 128 | 156 | 0 | 292 | 3.95 | 1,153.40 |
+Total inventory value: 22,438.49

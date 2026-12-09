@@ -1,0 +1,56 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Ashcombe Data Systems LLP",
+    "report_date": "2026-07-06",
+    "currency": "INR",
+    "total_refunds": "45,021.12",
+    "refund_count": "6"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-06-30",
+        "receipt_number": "217-53807",
+        "item": "Headset noise cancelling",
+        "reason": "Duplicate charge",
+        "amount": "4,328.64"
+      },
+      {
+        "date": "2026-06-30",
+        "receipt_number": "382-62624",
+        "item": "Rack UPS 1500VA",
+        "reason": "Changed mind",
+        "amount": "2,964.71"
+      },
+      {
+        "date": "2026-06-30",
+        "receipt_number": "882-45262",
+        "item": "Wireless keyboard and mouse",
+        "reason": "Changed mind",
+        "amount": "7,118.53"
+      },
+      {
+        "date": "2026-07-03",
+        "receipt_number": "735-97413",
+        "item": "Laptop docking station",
+        "reason": "Duplicate charge",
+        "amount": "5,508.90"
+      },
+      {
+        "date": "2026-07-03",
+        "receipt_number": "652-99396",
+        "item": "Wireless keyboard and mouse",
+        "reason": "Duplicate charge",
+        "amount": "13,223.31"
+      },
+      {
+        "date": "2026-07-04",
+        "receipt_number": "800-55866",
+        "item": "Wireless access point",
+        "reason": "Damaged",
+        "amount": "11,877.03"
+      }
+    ]
+  }
+}

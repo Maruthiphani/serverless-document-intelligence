@@ -1,0 +1,34 @@
+From: Duskvale Healthcare Ltd <noreply@duskvale-healthcare-ltd.example>
+To: accounts@recipient.example
+Subject: Delivery Note DN856984
+Date: Fri, 24 Jul 2026 09:00:00 +0000
+Message-ID: <delivery-note-dn856984@fixtures.example>
+Content-Type: text/plain; charset="utf-8";
+ boundary="==delivery-note-dn856984=="
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+DELIVERY NOTE
+Duskvale Healthcare Ltd
+495 Linden Way, Melbourne VIC 3000
+
+Delivery Note             DN856984
+Delivery Date             24 Jul 2026
+Your PO                   PO-50555
+Customer                  Ashcombe Logistics Pty Ltd
+Deliver To                342 Wharf Lane, Brisbane QLD 4000
+Carrier                   StarTrack
+Tracking                  Z93603644519
+
+| Item | Description | UOM | Ordered | Delivered | Backorder | Batch |
+|---|---|---|---|---|---|---|
+| ME59258 | Hand sanitiser 5L - small | ea | 6 | 6 | 0 | B2643-96 |
+| ME56939 | Examination couch roll - grey | roll | 56 | 56 | 0 | B2609-81 |
+| ME32908 | Surgical masks IIR 50 - bulk | box | 64 | 64 | 0 | B2663-20 |
+| ME16920 | Hand sanitiser 5L - bulk | ea | 24 | 24 | 0 | B2632-17 |
+| ME75719 | Digital thermometer - grade A | ea | 65 | 14 | 51 | B2694-30 |
+| ME91847 | Blood pressure cuff adult - small | ea | 68 | 68 | 0 | B2615-96 |
+Total quantity            232
+
+Packages                  3
+Received by               Viktor Whitcombe

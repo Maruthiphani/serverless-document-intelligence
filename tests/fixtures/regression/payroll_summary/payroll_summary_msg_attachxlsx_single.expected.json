@@ -1,0 +1,82 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Zephyrine Property Services plc",
+    "payroll_number": "PR-2026-31",
+    "pay_period_start": "2026-06-01",
+    "pay_period_end": "2026-06-30",
+    "pay_date": "2026-06-28",
+    "currency": "GBP",
+    "employee_count": "6",
+    "total_gross": "39,471.24",
+    "total_taxes": "9,589.51",
+    "total_deductions": "2,368.27",
+    "total_net": "27,513.46",
+    "total_employer_contributions": "6,631.17",
+    "total_employer_cost": "46,102.41"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "P1000",
+        "employee_name": "Esme Rathbone",
+        "department": "Support",
+        "gross_pay": "8,130.60",
+        "taxes": "2,052.98",
+        "deductions": "487.84",
+        "net_pay": "5,589.78",
+        "employer_contributions": "1,365.94"
+      },
+      {
+        "employee_id": "E1003",
+        "employee_name": "Talia Penhaligon",
+        "department": "Engineering",
+        "gross_pay": "3,595.48",
+        "taxes": "934.82",
+        "deductions": "215.73",
+        "net_pay": "2,444.93",
+        "employer_contributions": "604.04"
+      },
+      {
+        "employee_id": "W1006",
+        "employee_name": "Celeste Fairbrother",
+        "department": "Finance",
+        "gross_pay": "4,878.06",
+        "taxes": "1,182.93",
+        "deductions": "292.68",
+        "net_pay": "3,402.45",
+        "employer_contributions": "819.51"
+      },
+      {
+        "employee_id": "W1009",
+        "employee_name": "Keiko Ilunga",
+        "department": "Support",
+        "gross_pay": "11,538.90",
+        "taxes": "2,798.18",
+        "deductions": "692.33",
+        "net_pay": "8,048.39",
+        "employer_contributions": "1,938.54"
+      },
+      {
+        "employee_id": "E1012",
+        "employee_name": "Nikhil Dunmore",
+        "department": "Sales",
+        "gross_pay": "2,481.90",
+        "taxes": "608.07",
+        "deductions": "148.91",
+        "net_pay": "1,724.92",
+        "employer_contributions": "416.96"
+      },
+      {
+        "employee_id": "E1015",
+        "employee_name": "Esme Bellweather",
+        "department": "Finance",
+        "gross_pay": "8,846.30",
+        "taxes": "2,012.53",
+        "deductions": "530.78",
+        "net_pay": "6,302.99",
+        "employer_contributions": "1,486.18"
+      }
+    ]
+  }
+}

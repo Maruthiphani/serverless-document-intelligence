@@ -1,0 +1,102 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Hollinbrook Architects Private Limited",
+    "payroll_number": "PR-2026-30",
+    "pay_period_start": "2026-05-01",
+    "pay_period_end": "2026-05-31",
+    "pay_date": "2026-05-29",
+    "currency": "INR",
+    "employee_count": "8",
+    "total_gross": "79,99,317.80",
+    "total_taxes": "8,13,642.93",
+    "total_deductions": "4,79,959.07",
+    "total_net": "67,05,715.80",
+    "total_employer_contributions": "6,72,742.63",
+    "total_employer_cost": "86,72,060.43"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "P1000",
+        "employee_name": "Ananya Bhatt",
+        "department": "Engineering",
+        "gross_pay": "9,98,407.24",
+        "taxes": "92,672.16",
+        "deductions": "59,904.43",
+        "net_pay": "8,45,830.65",
+        "employer_contributions": "83,966.05"
+      },
+      {
+        "employee_id": "W1003",
+        "employee_name": "Ananya Nair",
+        "department": "Engineering",
+        "gross_pay": "11,82,007.96",
+        "taxes": "1,32,621.29",
+        "deductions": "70,920.48",
+        "net_pay": "9,78,466.19",
+        "employer_contributions": "99,406.87"
+      },
+      {
+        "employee_id": "P1006",
+        "employee_name": "Kavya Deshpande",
+        "department": "Finance",
+        "gross_pay": "5,19,630.24",
+        "taxes": "48,232.08",
+        "deductions": "31,177.81",
+        "net_pay": "4,40,220.35",
+        "employer_contributions": "43,700.90"
+      },
+      {
+        "employee_id": "W1009",
+        "employee_name": "Meera Kulkarni",
+        "department": "Support",
+        "gross_pay": "11,93,385.44",
+        "taxes": "1,20,508.06",
+        "deductions": "71,603.13",
+        "net_pay": "10,01,274.25",
+        "employer_contributions": "1,00,363.72"
+      },
+      {
+        "employee_id": "W1012",
+        "employee_name": "Ishaan Bhatt",
+        "department": "Operations",
+        "gross_pay": "10,03,541.50",
+        "taxes": "1,09,526.52",
+        "deductions": "60,212.49",
+        "net_pay": "8,33,802.49",
+        "employer_contributions": "84,397.84"
+      },
+      {
+        "employee_id": "W1015",
+        "employee_name": "Aarav Chatterjee",
+        "department": "Sales",
+        "gross_pay": "7,37,745.92",
+        "taxes": "69,230.08",
+        "deductions": "44,264.76",
+        "net_pay": "6,24,251.08",
+        "employer_contributions": "62,044.43"
+      },
+      {
+        "employee_id": "E1018",
+        "employee_name": "Vihaan Deshpande",
+        "department": "Support",
+        "gross_pay": "10,99,847.20",
+        "taxes": "1,14,428.10",
+        "deductions": "65,990.83",
+        "net_pay": "9,19,428.27",
+        "employer_contributions": "92,497.15"
+      },
+      {
+        "employee_id": "E1021",
+        "employee_name": "Aarav Reddy",
+        "department": "Finance",
+        "gross_pay": "12,64,752.30",
+        "taxes": "1,26,424.64",
+        "deductions": "75,885.14",
+        "net_pay": "10,62,442.52",
+        "employer_contributions": "1,06,365.67"
+      }
+    ]
+  }
+}

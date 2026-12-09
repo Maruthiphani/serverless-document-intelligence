@@ -1,0 +1,63 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Bellmere Fine Foods Pty Ltd",
+    "report_date": "2026-01-26",
+    "report_number": "Z-5124",
+    "terminal_id": "T06",
+    "gross_sales": "6,721.26",
+    "discounts_total": "134.43",
+    "refunds_total": "73.20",
+    "net_sales": "6,513.63",
+    "tax_total": "651.36",
+    "total_collected": "7,164.99",
+    "currency": "AUD",
+    "transaction_count": "315"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Salads",
+        "quantity": "180",
+        "amount": "1,375.38"
+      },
+      {
+        "category": "Bakery",
+        "quantity": "89",
+        "amount": "1,705.39"
+      },
+      {
+        "category": "Cold drinks",
+        "quantity": "32",
+        "amount": "1,808.48"
+      },
+      {
+        "category": "Sandwiches",
+        "quantity": "221",
+        "amount": "807.95"
+      },
+      {
+        "category": "Gift cards",
+        "quantity": "210",
+        "amount": "1,024.06"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "149",
+        "amount": "2,555.40"
+      },
+      {
+        "method": "EFTPOS",
+        "count": "65",
+        "amount": "939.77"
+      },
+      {
+        "method": "Credit",
+        "count": "101",
+        "amount": "3,669.82"
+      }
+    ]
+  }
+}

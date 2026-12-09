@@ -1,0 +1,218 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Wolfridge Hospitality Group Pty Ltd",
+    "currency": "AUD",
+    "statement_date": "2026-06-30",
+    "total_current_assets": "5,304,179",
+    "total_non_current_assets": "6,655,896",
+    "total_assets": "11,960,075",
+    "total_current_liabilities": "2,227,941",
+    "total_non_current_liabilities": "1,938,603",
+    "total_liabilities": "4,166,544",
+    "total_equity": "7,793,531",
+    "total_liabilities_and_equity": "11,960,075"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "682,506",
+        "prior_amount": "600,605"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "963,622",
+        "prior_amount": "1,069,620"
+      },
+      {
+        "description": "Inventories",
+        "amount": "417,787",
+        "prior_amount": "342,585"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "138,241",
+        "prior_amount": "138,241"
+      },
+      {
+        "description": "Other receivables",
+        "amount": "906,283",
+        "prior_amount": "978,785"
+      },
+      {
+        "description": "Short-term deposits",
+        "amount": "327,966",
+        "prior_amount": "265,652"
+      },
+      {
+        "description": "Contract assets",
+        "amount": "542,226",
+        "prior_amount": "460,892"
+      },
+      {
+        "description": "Derivative assets",
+        "amount": "192,093",
+        "prior_amount": "163,279"
+      },
+      {
+        "description": "Income tax receivable",
+        "amount": "629,194",
+        "prior_amount": "692,113"
+      },
+      {
+        "description": "Assets held for sale",
+        "amount": "504,261",
+        "prior_amount": "569,814"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "204,156",
+        "prior_amount": "226,613"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "1,159,674",
+        "prior_amount": "1,333,625"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "321,580",
+        "prior_amount": "282,990"
+      },
+      {
+        "description": "Goodwill",
+        "amount": "564,921",
+        "prior_amount": "457,586"
+      },
+      {
+        "description": "Investment property",
+        "amount": "119,475",
+        "prior_amount": "114,696"
+      },
+      {
+        "description": "Deferred tax assets",
+        "amount": "212,727",
+        "prior_amount": "240,381"
+      },
+      {
+        "description": "Long-term deposits",
+        "amount": "1,892,986",
+        "prior_amount": "2,044,424"
+      },
+      {
+        "description": "Investments in associates",
+        "amount": "863,758",
+        "prior_amount": "691,006"
+      },
+      {
+        "description": "Capital work in progress",
+        "amount": "1,316,619",
+        "prior_amount": "1,290,286"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "123,052",
+        "prior_amount": "107,055"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "107,218",
+        "prior_amount": "91,135"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "202,204",
+        "prior_amount": "163,785"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "485,487",
+        "prior_amount": "529,180"
+      },
+      {
+        "description": "Lease liabilities - current",
+        "amount": "87,532",
+        "prior_amount": "89,282"
+      },
+      {
+        "description": "Provisions - current",
+        "amount": "266,964",
+        "prior_amount": "240,267"
+      },
+      {
+        "description": "Contract liabilities",
+        "amount": "537,964",
+        "prior_amount": "435,750"
+      },
+      {
+        "description": "Employee benefits payable",
+        "amount": "245,727",
+        "prior_amount": "260,470"
+      },
+      {
+        "description": "Dividends payable",
+        "amount": "171,793",
+        "prior_amount": "149,459"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "117,925",
+        "prior_amount": "133,255"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "372,811",
+        "prior_amount": "383,995"
+      },
+      {
+        "description": "Deferred tax liabilities",
+        "amount": "523,318",
+        "prior_amount": "565,183"
+      },
+      {
+        "description": "Provisions - non-current",
+        "amount": "233,899",
+        "prior_amount": "231,560"
+      },
+      {
+        "description": "Employee benefit obligations",
+        "amount": "466,543",
+        "prior_amount": "461,877"
+      },
+      {
+        "description": "Deferred income",
+        "amount": "224,107",
+        "prior_amount": "199,455"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "150,000",
+        "prior_amount": "150,000"
+      },
+      {
+        "description": "Share premium",
+        "amount": "107,244",
+        "prior_amount": "107,244"
+      },
+      {
+        "description": "Revaluation reserve",
+        "amount": "73,591",
+        "prior_amount": "73,591"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "7,462,696",
+        "prior_amount": "7,590,650"
+      }
+    ]
+  }
+}

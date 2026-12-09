@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Quillfeather Dental Clinic Ltd",
+    "currency": "EUR",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "318,703",
+    "net_cash_investing": "-175,300",
+    "net_cash_financing": "-231,581",
+    "fx_effect": "69",
+    "net_change_in_cash": "-88,109",
+    "cash_beginning": "195,628",
+    "cash_end": "107,519"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "303,783",
+        "prior_amount": "361,501"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "102,994",
+        "prior_amount": "95,784"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-58,827",
+        "prior_amount": "-62,356"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "33,924",
+        "prior_amount": "31,549"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "63,816",
+        "prior_amount": "53,605"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-126,987",
+        "prior_amount": "-126,987"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-191,038",
+        "prior_amount": "-196,769"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "14,720",
+        "prior_amount": "13,100"
+      },
+      {
+        "description": "Interest received",
+        "amount": "1,018",
+        "prior_amount": "1,058"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "54,812",
+        "prior_amount": "49,330"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-167,264",
+        "prior_amount": "-173,954"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-101,643",
+        "prior_amount": "-81,314"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-17,486",
+        "prior_amount": "-14,338"
+      }
+    ]
+  }
+}

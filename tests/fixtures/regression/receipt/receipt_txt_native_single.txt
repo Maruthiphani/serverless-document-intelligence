@@ -1,0 +1,20 @@
+RECEIPT
+Vantor Stationers plc
+238 Chapel Road, Glasgow G2 3BZ
+
+Receipt                   01-72138
+Date                      2 Oct 2026
+Currency                  GBP
+
+Description            Qty  Unit Price  Amount
+Stapler heavy duty     17   23.35       396.95
+A4 copier paper 80gsm  8    30.91       247.28
+Ergonomic footrest     1    30.01       30.01
+Document wallets 50pk  19   9.57        181.83
+
+Subtotal                  856.07
+VAT 20%                   171.21
+TOTAL                     1,027.28
+Paid by                   Cash
+Tendered                  1,032.00
+Change                    4.72

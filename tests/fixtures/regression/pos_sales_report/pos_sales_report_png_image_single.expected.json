@@ -1,0 +1,58 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Ivorydale Catering Supplies Limited",
+    "report_date": "2026-02-22",
+    "report_number": "Z-3854",
+    "terminal_id": "T02",
+    "gross_sales": "4,029.25",
+    "discounts_total": "80.59",
+    "refunds_total": "11.82",
+    "net_sales": "3,936.84",
+    "tax_total": "905.47",
+    "total_collected": "4,842.31",
+    "currency": "EUR",
+    "transaction_count": "202"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Sandwiches",
+        "quantity": "21",
+        "amount": "1,028.77"
+      },
+      {
+        "category": "Breakfast",
+        "quantity": "50",
+        "amount": "995.21"
+      },
+      {
+        "category": "Merchandise",
+        "quantity": "207",
+        "amount": "1,112.54"
+      },
+      {
+        "category": "Bakery",
+        "quantity": "121",
+        "amount": "892.73"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "29",
+        "amount": "1,474.93"
+      },
+      {
+        "method": "Card",
+        "count": "39",
+        "amount": "1,797.64"
+      },
+      {
+        "method": "Contactless",
+        "count": "134",
+        "amount": "1,569.74"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Jessamine Medical Supplies Ltd.",
+    "debit_note_number": "DN-2026-331",
+    "debit_note_date": "2026-06-16",
+    "original_invoice_number": "INV-2026-5185",
+    "recipient_name": "Thornbury Property Services Corp.",
+    "reason": "Late payment interest",
+    "currency": "CAD",
+    "subtotal": "1,023.24",
+    "tax_amount": "133.02",
+    "total_amount": "1,156.26"
+  },
+  "line_items": [
+    {
+      "description": "Sterile gauze 10x10 100",
+      "quantity": "16",
+      "unit_price": "14.54",
+      "amount": "232.64"
+    },
+    {
+      "description": "Examination couch roll",
+      "quantity": "23",
+      "unit_price": "4.69",
+      "amount": "107.87"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "19",
+      "unit_price": "18.35",
+      "amount": "348.65"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "18",
+      "unit_price": "18.56",
+      "amount": "334.08"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Saltmarsh Stationers Pty Ltd",
+    "merchant_address": "723 Cooper Street, Melbourne VIC 3000",
+    "receipt_number": "02-18703",
+    "transaction_date": "2026-07-11",
+    "currency": "AUD",
+    "subtotal": "1,496.58",
+    "discount_amount": "74.83",
+    "tax_amount": "142.18",
+    "total_amount": "1,563.93",
+    "payment_method": "Debit Card"
+  },
+  "line_items": [
+    {
+      "description": "Lever arch files",
+      "quantity": "10",
+      "unit_price": "13.86",
+      "amount": "138.60"
+    },
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "15",
+      "unit_price": "11.86",
+      "amount": "177.90"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "7",
+      "unit_price": "39.88",
+      "amount": "279.16"
+    },
+    {
+      "description": "Sticky notes 76x76 12pk",
+      "quantity": "2",
+      "unit_price": "16.09",
+      "amount": "32.18"
+    },
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "3",
+      "unit_price": "54.36",
+      "amount": "163.08"
+    },
+    {
+      "description": "Shredder bags 100pk",
+      "quantity": "3",
+      "unit_price": "26.78",
+      "amount": "80.34"
+    },
+    {
+      "description": "Ergonomic footrest",
+      "quantity": "12",
+      "unit_price": "52.11",
+      "amount": "625.32"
+    }
+  ]
+}

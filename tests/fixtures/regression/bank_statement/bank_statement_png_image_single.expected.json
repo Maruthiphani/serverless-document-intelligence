@@ -1,0 +1,111 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Netherby Bank",
+    "account_holder": "Bram Quaresma",
+    "account_number": "****6166",
+    "statement_date": "2026-02-01",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "currency": "GBP",
+    "opening_balance": "4,254.31",
+    "total_credits": "3,299.27",
+    "total_debits": "1,936.05",
+    "closing_balance": "5,617.53"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-01-06",
+        "description": "Standing order Wexcombe",
+        "reference": "265372",
+        "debit": "228.45",
+        "balance": "4,025.86"
+      },
+      {
+        "date": "2026-01-09",
+        "description": "Card payment Verdance",
+        "reference": "785563",
+        "debit": "41.95",
+        "balance": "3,983.91"
+      },
+      {
+        "date": "2026-01-09",
+        "description": "Cash withdrawal Larchmont",
+        "reference": "628793",
+        "debit": "129.65",
+        "balance": "3,854.26"
+      },
+      {
+        "date": "2026-01-11",
+        "description": "Direct debit Ivorydale",
+        "reference": "607173",
+        "debit": "118.78",
+        "balance": "3,735.48"
+      },
+      {
+        "date": "2026-01-13",
+        "description": "Standing order Thornbury",
+        "reference": "756422",
+        "debit": "166.19",
+        "balance": "3,569.29"
+      },
+      {
+        "date": "2026-01-15",
+        "description": "Standing order Wolfridge",
+        "reference": "747154",
+        "debit": "125.80",
+        "balance": "3,443.49"
+      },
+      {
+        "date": "2026-01-16",
+        "description": "Salary Tarnwick",
+        "reference": "542628",
+        "credit": "3,299.27",
+        "balance": "6,742.76"
+      },
+      {
+        "date": "2026-01-17",
+        "description": "Standing order Ashcombe",
+        "reference": "874740",
+        "debit": "263.78",
+        "balance": "6,478.98"
+      },
+      {
+        "date": "2026-01-22",
+        "description": "Faster payment Thornbury",
+        "reference": "887732",
+        "debit": "295.92",
+        "balance": "6,183.06"
+      },
+      {
+        "date": "2026-01-23",
+        "description": "Faster payment Yarrowby",
+        "reference": "841115",
+        "debit": "300.15",
+        "balance": "5,882.91"
+      },
+      {
+        "date": "2026-01-24",
+        "description": "Standing order Vantor",
+        "reference": "209551",
+        "debit": "13.87",
+        "balance": "5,869.04"
+      },
+      {
+        "date": "2026-01-24",
+        "description": "Standing order Tarnwick",
+        "reference": "488810",
+        "debit": "216.24",
+        "balance": "5,652.80"
+      },
+      {
+        "date": "2026-01-24",
+        "description": "Standing order Jessamine",
+        "reference": "153057",
+        "debit": "35.27",
+        "balance": "5,617.53"
+      }
+    ]
+  }
+}

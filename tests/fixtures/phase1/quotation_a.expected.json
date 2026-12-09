@@ -1,0 +1,34 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Brightline Electrical Services LLC",
+    "quote_number": "Q-30518",
+    "quote_date": "2026-12-03",
+    "valid_until": "2027-01-02",
+    "customer_name": "Maple Ridge Apartments",
+    "subtotal": "3142.00",
+    "discount_amount": "-157.10",
+    "tax_amount": "186.56",
+    "total_amount": "3171.46"
+  },
+  "line_items": [
+    {
+      "description": "LED panel light 2x4",
+      "quantity": "24",
+      "unit_price": "68.00",
+      "amount": "1632.00"
+    },
+    {
+      "description": "Installation labour (hours)",
+      "quantity": "16",
+      "unit_price": "85.00",
+      "amount": "1360.00"
+    },
+    {
+      "description": "Disposal of old fixtures",
+      "quantity": "1",
+      "unit_price": "150.00",
+      "amount": "150.00"
+    }
+  ]
+}

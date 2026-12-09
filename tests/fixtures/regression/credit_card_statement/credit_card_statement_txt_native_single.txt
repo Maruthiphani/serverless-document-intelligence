@@ -1,0 +1,34 @@
+CREDIT CARD STATEMENT
+Duskvale Card Services
+
+Cardholder                Hugo Varga
+Card Number               XXXX XXXX XXXX 4396
+Statement Date            30 June 2026
+Payment Due               21 July 2026
+Currency                  EUR
+
+Account Summary
+Previous Balance          395.19
+Payments and Credits      158.08
+Purchases                 1,230.75
+Fees                      0.00
+Interest                  4.51
+New Balance               1,472.37
+Minimum Payment           44.17
+Credit Limit              11,040.00
+Available Credit          9,567.63
+
+Transactions
+| Trans Date | Post Date | Description | Reference | Amount |
+|---|---|---|---|---|
+| 2 June 2026 | 3 June 2026 | Saltmarsh Books | TX88487591 | 50.47 |
+| 4 June 2026 | 5 June 2026 | Payment received - thank you | TX36438269 | -158.08 |
+| 4 June 2026 | 5 June 2026 | Jessamine Cafe | TX33479589 | 155.23 |
+| 5 June 2026 | 6 June 2026 | Glenmara Books | TX56563900 | 131.56 |
+| 9 June 2026 | 10 June 2026 | Rookwell Hotels | TX78424773 | 111.57 |
+| 11 June 2026 | 12 June 2026 | Saltmarsh Hardware | TX41054553 | 15.14 |
+| 13 June 2026 | 14 June 2026 | Bellmere Fuel | TX43485251 | 231.81 |
+| 18 June 2026 | 19 June 2026 | Zephyrine Market | TX54091260 | 115.69 |
+| 19 June 2026 | 20 June 2026 | Vantor Books | TX16290204 | 212.57 |
+| 26 June 2026 | 27 June 2026 | Verdance Books | TX17005551 | 206.71 |
+| 30 June 2026 | 1 July 2026 | Interest charge on purchases | TX74050475 | 4.51 |

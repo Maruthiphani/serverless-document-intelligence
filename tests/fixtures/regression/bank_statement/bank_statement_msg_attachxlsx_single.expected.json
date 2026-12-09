@@ -1,0 +1,111 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Silverbirch Credit Union",
+    "account_holder": "Ishaan Menon",
+    "account_number": "****9592",
+    "statement_date": "2026-04-01",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "currency": "INR",
+    "opening_balance": "6,02,620.85",
+    "total_credits": "3,86,174.21",
+    "total_debits": "1,28,489.99",
+    "closing_balance": "8,60,305.07"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-03-02",
+        "description": "POS Marrowgate",
+        "reference": "700209",
+        "debit": "26,624.17",
+        "balance": "5,75,996.68"
+      },
+      {
+        "date": "2026-03-05",
+        "description": "IMPS Marrowgate",
+        "reference": "618975",
+        "debit": "6,336.55",
+        "balance": "5,69,660.13"
+      },
+      {
+        "date": "2026-03-05",
+        "description": "POS Orchardine",
+        "reference": "329743",
+        "debit": "15,363.21",
+        "balance": "5,54,296.92"
+      },
+      {
+        "date": "2026-03-06",
+        "description": "IMPS Rookwell",
+        "reference": "396906",
+        "debit": "21,092.81",
+        "balance": "5,33,204.11"
+      },
+      {
+        "date": "2026-03-08",
+        "description": "IMPS Umberfield",
+        "reference": "711768",
+        "debit": "14,436.36",
+        "balance": "5,18,767.75"
+      },
+      {
+        "date": "2026-03-08",
+        "description": "POS Wexcombe",
+        "reference": "274947",
+        "debit": "11,419.61",
+        "balance": "5,07,348.14"
+      },
+      {
+        "date": "2026-03-14",
+        "description": "Salary Ashcombe",
+        "reference": "719324",
+        "credit": "3,09,728.63",
+        "balance": "8,17,076.77"
+      },
+      {
+        "date": "2026-03-15",
+        "description": "ATM WDL Vantor",
+        "reference": "710448",
+        "debit": "22,134.77",
+        "balance": "7,94,942.00"
+      },
+      {
+        "date": "2026-03-16",
+        "description": "UPI Zephyrine",
+        "reference": "927406",
+        "credit": "6,523.84",
+        "balance": "8,01,465.84"
+      },
+      {
+        "date": "2026-03-17",
+        "description": "NEFT Hollinbrook",
+        "reference": "902804",
+        "debit": "11,082.51",
+        "balance": "7,90,383.33"
+      },
+      {
+        "date": "2026-03-18",
+        "description": "NEFT Wexcombe",
+        "reference": "177184",
+        "credit": "31,043.08",
+        "balance": "8,21,426.41"
+      },
+      {
+        "date": "2026-03-21",
+        "description": "POS Larchmont",
+        "reference": "935644",
+        "credit": "10,184.87",
+        "balance": "8,31,611.28"
+      },
+      {
+        "date": "2026-03-22",
+        "description": "IMPS Silverbirch",
+        "reference": "496209",
+        "credit": "28,693.79",
+        "balance": "8,60,305.07"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Tarnwick Healthcare Ltd.",
+    "quote_number": "Q-90494",
+    "quote_date": "2026-04-27",
+    "valid_until": "2026-05-27",
+    "customer_name": "Fernhollow Logistics Ltd.",
+    "currency": "CAD",
+    "subtotal": "993.24",
+    "discount_amount": "29.80",
+    "tax_amount": "125.25",
+    "total_amount": "1,088.69"
+  },
+  "line_items": [
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "1",
+      "unit_price": "20.55",
+      "amount": "20.55"
+    },
+    {
+      "description": "Saline ampoules 20x10ml",
+      "quantity": "14",
+      "unit_price": "17.02",
+      "amount": "238.28"
+    },
+    {
+      "description": "Cotton swabs sterile 100",
+      "quantity": "11",
+      "unit_price": "9.35",
+      "amount": "102.85"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "7",
+      "unit_price": "19.40",
+      "amount": "135.80"
+    },
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "14",
+      "unit_price": "9.31",
+      "amount": "130.34"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "8",
+      "unit_price": "31.36",
+      "amount": "250.88"
+    },
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "2",
+      "unit_price": "12.13",
+      "amount": "24.26"
+    },
+    {
+      "description": "Surgical masks IIR 50",
+      "quantity": "4",
+      "unit_price": "12.27",
+      "amount": "49.08"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "1",
+      "unit_price": "41.20",
+      "amount": "41.20"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Marrowgate Logistics Inc.",
+    "currency": "USD",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "1,012,684",
+    "net_cash_investing": "-258,637",
+    "net_cash_financing": "-27,060",
+    "fx_effect": "4,850",
+    "net_change_in_cash": "731,837",
+    "cash_beginning": "332,768",
+    "cash_end": "1,064,605"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "892,013",
+        "prior_amount": "767,131"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "158,570",
+        "prior_amount": "139,541"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-18,988",
+        "prior_amount": "-21,076"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "52,021",
+        "prior_amount": "61,384"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "34,217",
+        "prior_amount": "33,190"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-105,149",
+        "prior_amount": "-108,303"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-290,757",
+        "prior_amount": "-238,420"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "25,396",
+        "prior_amount": "28,443"
+      },
+      {
+        "description": "Interest received",
+        "amount": "6,724",
+        "prior_amount": "6,589"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "161,972",
+        "prior_amount": "129,577"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-93,569",
+        "prior_amount": "-108,540"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-68,737",
+        "prior_amount": "-81,109"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-26,726",
+        "prior_amount": "-30,734"
+      }
+    ]
+  }
+}

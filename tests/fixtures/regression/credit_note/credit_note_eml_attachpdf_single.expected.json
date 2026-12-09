@@ -1,0 +1,47 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Ashcombe Catering Supplies LLP",
+    "credit_note_number": "CN-2026-832",
+    "credit_note_date": "2026-06-22",
+    "original_invoice_number": "INV-2026-8521",
+    "customer_name": "Ashcombe Construction LLP",
+    "reason": "Pricing error on original invoice",
+    "currency": "INR",
+    "subtotal": "93,889.73",
+    "tax_amount": "16,900.15",
+    "total_amount": "1,10,789.88"
+  },
+  "line_items": [
+    {
+      "description": "Tinned tomatoes 2.5kg",
+      "quantity": "23",
+      "unit_price": "313.47",
+      "amount": "7,209.81"
+    },
+    {
+      "description": "Smoked paprika 500g",
+      "quantity": "4",
+      "unit_price": "1,055.63",
+      "amount": "4,222.52"
+    },
+    {
+      "description": "Free-range eggs 30",
+      "quantity": "7",
+      "unit_price": "819.03",
+      "amount": "5,733.21"
+    },
+    {
+      "description": "Parmesan wedge 1kg",
+      "quantity": "6",
+      "unit_price": "2,333.81",
+      "amount": "14,002.86"
+    },
+    {
+      "description": "Olive oil extra virgin 5L",
+      "quantity": "21",
+      "unit_price": "2,986.73",
+      "amount": "62,721.33"
+    }
+  ]
+}

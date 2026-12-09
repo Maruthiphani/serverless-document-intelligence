@@ -1,0 +1,35 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Thornbury Engineering LLC",
+    "credit_note_number": "CN-2026-446",
+    "credit_note_date": "2026-09-12",
+    "original_invoice_number": "INV-2026-2775",
+    "customer_name": "Jessamine Property Services Corp.",
+    "reason": "Pricing error on original invoice",
+    "currency": "USD",
+    "subtotal": "1,057.97",
+    "tax_amount": "87.28",
+    "total_amount": "1,145.25"
+  },
+  "line_items": [
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "14",
+      "unit_price": "70.56",
+      "amount": "987.84"
+    },
+    {
+      "description": "Cable ties 300mm 100pk",
+      "quantity": "10",
+      "unit_price": "5.27",
+      "amount": "52.70"
+    },
+    {
+      "description": "Hex bolt M10x40 zinc",
+      "quantity": "1",
+      "unit_price": "17.43",
+      "amount": "17.43"
+    }
+  ]
+}

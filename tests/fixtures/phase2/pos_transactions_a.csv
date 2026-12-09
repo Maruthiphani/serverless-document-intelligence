@@ -1,0 +1,17 @@
+Store: Northgate Books
+Transaction Report 2026-12-04
+Time,Receipt,Type,Tender,Amount
+09:14,R-50211,Sale,Card,42.50
+09:31,R-50212,Sale,Cash,12.99
+10:02,R-50213,Sale,Card,89.97
+10:45,R-50214,Refund,Card,-18.99
+11:20,R-50215,Sale,Card,24.00
+12:05,R-50216,Sale,Mobile,56.48
+13:40,R-50217,Refund,Cash,-12.50
+14:12,R-50218,Sale,Card,130.25
+15:33,R-50219,Sale,Cash,7.99
+16:50,R-50220,Sale,Card,61.75
+Total Sales,425.93
+Total Refunds,-31.49
+Net Total,394.44
+Transactions,10

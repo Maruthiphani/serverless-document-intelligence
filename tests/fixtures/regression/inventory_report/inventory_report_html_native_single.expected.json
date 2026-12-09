@@ -1,0 +1,150 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Vantor Healthcare Ltd",
+    "location": "Warehouse C - Norwich NR2 1QA",
+    "report_date": "2026-10-31",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "report_number": "INV-202610-49",
+    "valuation_method": "Weighted average",
+    "currency": "GBP",
+    "total_inventory_value": "27,642.42"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "MED-1000",
+        "description": "Blood pressure cuff adult - blue",
+        "unit": "ea",
+        "opening_qty": "165",
+        "received_qty": "247",
+        "issued_qty": "133",
+        "adjustment_qty": "3",
+        "closing_qty": "282",
+        "unit_cost": "17.09",
+        "inventory_value": "4,819.38"
+      },
+      {
+        "sku": "MED-1007",
+        "description": "Blood pressure cuff adult",
+        "unit": "ea",
+        "opening_qty": "100",
+        "received_qty": "280",
+        "issued_qty": "129",
+        "adjustment_qty": "3",
+        "closing_qty": "254",
+        "unit_cost": "14.63",
+        "inventory_value": "3,716.02"
+      },
+      {
+        "sku": "MED-1014",
+        "description": "Hand sanitiser 5L",
+        "unit": "ea",
+        "opening_qty": "243",
+        "received_qty": "134",
+        "issued_qty": "106",
+        "adjustment_qty": "0",
+        "closing_qty": "271",
+        "unit_cost": "13.05",
+        "inventory_value": "3,536.55"
+      },
+      {
+        "sku": "MED-1021",
+        "description": "Examination couch roll - blue",
+        "unit": "roll",
+        "opening_qty": "57",
+        "received_qty": "12",
+        "issued_qty": "34",
+        "adjustment_qty": "-1",
+        "closing_qty": "34",
+        "unit_cost": "2.71",
+        "inventory_value": "92.14"
+      },
+      {
+        "sku": "MED-1028",
+        "description": "Blood pressure cuff adult - twin pack",
+        "unit": "ea",
+        "opening_qty": "198",
+        "received_qty": "63",
+        "issued_qty": "65",
+        "adjustment_qty": "0",
+        "closing_qty": "196",
+        "unit_cost": "18.54",
+        "inventory_value": "3,633.84"
+      },
+      {
+        "sku": "MED-1035",
+        "description": "Hand sanitiser 5L - blue",
+        "unit": "ea",
+        "opening_qty": "291",
+        "received_qty": "90",
+        "issued_qty": "145",
+        "adjustment_qty": "0",
+        "closing_qty": "236",
+        "unit_cost": "9.69",
+        "inventory_value": "2,286.84"
+      },
+      {
+        "sku": "MED-1042",
+        "description": "Wound dressing 10cm - grade A",
+        "unit": "pk",
+        "opening_qty": "2",
+        "received_qty": "275",
+        "issued_qty": "129",
+        "adjustment_qty": "0",
+        "closing_qty": "148",
+        "unit_cost": "4.22",
+        "inventory_value": "624.56"
+      },
+      {
+        "sku": "MED-1049",
+        "description": "Digital thermometer - large",
+        "unit": "ea",
+        "opening_qty": "1",
+        "received_qty": "236",
+        "issued_qty": "87",
+        "adjustment_qty": "-2",
+        "closing_qty": "148",
+        "unit_cost": "6.26",
+        "inventory_value": "926.48"
+      },
+      {
+        "sku": "MED-1056",
+        "description": "Sterile gauze 10x10 100 - large",
+        "unit": "pk",
+        "opening_qty": "264",
+        "received_qty": "55",
+        "issued_qty": "52",
+        "adjustment_qty": "0",
+        "closing_qty": "267",
+        "unit_cost": "6.02",
+        "inventory_value": "1,607.34"
+      },
+      {
+        "sku": "MED-1063",
+        "description": "Pulse oximeter - large",
+        "unit": "ea",
+        "opening_qty": "77",
+        "received_qty": "243",
+        "issued_qty": "30",
+        "adjustment_qty": "0",
+        "closing_qty": "290",
+        "unit_cost": "17.34",
+        "inventory_value": "5,028.60"
+      },
+      {
+        "sku": "MED-1070",
+        "description": "Hand sanitiser 5L - twin pack",
+        "unit": "ea",
+        "opening_qty": "106",
+        "received_qty": "109",
+        "issued_qty": "108",
+        "adjustment_qty": "0",
+        "closing_qty": "107",
+        "unit_cost": "12.81",
+        "inventory_value": "1,370.67"
+      }
+    ]
+  }
+}

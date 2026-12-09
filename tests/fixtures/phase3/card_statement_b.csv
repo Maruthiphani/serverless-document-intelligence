@@ -1,0 +1,23 @@
+Northstar Bank Card Services
+Card Activity Statement
+Card Number,**** 3390
+Statement Date,2026-11-15
+Payment Due Date,2026-12-10
+Currency,USD
+Previous Balance,"2,310.00"
+Payments,"-2,310.00"
+Purchases,654.77
+Fees,2.85
+New Balance,657.62
+Minimum Payment,25.00
+
+Date,Description,Amount
+2026-10-16,Payment Received,"-2,310.00"
+2026-10-18,Northwind Groceries,112.48
+2026-10-21,Cinema Plaza,36.00
+2026-10-25,Rail Pass Monthly,129.00
+2026-10-29,Garden Bistro,64.25
+2026-11-02,Bookhaven Online,27.90
+2026-11-06,Foreign Transaction Fee,2.85
+2026-11-09,Alpine Outfitters,188.00
+2026-11-12,Northwind Groceries,97.14

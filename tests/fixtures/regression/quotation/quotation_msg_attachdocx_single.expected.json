@@ -1,0 +1,59 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Hollinbrook Healthcare Inc.",
+    "quote_number": "Q-77770",
+    "quote_date": "2026-03-20",
+    "valid_until": "2026-04-19",
+    "customer_name": "Wolfridge Property Services Inc.",
+    "currency": "CAD",
+    "subtotal": "2,004.54",
+    "discount_amount": "200.45",
+    "tax_amount": "234.53",
+    "total_amount": "2,038.62"
+  },
+  "line_items": [
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "18",
+      "unit_price": "11.57",
+      "amount": "208.26"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "19",
+      "unit_price": "36.06",
+      "amount": "685.14"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "3",
+      "unit_price": "39.40",
+      "amount": "118.20"
+    },
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "8",
+      "unit_price": "8.28",
+      "amount": "66.24"
+    },
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "18",
+      "unit_price": "26.71",
+      "amount": "480.78"
+    },
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "18",
+      "unit_price": "16.51",
+      "amount": "297.18"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "6",
+      "unit_price": "24.79",
+      "amount": "148.74"
+    }
+  ]
+}

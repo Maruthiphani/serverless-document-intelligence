@@ -1,0 +1,108 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Zephyrine Card Services",
+    "cardholder_name": "Zara Haverford",
+    "card_number": "XXXX XXXX XXXX 4910",
+    "statement_date": "2026-07-31",
+    "payment_due_date": "2026-08-21",
+    "currency": "CAD",
+    "previous_balance": "789.94",
+    "payments_credits": "315.98",
+    "purchases_total": "1,720.42",
+    "fees_total": "8.70",
+    "interest_total": "9.01",
+    "new_balance": "2,212.09",
+    "minimum_payment": "66.36",
+    "credit_limit": "16,440.00",
+    "available_credit": "14,227.91"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-07-02",
+        "description": "Vantor Air",
+        "amount": "18.21",
+        "posting_date": "2026-07-03",
+        "reference": "TX94802536"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "Marrowgate Pharmacy",
+        "amount": "78.93",
+        "posting_date": "2026-07-03",
+        "reference": "TX21518536"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "Corrowan Cafe",
+        "amount": "321.91",
+        "posting_date": "2026-07-03",
+        "reference": "TX95233119"
+      },
+      {
+        "date": "2026-07-03",
+        "description": "Upland Books",
+        "amount": "351.66",
+        "posting_date": "2026-07-04",
+        "reference": "TX59868483"
+      },
+      {
+        "date": "2026-07-04",
+        "description": "Payment received - thank you",
+        "amount": "-315.98",
+        "posting_date": "2026-07-05",
+        "reference": "TX53450018"
+      },
+      {
+        "date": "2026-07-05",
+        "description": "Saltmarsh Cafe",
+        "amount": "134.63",
+        "posting_date": "2026-07-06",
+        "reference": "TX54916602"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "Saltmarsh Market",
+        "amount": "225.86",
+        "posting_date": "2026-07-20",
+        "reference": "TX55207672"
+      },
+      {
+        "date": "2026-07-22",
+        "description": "Zephyrine Hotels",
+        "amount": "95.55",
+        "posting_date": "2026-07-23",
+        "reference": "TX37691290"
+      },
+      {
+        "date": "2026-07-23",
+        "description": "Wolfridge Pharmacy",
+        "amount": "172.57",
+        "posting_date": "2026-07-24",
+        "reference": "TX43366289"
+      },
+      {
+        "date": "2026-07-29",
+        "description": "Jessamine Hotels",
+        "amount": "321.10",
+        "posting_date": "2026-07-30",
+        "reference": "TX24398571"
+      },
+      {
+        "date": "2026-07-31",
+        "description": "Foreign transaction fee",
+        "amount": "8.70",
+        "posting_date": "2026-08-01",
+        "reference": "TX85726103"
+      },
+      {
+        "date": "2026-07-31",
+        "description": "Interest charge on purchases",
+        "amount": "9.01",
+        "posting_date": "2026-08-01",
+        "reference": "TX90364795"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Vantor Logistics Pty Ltd",
+    "currency": "AUD",
+    "period_end": "2026-06-30",
+    "revenue": "7,088,731",
+    "cost_of_sales": "3,615,252",
+    "gross_profit": "3,473,479",
+    "total_operating_expenses": "1,397,476",
+    "operating_income": "2,076,003",
+    "other_income": "24,222",
+    "interest_expense": "80,895",
+    "income_before_tax": "2,019,330",
+    "income_tax": "504,832",
+    "net_income": "1,514,498"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "2,584,173",
+        "prior_amount": "2,765,065"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "4,504,558",
+        "prior_amount": "5,180,241"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Telephone and internet",
+        "amount": "236,649",
+        "prior_amount": "265,046"
+      },
+      {
+        "description": "Marketing",
+        "amount": "195,637",
+        "prior_amount": "217,157"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "245,394",
+        "prior_amount": "233,124"
+      },
+      {
+        "description": "Utilities",
+        "amount": "278,899",
+        "prior_amount": "251,009"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "209,002",
+        "prior_amount": "175,561"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "231,895",
+        "prior_amount": "185,516"
+      }
+    ]
+  }
+}

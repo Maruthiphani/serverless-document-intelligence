@@ -1,0 +1,122 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Wexcombe Holdings Ltd",
+    "payroll_number": "PR-2026-17",
+    "pay_period_start": "2026-02-01",
+    "pay_period_end": "2026-02-28",
+    "pay_date": "2026-02-26",
+    "currency": "GBP",
+    "employee_count": "10",
+    "total_gross": "87,915.48",
+    "total_taxes": "22,352.12",
+    "total_deductions": "5,274.93",
+    "total_net": "60,288.43",
+    "total_employer_contributions": "14,769.79",
+    "total_employer_cost": "102,685.27"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "P1000",
+        "employee_name": "Celeste Whitcombe",
+        "department": "Engineering",
+        "gross_pay": "12,451.94",
+        "taxes": "3,144.11",
+        "deductions": "747.12",
+        "net_pay": "8,560.71",
+        "employer_contributions": "2,091.93"
+      },
+      {
+        "employee_id": "P1003",
+        "employee_name": "Delphine Haverford",
+        "department": "Support",
+        "gross_pay": "6,683.30",
+        "taxes": "1,503.74",
+        "deductions": "401.00",
+        "net_pay": "4,778.56",
+        "employer_contributions": "1,122.79"
+      },
+      {
+        "employee_id": "E1006",
+        "employee_name": "Nikhil Fairbrother",
+        "department": "Operations",
+        "gross_pay": "10,787.86",
+        "taxes": "2,912.72",
+        "deductions": "647.27",
+        "net_pay": "7,227.87",
+        "employer_contributions": "1,812.36"
+      },
+      {
+        "employee_id": "P1009",
+        "employee_name": "Aoife Kavanagh",
+        "department": "Finance",
+        "gross_pay": "5,322.18",
+        "taxes": "1,197.49",
+        "deductions": "319.33",
+        "net_pay": "3,805.36",
+        "employer_contributions": "894.13"
+      },
+      {
+        "employee_id": "P1012",
+        "employee_name": "Viktor Lisowski",
+        "department": "Operations",
+        "gross_pay": "6,066.20",
+        "taxes": "1,607.54",
+        "deductions": "363.97",
+        "net_pay": "4,094.69",
+        "employer_contributions": "1,019.12"
+      },
+      {
+        "employee_id": "E1015",
+        "employee_name": "Ines Achterberg",
+        "department": "Support",
+        "gross_pay": "8,783.06",
+        "taxes": "2,371.43",
+        "deductions": "526.98",
+        "net_pay": "5,884.65",
+        "employer_contributions": "1,475.55"
+      },
+      {
+        "employee_id": "E1018",
+        "employee_name": "Odette Rathbone",
+        "department": "Sales",
+        "gross_pay": "6,684.60",
+        "taxes": "1,721.28",
+        "deductions": "401.08",
+        "net_pay": "4,562.24",
+        "employer_contributions": "1,123.01"
+      },
+      {
+        "employee_id": "W1021",
+        "employee_name": "Mireille Penhaligon",
+        "department": "Finance",
+        "gross_pay": "11,529.24",
+        "taxes": "2,738.19",
+        "deductions": "691.75",
+        "net_pay": "8,099.30",
+        "employer_contributions": "1,936.91"
+      },
+      {
+        "employee_id": "P1024",
+        "employee_name": "Keiko Sundqvist",
+        "department": "Finance",
+        "gross_pay": "7,877.94",
+        "taxes": "1,930.10",
+        "deductions": "472.68",
+        "net_pay": "5,475.16",
+        "employer_contributions": "1,323.49"
+      },
+      {
+        "employee_id": "E1027",
+        "employee_name": "Rosalind Eriksen",
+        "department": "Support",
+        "gross_pay": "11,729.16",
+        "taxes": "3,225.52",
+        "deductions": "703.75",
+        "net_pay": "7,799.89",
+        "employer_contributions": "1,970.50"
+      }
+    ]
+  }
+}

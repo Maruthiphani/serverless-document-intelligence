@@ -1,0 +1,19 @@
+{
+  "Env": "staging",
+  "StackName": "praj-staging",
+  "Region": "us-east-1",
+  "AccountId": "<fill-in>",
+  "CreateVpcEndpoints": "true",
+  "VpcId": "<fill-in>",
+  "PrivateSubnetIds": "<fill-in>",
+  "BringYourOwnDb": "true",
+  "ExistingDbClusterEndpoint": "<fill-in>",
+  "ExistingDbPort": "5432",
+  "ExistingDbName": "praj_staging",
+  "ExistingDbSecretArn": "<fill-in>",
+  "MigrateDbSecretArn": "<fill-in>",
+  "ExistingDbSecurityGroupId": "<fill-in>",
+  "BedrockRegion": "us-east-1",
+  "BedrockModelId": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "TenantInferenceProfiles": "{\"t-alpha\":\"arn:aws:bedrock:us-east-1:123456789012:application-inference-profile/exampleprof01\"}"
+}

@@ -1,0 +1,126 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Umberfield Healthcare Limited",
+    "location": "Warehouse A - Galway H91 E2K7",
+    "report_date": "2026-03-31",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "report_number": "INV-202603-65",
+    "valuation_method": "Weighted average",
+    "currency": "EUR",
+    "total_inventory_value": "11,870.00"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "MED-1000",
+        "description": "Saline ampoules 20x10ml - twin pack",
+        "unit": "pk",
+        "opening_qty": "126",
+        "received_qty": "169",
+        "issued_qty": "119",
+        "adjustment_qty": "0",
+        "closing_qty": "176",
+        "unit_cost": "3.78",
+        "inventory_value": "665.28"
+      },
+      {
+        "sku": "MED-1007",
+        "description": "Surgical masks IIR 50 - blue",
+        "unit": "box",
+        "opening_qty": "224",
+        "received_qty": "48",
+        "issued_qty": "114",
+        "adjustment_qty": "0",
+        "closing_qty": "158",
+        "unit_cost": "6.45",
+        "inventory_value": "1,019.10"
+      },
+      {
+        "sku": "MED-1014",
+        "description": "Wound dressing 10cm - blue",
+        "unit": "pk",
+        "opening_qty": "293",
+        "received_qty": "130",
+        "issued_qty": "223",
+        "adjustment_qty": "0",
+        "closing_qty": "200",
+        "unit_cost": "5.11",
+        "inventory_value": "1,022.00"
+      },
+      {
+        "sku": "MED-1021",
+        "description": "Digital thermometer - grade A",
+        "unit": "ea",
+        "opening_qty": "262",
+        "received_qty": "228",
+        "issued_qty": "106",
+        "adjustment_qty": "-2",
+        "closing_qty": "382",
+        "unit_cost": "12.33",
+        "inventory_value": "4,710.06"
+      },
+      {
+        "sku": "MED-1028",
+        "description": "Digital thermometer - small",
+        "unit": "ea",
+        "opening_qty": "75",
+        "received_qty": "244",
+        "issued_qty": "58",
+        "adjustment_qty": "0",
+        "closing_qty": "261",
+        "unit_cost": "9.11",
+        "inventory_value": "2,377.71"
+      },
+      {
+        "sku": "MED-1035",
+        "description": "Digital thermometer - twin pack",
+        "unit": "ea",
+        "opening_qty": "43",
+        "received_qty": "134",
+        "issued_qty": "80",
+        "adjustment_qty": "-2",
+        "closing_qty": "95",
+        "unit_cost": "8.43",
+        "inventory_value": "800.85"
+      },
+      {
+        "sku": "MED-1042",
+        "description": "Wound dressing 10cm",
+        "unit": "pk",
+        "opening_qty": "89",
+        "received_qty": "116",
+        "issued_qty": "175",
+        "adjustment_qty": "0",
+        "closing_qty": "30",
+        "unit_cost": "7.34",
+        "inventory_value": "220.20"
+      },
+      {
+        "sku": "MED-1049",
+        "description": "Sharps container 5L - bulk",
+        "unit": "ea",
+        "opening_qty": "217",
+        "received_qty": "171",
+        "issued_qty": "224",
+        "adjustment_qty": "0",
+        "closing_qty": "164",
+        "unit_cost": "2.37",
+        "inventory_value": "388.68"
+      },
+      {
+        "sku": "MED-1056",
+        "description": "Nitrile exam gloves M 100 - twin pack",
+        "unit": "box",
+        "opening_qty": "238",
+        "received_qty": "152",
+        "issued_qty": "234",
+        "adjustment_qty": "0",
+        "closing_qty": "156",
+        "unit_cost": "4.27",
+        "inventory_value": "666.12"
+      }
+    ]
+  }
+}

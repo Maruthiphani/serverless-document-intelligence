@@ -1,0 +1,138 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Ashcombe Office Supplies Inc.",
+    "location": "Warehouse C - Austin, TX 78701",
+    "report_date": "2026-01-31",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "report_number": "INV-202601-49",
+    "valuation_method": "FIFO",
+    "currency": "USD",
+    "total_inventory_value": "22,438.49"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "OFF-1000",
+        "description": "Label tape 12mm - blue",
+        "unit": "ea",
+        "opening_qty": "274",
+        "received_qty": "209",
+        "issued_qty": "40",
+        "adjustment_qty": "0",
+        "closing_qty": "443",
+        "unit_cost": "7.88",
+        "inventory_value": "3,490.84"
+      },
+      {
+        "sku": "OFF-1007",
+        "description": "Sticky notes 76x76 12pk - large",
+        "unit": "pk",
+        "opening_qty": "221",
+        "received_qty": "216",
+        "issued_qty": "140",
+        "adjustment_qty": "0",
+        "closing_qty": "297",
+        "unit_cost": "6.90",
+        "inventory_value": "2,049.30"
+      },
+      {
+        "sku": "OFF-1014",
+        "description": "Whiteboard markers 4pk - twin pack",
+        "unit": "pk",
+        "opening_qty": "91",
+        "received_qty": "147",
+        "issued_qty": "167",
+        "adjustment_qty": "-1",
+        "closing_qty": "70",
+        "unit_cost": "3.27",
+        "inventory_value": "228.90"
+      },
+      {
+        "sku": "OFF-1021",
+        "description": "Gel pens black 12pk - blue",
+        "unit": "pk",
+        "opening_qty": "78",
+        "received_qty": "119",
+        "issued_qty": "43",
+        "adjustment_qty": "0",
+        "closing_qty": "154",
+        "unit_cost": "6.97",
+        "inventory_value": "1,073.38"
+      },
+      {
+        "sku": "OFF-1028",
+        "description": "Gel pens black 12pk - grade A",
+        "unit": "pk",
+        "opening_qty": "98",
+        "received_qty": "127",
+        "issued_qty": "62",
+        "adjustment_qty": "0",
+        "closing_qty": "163",
+        "unit_cost": "7.81",
+        "inventory_value": "1,273.03"
+      },
+      {
+        "sku": "OFF-1035",
+        "description": "Archive boxes 10pk - small",
+        "unit": "pk",
+        "opening_qty": "8",
+        "received_qty": "177",
+        "issued_qty": "51",
+        "adjustment_qty": "0",
+        "closing_qty": "134",
+        "unit_cost": "14.36",
+        "inventory_value": "1,924.24"
+      },
+      {
+        "sku": "OFF-1042",
+        "description": "Stapler heavy duty - small",
+        "unit": "ea",
+        "opening_qty": "278",
+        "received_qty": "82",
+        "issued_qty": "191",
+        "adjustment_qty": "3",
+        "closing_qty": "172",
+        "unit_cost": "22.58",
+        "inventory_value": "3,883.76"
+      },
+      {
+        "sku": "OFF-1049",
+        "description": "A4 copier paper 80gsm - grey",
+        "unit": "box",
+        "opening_qty": "51",
+        "received_qty": "38",
+        "issued_qty": "89",
+        "adjustment_qty": "0",
+        "closing_qty": "0",
+        "unit_cost": "15.50",
+        "inventory_value": "0.00"
+      },
+      {
+        "sku": "OFF-1056",
+        "description": "Ergonomic footrest - small",
+        "unit": "ea",
+        "opening_qty": "310",
+        "received_qty": "119",
+        "issued_qty": "193",
+        "adjustment_qty": "-2",
+        "closing_qty": "234",
+        "unit_cost": "31.46",
+        "inventory_value": "7,361.64"
+      },
+      {
+        "sku": "OFF-1063",
+        "description": "Whiteboard markers 4pk - bulk",
+        "unit": "pk",
+        "opening_qty": "320",
+        "received_qty": "128",
+        "issued_qty": "156",
+        "adjustment_qty": "0",
+        "closing_qty": "292",
+        "unit_cost": "3.95",
+        "inventory_value": "1,153.40"
+      }
+    ]
+  }
+}

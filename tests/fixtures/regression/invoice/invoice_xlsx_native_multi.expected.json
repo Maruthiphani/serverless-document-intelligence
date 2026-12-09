@@ -1,0 +1,330 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Duskvale Digital Services Corp.",
+    "vendor_address": "397 Quarry Road, Hamilton, ON L8P 4R5",
+    "invoice_number": "TI-2026-3420",
+    "invoice_date": "2026-08-08",
+    "due_date": "2026-09-22",
+    "purchase_order_number": "PO-42652",
+    "customer_name": "Vantor Retail Inc.",
+    "currency": "CAD",
+    "subtotal": "116,103.78",
+    "tax_amount": "15,093.49",
+    "total_amount": "131,197.27"
+  },
+  "line_items": [
+    {
+      "description": "Wireless access point - large",
+      "quantity": "11",
+      "unit_price": "195.09",
+      "amount": "2,145.99"
+    },
+    {
+      "description": "USB-C travel adapter - grey",
+      "quantity": "17",
+      "unit_price": "65.50",
+      "amount": "1,113.50"
+    },
+    {
+      "description": "Cloud backup 500GB monthly - blue",
+      "quantity": "7",
+      "unit_price": "38.94",
+      "amount": "272.58"
+    },
+    {
+      "description": "Managed switch 24-port",
+      "quantity": "10",
+      "unit_price": "859.45",
+      "amount": "8,594.50"
+    },
+    {
+      "description": "Cloud backup 500GB monthly - twin pack",
+      "quantity": "14",
+      "unit_price": "25.12",
+      "amount": "351.68"
+    },
+    {
+      "description": "Helpdesk support",
+      "quantity": "14",
+      "unit_price": "148.07",
+      "amount": "2,072.98"
+    },
+    {
+      "description": "Wireless access point - bulk",
+      "quantity": "4",
+      "unit_price": "197.72",
+      "amount": "790.88"
+    },
+    {
+      "description": "USB-C travel adapter - large",
+      "quantity": "23",
+      "unit_price": "60.31",
+      "amount": "1,387.13"
+    },
+    {
+      "description": "Laptop docking station - bulk",
+      "quantity": "6",
+      "unit_price": "306.14",
+      "amount": "1,836.84"
+    },
+    {
+      "description": "Managed switch 24-port - bulk",
+      "quantity": "2",
+      "unit_price": "804.49",
+      "amount": "1,608.98"
+    },
+    {
+      "description": "27in IPS monitor - blue",
+      "quantity": "6",
+      "unit_price": "385.21",
+      "amount": "2,311.26"
+    },
+    {
+      "description": "Network cabling install - grade A",
+      "quantity": "13",
+      "unit_price": "128.46",
+      "amount": "1,669.98"
+    },
+    {
+      "description": "SSD 1TB NVMe - grade A",
+      "quantity": "19",
+      "unit_price": "137.44",
+      "amount": "2,611.36"
+    },
+    {
+      "description": "SSD 1TB NVMe - grey",
+      "quantity": "21",
+      "unit_price": "100.50",
+      "amount": "2,110.50"
+    },
+    {
+      "description": "Rack UPS 1500VA",
+      "quantity": "22",
+      "unit_price": "714.87",
+      "amount": "15,727.14"
+    },
+    {
+      "description": "27in IPS monitor - twin pack",
+      "quantity": "6",
+      "unit_price": "332.01",
+      "amount": "1,992.06"
+    },
+    {
+      "description": "Endpoint security licence 12m - twin pack",
+      "quantity": "24",
+      "unit_price": "54.97",
+      "amount": "1,319.28"
+    },
+    {
+      "description": "Managed switch 24-port - small",
+      "quantity": "1",
+      "unit_price": "630.96",
+      "amount": "630.96"
+    },
+    {
+      "description": "Endpoint security licence 12m - blue",
+      "quantity": "22",
+      "unit_price": "63.41",
+      "amount": "1,395.02"
+    },
+    {
+      "description": "Cat6 patch cable 2m",
+      "quantity": "6",
+      "unit_price": "7.91",
+      "amount": "47.46"
+    },
+    {
+      "description": "Managed switch 24-port - grade A",
+      "quantity": "1",
+      "unit_price": "824.32",
+      "amount": "824.32"
+    },
+    {
+      "description": "Headset noise cancelling",
+      "quantity": "9",
+      "unit_price": "190.47",
+      "amount": "1,714.23"
+    },
+    {
+      "description": "Wireless keyboard and mouse - large",
+      "quantity": "8",
+      "unit_price": "57.28",
+      "amount": "458.24"
+    },
+    {
+      "description": "Rack UPS 1500VA - twin pack",
+      "quantity": "7",
+      "unit_price": "1,201.14",
+      "amount": "8,407.98"
+    },
+    {
+      "description": "SSD 1TB NVMe - twin pack",
+      "quantity": "14",
+      "unit_price": "189.50",
+      "amount": "2,653.00"
+    },
+    {
+      "description": "Headset noise cancelling - small",
+      "quantity": "19",
+      "unit_price": "246.46",
+      "amount": "4,682.74"
+    },
+    {
+      "description": "Laptop docking station - blue",
+      "quantity": "11",
+      "unit_price": "132.01",
+      "amount": "1,452.11"
+    },
+    {
+      "description": "Endpoint security licence 12m - grade A",
+      "quantity": "24",
+      "unit_price": "39.50",
+      "amount": "948.00"
+    },
+    {
+      "description": "27in IPS monitor - bulk",
+      "quantity": "6",
+      "unit_price": "318.66",
+      "amount": "1,911.96"
+    },
+    {
+      "description": "Laptop docking station - grade A",
+      "quantity": "17",
+      "unit_price": "312.55",
+      "amount": "5,313.35"
+    },
+    {
+      "description": "Endpoint security licence 12m - small",
+      "quantity": "10",
+      "unit_price": "68.50",
+      "amount": "685.00"
+    },
+    {
+      "description": "Rack UPS 1500VA - grade A",
+      "quantity": "16",
+      "unit_price": "911.62",
+      "amount": "14,585.92"
+    },
+    {
+      "description": "Network cabling install",
+      "quantity": "10",
+      "unit_price": "86.61",
+      "amount": "866.10"
+    },
+    {
+      "description": "USB-C travel adapter - blue",
+      "quantity": "17",
+      "unit_price": "63.76",
+      "amount": "1,083.92"
+    },
+    {
+      "description": "Laptop docking station - small",
+      "quantity": "9",
+      "unit_price": "239.84",
+      "amount": "2,158.56"
+    },
+    {
+      "description": "Cloud backup 500GB monthly - grey",
+      "quantity": "2",
+      "unit_price": "20.76",
+      "amount": "41.52"
+    },
+    {
+      "description": "Headset noise cancelling - bulk",
+      "quantity": "5",
+      "unit_price": "163.55",
+      "amount": "817.75"
+    },
+    {
+      "description": "27in IPS monitor - grade A",
+      "quantity": "6",
+      "unit_price": "390.47",
+      "amount": "2,342.82"
+    },
+    {
+      "description": "Wireless keyboard and mouse - grey",
+      "quantity": "17",
+      "unit_price": "107.95",
+      "amount": "1,835.15"
+    },
+    {
+      "description": "Helpdesk support - blue",
+      "quantity": "13",
+      "unit_price": "183.31",
+      "amount": "2,383.03"
+    },
+    {
+      "description": "USB-C travel adapter - grade A",
+      "quantity": "17",
+      "unit_price": "40.92",
+      "amount": "695.64"
+    },
+    {
+      "description": "Cat6 patch cable 2m - bulk",
+      "quantity": "19",
+      "unit_price": "5.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Wireless access point - grey",
+      "quantity": "17",
+      "unit_price": "166.56",
+      "amount": "2,831.52"
+    },
+    {
+      "description": "Cat6 patch cable 2m - grade A",
+      "quantity": "18",
+      "unit_price": "6.44",
+      "amount": "115.92"
+    },
+    {
+      "description": "Wireless keyboard and mouse",
+      "quantity": "14",
+      "unit_price": "50.72",
+      "amount": "710.08"
+    },
+    {
+      "description": "Laser printer toner - grey",
+      "quantity": "21",
+      "unit_price": "137.90",
+      "amount": "2,895.90"
+    },
+    {
+      "description": "Headset noise cancelling - grey",
+      "quantity": "8",
+      "unit_price": "144.74",
+      "amount": "1,157.92"
+    },
+    {
+      "description": "Cat6 patch cable 2m - grey",
+      "quantity": "21",
+      "unit_price": "7.97",
+      "amount": "167.37"
+    },
+    {
+      "description": "Cat6 patch cable 2m - twin pack",
+      "quantity": "13",
+      "unit_price": "5.17",
+      "amount": "67.21"
+    },
+    {
+      "description": "Laser printer toner - small",
+      "quantity": "2",
+      "unit_price": "131.48",
+      "amount": "262.96"
+    },
+    {
+      "description": "Helpdesk support - grey",
+      "quantity": "10",
+      "unit_price": "117.54",
+      "amount": "1,175.40"
+    },
+    {
+      "description": "Wireless keyboard and mouse - grade A",
+      "quantity": "14",
+      "unit_price": "55.22",
+      "amount": "773.08"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Ivorydale Logistics Ltd",
+    "po_number": "PO-659455",
+    "order_date": "2026-02-01",
+    "delivery_date": "2026-03-01",
+    "supplier_name": "Zephyrine Fine Foods Ltd",
+    "currency": "EUR",
+    "subtotal": "967.73",
+    "discount_amount": "19.35",
+    "tax_amount": "218.13",
+    "shipping_amount": "54.30",
+    "total_amount": "1,220.81"
+  },
+  "line_items": [
+    {
+      "description": "Parmesan wedge 1kg",
+      "quantity": "4",
+      "unit_price": "19.63",
+      "amount": "78.52"
+    },
+    {
+      "description": "Plain flour 16kg",
+      "quantity": "20",
+      "unit_price": "12.79",
+      "amount": "255.80"
+    },
+    {
+      "description": "Arborio rice 5kg",
+      "quantity": "4",
+      "unit_price": "12.08",
+      "amount": "48.32"
+    },
+    {
+      "description": "Tinned tomatoes 2.5kg",
+      "quantity": "3",
+      "unit_price": "5.26",
+      "amount": "15.78"
+    },
+    {
+      "description": "Maple syrup 1L",
+      "quantity": "23",
+      "unit_price": "11.21",
+      "amount": "257.83"
+    },
+    {
+      "description": "Basmati rice 10kg",
+      "quantity": "13",
+      "unit_price": "23.96",
+      "amount": "311.48"
+    }
+  ]
+}

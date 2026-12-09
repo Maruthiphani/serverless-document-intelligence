@@ -1,0 +1,29 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Quillfeather Office Supplies Limited",
+    "credit_note_number": "CN-2026-570",
+    "credit_note_date": "2026-04-16",
+    "original_invoice_number": "INV-2026-6562",
+    "customer_name": "Tarnwick Dental Clinic Ltd",
+    "reason": "Short delivery credited",
+    "currency": "EUR",
+    "subtotal": "354.48",
+    "tax_amount": "81.53",
+    "total_amount": "436.01"
+  },
+  "line_items": [
+    {
+      "description": "Document wallets 50pk",
+      "quantity": "21",
+      "unit_price": "9.84",
+      "amount": "206.64"
+    },
+    {
+      "description": "Gel pens black 12pk",
+      "quantity": "24",
+      "unit_price": "6.16",
+      "amount": "147.84"
+    }
+  ]
+}

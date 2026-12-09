@@ -1,0 +1,412 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Rookwell Credit Union",
+    "account_holder": "Esme Varga",
+    "account_number": "****7975",
+    "statement_date": "2026-08-01",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "currency": "USD",
+    "opening_balance": "6,072.28",
+    "total_credits": "5,053.86",
+    "total_debits": "8,428.57",
+    "closing_balance": "2,697.57"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-07-01",
+        "description": "POS purchase Duskvale",
+        "reference": "853224",
+        "debit": "333.56",
+        "balance": "5,738.72"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "POS purchase Saltmarsh",
+        "reference": "909695",
+        "debit": "89.69",
+        "balance": "5,649.03"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "POS purchase Emberline",
+        "reference": "574735",
+        "debit": "201.29",
+        "balance": "5,447.74"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "POS purchase Orchardine",
+        "reference": "940742",
+        "debit": "31.83",
+        "balance": "5,415.91"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "Check deposit Ashcombe",
+        "reference": "254746",
+        "debit": "328.11",
+        "balance": "5,087.80"
+      },
+      {
+        "date": "2026-07-02",
+        "description": "Check deposit Umberfield",
+        "reference": "864080",
+        "debit": "29.89",
+        "balance": "5,057.91"
+      },
+      {
+        "date": "2026-07-03",
+        "description": "Zelle transfer Vantor",
+        "reference": "223366",
+        "debit": "156.65",
+        "balance": "4,901.26"
+      },
+      {
+        "date": "2026-07-04",
+        "description": "ACH debit Zephyrine",
+        "reference": "486213",
+        "debit": "279.46",
+        "balance": "4,621.80"
+      },
+      {
+        "date": "2026-07-05",
+        "description": "ATM withdrawal Wolfridge",
+        "reference": "191592",
+        "debit": "175.54",
+        "balance": "4,446.26"
+      },
+      {
+        "date": "2026-07-05",
+        "description": "Zelle transfer Kilnmoor",
+        "reference": "104254",
+        "debit": "86.50",
+        "balance": "4,359.76"
+      },
+      {
+        "date": "2026-07-06",
+        "description": "Check deposit Saltmarsh",
+        "reference": "644767",
+        "debit": "284.56",
+        "balance": "4,075.20"
+      },
+      {
+        "date": "2026-07-06",
+        "description": "ATM withdrawal Orchardine",
+        "reference": "687995",
+        "debit": "233.44",
+        "balance": "3,841.76"
+      },
+      {
+        "date": "2026-07-06",
+        "description": "POS purchase Fernhollow",
+        "reference": "788869",
+        "debit": "374.20",
+        "balance": "3,467.56"
+      },
+      {
+        "date": "2026-07-09",
+        "description": "Check deposit Upland",
+        "reference": "618024",
+        "debit": "83.20",
+        "balance": "3,384.36"
+      },
+      {
+        "date": "2026-07-11",
+        "description": "Zelle transfer Thornbury",
+        "reference": "167822",
+        "credit": "77.43",
+        "balance": "3,461.79"
+      },
+      {
+        "date": "2026-07-11",
+        "description": "Check deposit Glenmara",
+        "reference": "724484",
+        "debit": "191.15",
+        "balance": "3,270.64"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "ACH debit Jessamine",
+        "reference": "370048",
+        "credit": "229.36",
+        "balance": "3,500.00"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "ATM withdrawal Corrowan",
+        "reference": "753197",
+        "debit": "338.79",
+        "balance": "3,161.21"
+      },
+      {
+        "date": "2026-07-12",
+        "description": "POS purchase Fernhollow",
+        "reference": "698630",
+        "debit": "43.54",
+        "balance": "3,117.67"
+      },
+      {
+        "date": "2026-07-13",
+        "description": "Check deposit Silverbirch",
+        "reference": "876054",
+        "debit": "271.95",
+        "balance": "2,845.72"
+      },
+      {
+        "date": "2026-07-13",
+        "description": "ACH debit Zephyrine",
+        "reference": "442269",
+        "debit": "164.15",
+        "balance": "2,681.57"
+      },
+      {
+        "date": "2026-07-14",
+        "description": "ACH debit Bellmere",
+        "reference": "694966",
+        "debit": "96.40",
+        "balance": "2,585.17"
+      },
+      {
+        "date": "2026-07-15",
+        "description": "ATM withdrawal Jessamine",
+        "reference": "579066",
+        "debit": "178.87",
+        "balance": "2,406.30"
+      },
+      {
+        "date": "2026-07-15",
+        "description": "POS purchase Kilnmoor",
+        "reference": "537971",
+        "debit": "34.66",
+        "balance": "2,371.64"
+      },
+      {
+        "date": "2026-07-16",
+        "description": "Zelle transfer Upland",
+        "reference": "991677",
+        "debit": "9.31",
+        "balance": "2,362.33"
+      },
+      {
+        "date": "2026-07-16",
+        "description": "ATM withdrawal Kilnmoor",
+        "reference": "773923",
+        "debit": "78.98",
+        "balance": "2,283.35"
+      },
+      {
+        "date": "2026-07-17",
+        "description": "Check deposit Verdance",
+        "reference": "163372",
+        "debit": "151.89",
+        "balance": "2,131.46"
+      },
+      {
+        "date": "2026-07-17",
+        "description": "ATM withdrawal Marrowgate",
+        "reference": "783174",
+        "debit": "231.17",
+        "balance": "1,900.29"
+      },
+      {
+        "date": "2026-07-18",
+        "description": "Salary Tarnwick",
+        "reference": "420420",
+        "credit": "3,815.89",
+        "balance": "5,716.18"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "Zelle transfer Quillfeather",
+        "reference": "967121",
+        "debit": "88.33",
+        "balance": "5,627.85"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "ATM withdrawal Corrowan",
+        "reference": "279466",
+        "debit": "51.27",
+        "balance": "5,576.58"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "ACH debit Wexcombe",
+        "reference": "548968",
+        "debit": "213.51",
+        "balance": "5,363.07"
+      },
+      {
+        "date": "2026-07-19",
+        "description": "ATM withdrawal Larchmont",
+        "reference": "591450",
+        "debit": "262.86",
+        "balance": "5,100.21"
+      },
+      {
+        "date": "2026-07-21",
+        "description": "ATM withdrawal Yarrowby",
+        "reference": "978930",
+        "debit": "107.43",
+        "balance": "4,992.78"
+      },
+      {
+        "date": "2026-07-22",
+        "description": "Check deposit Corrowan",
+        "reference": "747387",
+        "debit": "261.11",
+        "balance": "4,731.67"
+      },
+      {
+        "date": "2026-07-23",
+        "description": "Zelle transfer Netherby",
+        "reference": "164126",
+        "debit": "346.59",
+        "balance": "4,385.08"
+      },
+      {
+        "date": "2026-07-24",
+        "description": "POS purchase Silverbirch",
+        "reference": "336485",
+        "debit": "10.25",
+        "balance": "4,374.83"
+      },
+      {
+        "date": "2026-07-24",
+        "description": "ATM withdrawal Corrowan",
+        "reference": "468203",
+        "debit": "224.01",
+        "balance": "4,150.82"
+      },
+      {
+        "date": "2026-07-24",
+        "description": "POS purchase Bellmere",
+        "reference": "493135",
+        "credit": "34.38",
+        "balance": "4,185.20"
+      },
+      {
+        "date": "2026-07-25",
+        "description": "POS purchase Larchmont",
+        "reference": "604813",
+        "debit": "146.78",
+        "balance": "4,038.42"
+      },
+      {
+        "date": "2026-07-25",
+        "description": "ACH debit Silverbirch",
+        "reference": "696015",
+        "credit": "167.24",
+        "balance": "4,205.66"
+      },
+      {
+        "date": "2026-07-26",
+        "description": "ACH debit Thornbury",
+        "reference": "830805",
+        "debit": "265.39",
+        "balance": "3,940.27"
+      },
+      {
+        "date": "2026-07-26",
+        "description": "POS purchase Ashcombe",
+        "reference": "492229",
+        "debit": "228.47",
+        "balance": "3,711.80"
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Check deposit Ivorydale",
+        "reference": "118958",
+        "debit": "271.83",
+        "balance": "3,439.97"
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Check deposit Fernhollow",
+        "reference": "417846",
+        "debit": "250.81",
+        "balance": "3,189.16"
+      },
+      {
+        "date": "2026-07-27",
+        "description": "Zelle transfer Kilnmoor",
+        "reference": "101494",
+        "debit": "175.30",
+        "balance": "3,013.86"
+      },
+      {
+        "date": "2026-07-28",
+        "description": "POS purchase Jessamine",
+        "reference": "814412",
+        "debit": "7.67",
+        "balance": "3,006.19"
+      },
+      {
+        "date": "2026-07-28",
+        "description": "ACH debit Quillfeather",
+        "reference": "745008",
+        "debit": "297.79",
+        "balance": "2,708.40"
+      },
+      {
+        "date": "2026-07-28",
+        "description": "Zelle transfer Orchardine",
+        "reference": "333331",
+        "debit": "303.64",
+        "balance": "2,404.76"
+      },
+      {
+        "date": "2026-07-29",
+        "description": "POS purchase Ashcombe",
+        "reference": "888716",
+        "debit": "27.06",
+        "balance": "2,377.70"
+      },
+      {
+        "date": "2026-07-29",
+        "description": "POS purchase Netherby",
+        "reference": "341609",
+        "debit": "169.52",
+        "balance": "2,208.18"
+      },
+      {
+        "date": "2026-07-30",
+        "description": "ATM withdrawal Hollinbrook",
+        "reference": "129661",
+        "debit": "240.17",
+        "balance": "1,968.01"
+      },
+      {
+        "date": "2026-07-30",
+        "description": "Check deposit Quillfeather",
+        "reference": "838291",
+        "credit": "216.44",
+        "balance": "2,184.45"
+      },
+      {
+        "date": "2026-07-30",
+        "description": "Check deposit Fernhollow",
+        "reference": "120578",
+        "credit": "113.56",
+        "balance": "2,298.01"
+      },
+      {
+        "date": "2026-07-30",
+        "description": "POS purchase Larchmont",
+        "reference": "613383",
+        "credit": "52.17",
+        "balance": "2,350.18"
+      },
+      {
+        "date": "2026-07-31",
+        "description": "POS purchase Umberfield",
+        "reference": "945207",
+        "credit": "347.39",
+        "balance": "2,697.57"
+      }
+    ]
+  }
+}

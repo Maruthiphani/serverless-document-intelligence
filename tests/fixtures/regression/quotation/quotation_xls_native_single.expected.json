@@ -1,0 +1,65 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Quillfeather Fasteners Ltd",
+    "quote_number": "Q-93514",
+    "quote_date": "2026-11-17",
+    "valid_until": "2026-12-17",
+    "customer_name": "Upland Holdings Ltd",
+    "currency": "GBP",
+    "subtotal": "2,196.31",
+    "discount_amount": "219.63",
+    "tax_amount": "395.34",
+    "total_amount": "2,372.02"
+  },
+  "line_items": [
+    {
+      "description": "Hydraulic hose 3/8in",
+      "quantity": "10",
+      "unit_price": "10.11",
+      "amount": "101.10"
+    },
+    {
+      "description": "Cutting disc 115mm",
+      "quantity": "9",
+      "unit_price": "0.84",
+      "amount": "7.56"
+    },
+    {
+      "description": "Hi-vis vest class 2",
+      "quantity": "20",
+      "unit_price": "7.65",
+      "amount": "153.00"
+    },
+    {
+      "description": "Bearing 6204-2RS",
+      "quantity": "9",
+      "unit_price": "3.87",
+      "amount": "34.83"
+    },
+    {
+      "description": "V-belt A42",
+      "quantity": "5",
+      "unit_price": "11.87",
+      "amount": "59.35"
+    },
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "21",
+      "unit_price": "58.38",
+      "amount": "1,225.98"
+    },
+    {
+      "description": "Ear defenders SNR 30",
+      "quantity": "18",
+      "unit_price": "12.73",
+      "amount": "229.14"
+    },
+    {
+      "description": "Steel shims assorted",
+      "quantity": "21",
+      "unit_price": "18.35",
+      "amount": "385.35"
+    }
+  ]
+}

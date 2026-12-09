@@ -1,0 +1,294 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Ivorydale Data Systems LLC",
+    "vendor_address": "809 Mercer Way, Columbus, OH 43215",
+    "invoice_number": "TI-2026-6554",
+    "invoice_date": "2026-11-07",
+    "due_date": "2026-12-22",
+    "purchase_order_number": "PO-48452",
+    "customer_name": "Quillfeather Construction LLC",
+    "currency": "USD",
+    "subtotal": "110,402.40",
+    "tax_amount": "9,108.20",
+    "total_amount": "119,510.60"
+  },
+  "line_items": [
+    {
+      "description": "Endpoint security licence 12m - bulk",
+      "quantity": "18",
+      "unit_price": "43.78",
+      "amount": "788.04"
+    },
+    {
+      "description": "Laptop docking station - bulk",
+      "quantity": "18",
+      "unit_price": "237.98",
+      "amount": "4,283.64"
+    },
+    {
+      "description": "SSD 1TB NVMe - blue",
+      "quantity": "6",
+      "unit_price": "73.57",
+      "amount": "441.42"
+    },
+    {
+      "description": "Wireless access point - blue",
+      "quantity": "5",
+      "unit_price": "252.78",
+      "amount": "1,263.90"
+    },
+    {
+      "description": "USB-C travel adapter - grey",
+      "quantity": "8",
+      "unit_price": "44.52",
+      "amount": "356.16"
+    },
+    {
+      "description": "Cat6 patch cable 2m - twin pack",
+      "quantity": "16",
+      "unit_price": "4.13",
+      "amount": "66.08"
+    },
+    {
+      "description": "Laptop docking station - grade A",
+      "quantity": "1",
+      "unit_price": "210.35",
+      "amount": "210.35"
+    },
+    {
+      "description": "Wireless keyboard and mouse - grey",
+      "quantity": "22",
+      "unit_price": "35.10",
+      "amount": "772.20"
+    },
+    {
+      "description": "Wireless access point - large",
+      "quantity": "16",
+      "unit_price": "272.04",
+      "amount": "4,352.64"
+    },
+    {
+      "description": "Wireless access point - small",
+      "quantity": "9",
+      "unit_price": "293.06",
+      "amount": "2,637.54"
+    },
+    {
+      "description": "Laptop docking station - blue",
+      "quantity": "20",
+      "unit_price": "95.03",
+      "amount": "1,900.60"
+    },
+    {
+      "description": "Wireless access point - grade A",
+      "quantity": "5",
+      "unit_price": "160.22",
+      "amount": "801.10"
+    },
+    {
+      "description": "Rack UPS 1500VA - grey",
+      "quantity": "19",
+      "unit_price": "877.64",
+      "amount": "16,675.16"
+    },
+    {
+      "description": "27in IPS monitor - large",
+      "quantity": "15",
+      "unit_price": "159.71",
+      "amount": "2,395.65"
+    },
+    {
+      "description": "Endpoint security licence 12m - grey",
+      "quantity": "19",
+      "unit_price": "63.39",
+      "amount": "1,204.41"
+    },
+    {
+      "description": "Network cabling install - bulk",
+      "quantity": "16",
+      "unit_price": "82.62",
+      "amount": "1,321.92"
+    },
+    {
+      "description": "27in IPS monitor - twin pack",
+      "quantity": "4",
+      "unit_price": "281.51",
+      "amount": "1,126.04"
+    },
+    {
+      "description": "Rack UPS 1500VA - twin pack",
+      "quantity": "20",
+      "unit_price": "764.27",
+      "amount": "15,285.40"
+    },
+    {
+      "description": "Cloud backup 500GB monthly - small",
+      "quantity": "16",
+      "unit_price": "28.45",
+      "amount": "455.20"
+    },
+    {
+      "description": "Cat6 patch cable 2m",
+      "quantity": "11",
+      "unit_price": "6.78",
+      "amount": "74.58"
+    },
+    {
+      "description": "Managed switch 24-port",
+      "quantity": "15",
+      "unit_price": "283.10",
+      "amount": "4,246.50"
+    },
+    {
+      "description": "27in IPS monitor - grade A",
+      "quantity": "5",
+      "unit_price": "382.60",
+      "amount": "1,913.00"
+    },
+    {
+      "description": "Helpdesk support",
+      "quantity": "7",
+      "unit_price": "134.93",
+      "amount": "944.51"
+    },
+    {
+      "description": "Cloud backup 500GB monthly - bulk",
+      "quantity": "24",
+      "unit_price": "17.06",
+      "amount": "409.44"
+    },
+    {
+      "description": "USB-C travel adapter - large",
+      "quantity": "3",
+      "unit_price": "23.07",
+      "amount": "69.21"
+    },
+    {
+      "description": "SSD 1TB NVMe - grade A",
+      "quantity": "10",
+      "unit_price": "145.85",
+      "amount": "1,458.50"
+    },
+    {
+      "description": "Laser printer toner - grade A",
+      "quantity": "7",
+      "unit_price": "73.77",
+      "amount": "516.39"
+    },
+    {
+      "description": "SSD 1TB NVMe - grey",
+      "quantity": "14",
+      "unit_price": "134.01",
+      "amount": "1,876.14"
+    },
+    {
+      "description": "Helpdesk support - blue",
+      "quantity": "4",
+      "unit_price": "85.51",
+      "amount": "342.04"
+    },
+    {
+      "description": "Helpdesk support - twin pack",
+      "quantity": "9",
+      "unit_price": "132.11",
+      "amount": "1,188.99"
+    },
+    {
+      "description": "USB-C travel adapter - blue",
+      "quantity": "9",
+      "unit_price": "23.93",
+      "amount": "215.37"
+    },
+    {
+      "description": "Rack UPS 1500VA - small",
+      "quantity": "16",
+      "unit_price": "510.11",
+      "amount": "8,161.76"
+    },
+    {
+      "description": "Managed switch 24-port - blue",
+      "quantity": "18",
+      "unit_price": "661.23",
+      "amount": "11,902.14"
+    },
+    {
+      "description": "USB-C travel adapter - small",
+      "quantity": "7",
+      "unit_price": "22.89",
+      "amount": "160.23"
+    },
+    {
+      "description": "Helpdesk support - bulk",
+      "quantity": "14",
+      "unit_price": "85.52",
+      "amount": "1,197.28"
+    },
+    {
+      "description": "Helpdesk support - grade A",
+      "quantity": "8",
+      "unit_price": "91.02",
+      "amount": "728.16"
+    },
+    {
+      "description": "Laser printer toner",
+      "quantity": "16",
+      "unit_price": "106.79",
+      "amount": "1,708.64"
+    },
+    {
+      "description": "Wireless access point - grey",
+      "quantity": "9",
+      "unit_price": "303.43",
+      "amount": "2,730.87"
+    },
+    {
+      "description": "Cloud backup 500GB monthly - grey",
+      "quantity": "7",
+      "unit_price": "24.26",
+      "amount": "169.82"
+    },
+    {
+      "description": "Laser printer toner - small",
+      "quantity": "18",
+      "unit_price": "115.90",
+      "amount": "2,086.20"
+    },
+    {
+      "description": "SSD 1TB NVMe",
+      "quantity": "14",
+      "unit_price": "124.28",
+      "amount": "1,739.92"
+    },
+    {
+      "description": "SSD 1TB NVMe - large",
+      "quantity": "1",
+      "unit_price": "117.33",
+      "amount": "117.33"
+    },
+    {
+      "description": "Network cabling install - large",
+      "quantity": "15",
+      "unit_price": "96.09",
+      "amount": "1,441.35"
+    },
+    {
+      "description": "Laser printer toner - bulk",
+      "quantity": "22",
+      "unit_price": "115.81",
+      "amount": "2,547.82"
+    },
+    {
+      "description": "Wireless keyboard and mouse - small",
+      "quantity": "20",
+      "unit_price": "76.28",
+      "amount": "1,525.60"
+    },
+    {
+      "description": "27in IPS monitor - grey",
+      "quantity": "11",
+      "unit_price": "417.56",
+      "amount": "4,593.16"
+    }
+  ]
+}

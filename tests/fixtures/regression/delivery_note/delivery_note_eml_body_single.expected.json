@@ -1,0 +1,74 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Duskvale Healthcare Ltd",
+    "delivery_note_number": "DN856984",
+    "delivery_date": "2026-07-24",
+    "po_number": "PO-50555",
+    "customer_name": "Ashcombe Logistics Pty Ltd",
+    "delivery_address": "342 Wharf Lane, Brisbane QLD 4000",
+    "carrier": "StarTrack",
+    "tracking_number": "Z93603644519",
+    "total_packages": "3",
+    "total_quantity": "232",
+    "received_by": "Viktor Whitcombe"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "ME59258",
+        "description": "Hand sanitiser 5L - small",
+        "unit": "ea",
+        "ordered_qty": "6",
+        "delivered_qty": "6",
+        "backordered_qty": "0",
+        "batch_number": "B2643-96"
+      },
+      {
+        "item_code": "ME56939",
+        "description": "Examination couch roll - grey",
+        "unit": "roll",
+        "ordered_qty": "56",
+        "delivered_qty": "56",
+        "backordered_qty": "0",
+        "batch_number": "B2609-81"
+      },
+      {
+        "item_code": "ME32908",
+        "description": "Surgical masks IIR 50 - bulk",
+        "unit": "box",
+        "ordered_qty": "64",
+        "delivered_qty": "64",
+        "backordered_qty": "0",
+        "batch_number": "B2663-20"
+      },
+      {
+        "item_code": "ME16920",
+        "description": "Hand sanitiser 5L - bulk",
+        "unit": "ea",
+        "ordered_qty": "24",
+        "delivered_qty": "24",
+        "backordered_qty": "0",
+        "batch_number": "B2632-17"
+      },
+      {
+        "item_code": "ME75719",
+        "description": "Digital thermometer - grade A",
+        "unit": "ea",
+        "ordered_qty": "65",
+        "delivered_qty": "14",
+        "backordered_qty": "51",
+        "batch_number": "B2694-30"
+      },
+      {
+        "item_code": "ME91847",
+        "description": "Blood pressure cuff adult - small",
+        "unit": "ea",
+        "ordered_qty": "68",
+        "delivered_qty": "68",
+        "backordered_qty": "0",
+        "batch_number": "B2615-96"
+      }
+    ]
+  }
+}

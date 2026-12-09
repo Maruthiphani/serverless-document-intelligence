@@ -1,0 +1,70 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Wexcombe Network Solutions LLP",
+    "report_date": "2026-09-11",
+    "currency": "INR",
+    "total_refunds": "48,235.46",
+    "refund_count": "8"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-09-05",
+        "receipt_number": "458-99818",
+        "item": "Managed switch 24-port",
+        "reason": "Duplicate charge",
+        "amount": "11,805.31"
+      },
+      {
+        "date": "2026-09-07",
+        "receipt_number": "488-43341",
+        "item": "Rack UPS 1500VA",
+        "reason": "Damaged",
+        "amount": "3,826.40"
+      },
+      {
+        "date": "2026-09-08",
+        "receipt_number": "127-43905",
+        "item": "Laptop docking station",
+        "reason": "Damaged",
+        "amount": "3,383.42"
+      },
+      {
+        "date": "2026-09-08",
+        "receipt_number": "217-56080",
+        "item": "Laptop docking station",
+        "reason": "Wrong size",
+        "amount": "2,630.43"
+      },
+      {
+        "date": "2026-09-08",
+        "receipt_number": "755-75015",
+        "item": "SSD 1TB NVMe",
+        "reason": "Changed mind",
+        "amount": "5,770.97"
+      },
+      {
+        "date": "2026-09-09",
+        "receipt_number": "876-46210",
+        "item": "Cloud backup 500GB monthly",
+        "reason": "Wrong size",
+        "amount": "2,507.36"
+      },
+      {
+        "date": "2026-09-10",
+        "receipt_number": "205-62927",
+        "item": "Cat6 patch cable 2m",
+        "reason": "Faulty",
+        "amount": "5,584.87"
+      },
+      {
+        "date": "2026-09-10",
+        "receipt_number": "380-92056",
+        "item": "Headset noise cancelling",
+        "reason": "Wrong size",
+        "amount": "12,726.70"
+      }
+    ]
+  }
+}

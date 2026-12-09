@@ -1,0 +1,59 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Glenmara Network Solutions Ltd.",
+    "quote_number": "Q-19229",
+    "quote_date": "2026-10-16",
+    "valid_until": "2026-11-15",
+    "customer_name": "Fernhollow Architects Ltd.",
+    "currency": "CAD",
+    "subtotal": "21,373.44",
+    "discount_amount": "1,068.67",
+    "tax_amount": "2,639.62",
+    "total_amount": "22,944.39"
+  },
+  "line_items": [
+    {
+      "description": "USB-C travel adapter",
+      "quantity": "22",
+      "unit_price": "60.72",
+      "amount": "1,335.84"
+    },
+    {
+      "description": "Cat6 patch cable 2m",
+      "quantity": "12",
+      "unit_price": "11.71",
+      "amount": "140.52"
+    },
+    {
+      "description": "Cloud backup 500GB monthly",
+      "quantity": "18",
+      "unit_price": "32.70",
+      "amount": "588.60"
+    },
+    {
+      "description": "Laser printer toner",
+      "quantity": "5",
+      "unit_price": "144.06",
+      "amount": "720.30"
+    },
+    {
+      "description": "Managed switch 24-port",
+      "quantity": "18",
+      "unit_price": "868.66",
+      "amount": "15,635.88"
+    },
+    {
+      "description": "Network cabling install",
+      "quantity": "6",
+      "unit_price": "126.51",
+      "amount": "759.06"
+    },
+    {
+      "description": "Headset noise cancelling",
+      "quantity": "12",
+      "unit_price": "182.77",
+      "amount": "2,193.24"
+    }
+  ]
+}

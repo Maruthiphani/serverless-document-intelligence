@@ -1,0 +1,101 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Silverbirch Catering Supplies Ltd.",
+    "delivery_note_number": "DN968631",
+    "delivery_date": "2026-04-02",
+    "po_number": "PO-61887",
+    "customer_name": "Glenmara Property Services Corp.",
+    "delivery_address": "838 Ropewalk Street, Hamilton, ON L8P 4R5",
+    "carrier": "Purolator",
+    "tracking_number": "X53688234401",
+    "total_packages": "5",
+    "total_quantity": "398",
+    "received_by": "Wanjiru Jarrow"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "FO15636",
+        "description": "Parmesan wedge 1kg",
+        "unit": "ea",
+        "ordered_qty": "7",
+        "delivered_qty": "7",
+        "backordered_qty": "0",
+        "batch_number": "B2666-17"
+      },
+      {
+        "item_code": "FO20774",
+        "description": "Sea salt flakes 1kg - twin pack",
+        "unit": "tub",
+        "ordered_qty": "63",
+        "delivered_qty": "63",
+        "backordered_qty": "0",
+        "batch_number": "B2688-79"
+      },
+      {
+        "item_code": "FO20924",
+        "description": "Arborio rice 5kg - twin pack",
+        "unit": "bag",
+        "ordered_qty": "14",
+        "delivered_qty": "14",
+        "backordered_qty": "0",
+        "batch_number": "B2618-11"
+      },
+      {
+        "item_code": "FO10285",
+        "description": "Olive oil extra virgin 5L - small",
+        "unit": "tin",
+        "ordered_qty": "108",
+        "delivered_qty": "108",
+        "backordered_qty": "0",
+        "batch_number": "B2613-19"
+      },
+      {
+        "item_code": "FO88023",
+        "description": "Unsalted butter 250g - twin pack",
+        "unit": "ea",
+        "ordered_qty": "60",
+        "delivered_qty": "5",
+        "backordered_qty": "55",
+        "batch_number": "B2623-68"
+      },
+      {
+        "item_code": "FO29197",
+        "description": "Free-range eggs 30",
+        "unit": "tray",
+        "ordered_qty": "29",
+        "delivered_qty": "29",
+        "backordered_qty": "0",
+        "batch_number": "B2685-86"
+      },
+      {
+        "item_code": "FO91449",
+        "description": "Dark chocolate 70% 2.5kg - twin pack",
+        "unit": "bag",
+        "ordered_qty": "22",
+        "delivered_qty": "22",
+        "backordered_qty": "0",
+        "batch_number": "B2627-97"
+      },
+      {
+        "item_code": "FO92998",
+        "description": "Olive oil extra virgin 5L",
+        "unit": "tin",
+        "ordered_qty": "41",
+        "delivered_qty": "41",
+        "backordered_qty": "0",
+        "batch_number": "B2646-23"
+      },
+      {
+        "item_code": "FO29893",
+        "description": "Frozen peas 2.5kg - grey",
+        "unit": "bag",
+        "ordered_qty": "109",
+        "delivered_qty": "109",
+        "backordered_qty": "0",
+        "batch_number": "B2674-16"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Bellmere Construction plc",
+    "po_number": "PO-631259",
+    "order_date": "2026-05-05",
+    "delivery_date": "2026-05-23",
+    "supplier_name": "Quillfeather Medical Supplies plc",
+    "currency": "GBP",
+    "subtotal": "1,010.10",
+    "discount_amount": "50.51",
+    "tax_amount": "191.92",
+    "shipping_amount": "51.71",
+    "total_amount": "1,203.22"
+  },
+  "line_items": [
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "7",
+      "unit_price": "17.91",
+      "amount": "125.37"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "23",
+      "unit_price": "27.89",
+      "amount": "641.47"
+    },
+    {
+      "description": "Sterile gauze 10x10 100",
+      "quantity": "7",
+      "unit_price": "7.16",
+      "amount": "50.12"
+    },
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "18",
+      "unit_price": "10.73",
+      "amount": "193.14"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+From: Larchmont Print & Pack Corp. <noreply@larchmont-print-pack-corp.example>
+To: accounts@recipient.example
+Subject: Receipt 04-85835
+Date: Sun, 30 Aug 2026 09:00:00 +0000
+Message-ID: <receipt-04-85835@fixtures.example>
+Content-Type: text/plain; charset="utf-8"; boundary="==receipt-04-85835=="
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+RECEIPT
+Larchmont Print & Pack Corp.
+564 Mercer Road, Ottawa, ON K1P 5G4
+
+Receipt: 04-85835
+Date: 2026-08-30
+Currency: CAD
+
+Description              Qty  Unit Price  Amount
+Lever arch files         18   14.38       258.84
+Label tape 12mm          13   13.88       180.44
+Laminating pouches A4    2    23.62       47.24
+Monitor riser            9    30.32       272.88
+Desk organiser mesh      21   14.65       307.65
+Sticky notes 76x76 12pk  1    9.21        9.21
+Ergonomic footrest       19   40.77       774.63
+Envelopes C4 250         4    41.61       166.44
+
+Subtotal: 2,017.33
+HST 13%: 262.25
+TOTAL: 2,279.58
+Paid by: Cash
+Tendered: 2,287.90
+Change: 8.32

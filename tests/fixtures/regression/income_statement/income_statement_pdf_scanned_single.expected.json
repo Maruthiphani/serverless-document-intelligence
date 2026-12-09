@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Orchardine Dental Clinic plc",
+    "currency": "GBP",
+    "period_end": "2025-12-31",
+    "revenue": "4,781,250",
+    "cost_of_sales": "2,581,875",
+    "gross_profit": "2,199,375",
+    "total_operating_expenses": "892,049",
+    "operating_income": "1,307,326",
+    "other_income": "15,177",
+    "interest_expense": "35,146",
+    "income_before_tax": "1,287,357",
+    "income_tax": "321,839",
+    "net_income": "965,518"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "1,916,225",
+        "prior_amount": "1,532,980"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "2,865,025",
+        "prior_amount": "2,922,325"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Salaries and wages",
+        "amount": "169,609",
+        "prior_amount": "169,609"
+      },
+      {
+        "description": "Entertainment",
+        "amount": "134,677",
+        "prior_amount": "145,451"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "158,055",
+        "prior_amount": "167,538"
+      },
+      {
+        "description": "Recruitment",
+        "amount": "126,904",
+        "prior_amount": "123,096"
+      },
+      {
+        "description": "Professional fees",
+        "amount": "139,164",
+        "prior_amount": "134,989"
+      },
+      {
+        "description": "Depreciation",
+        "amount": "163,640",
+        "prior_amount": "155,458"
+      }
+    ]
+  }
+}

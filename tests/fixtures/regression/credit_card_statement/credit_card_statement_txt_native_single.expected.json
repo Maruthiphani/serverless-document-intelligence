@@ -1,0 +1,101 @@
+{
+  "kind": "credit_card_statement",
+  "fields": {
+    "issuer_name": "Duskvale Card Services",
+    "cardholder_name": "Hugo Varga",
+    "card_number": "XXXX XXXX XXXX 4396",
+    "statement_date": "2026-06-30",
+    "payment_due_date": "2026-07-21",
+    "currency": "EUR",
+    "previous_balance": "395.19",
+    "payments_credits": "158.08",
+    "purchases_total": "1,230.75",
+    "fees_total": "0.00",
+    "interest_total": "4.51",
+    "new_balance": "1,472.37",
+    "minimum_payment": "44.17",
+    "credit_limit": "11,040.00",
+    "available_credit": "9,567.63"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-06-02",
+        "description": "Saltmarsh Books",
+        "amount": "50.47",
+        "posting_date": "2026-06-03",
+        "reference": "TX88487591"
+      },
+      {
+        "date": "2026-06-04",
+        "description": "Payment received - thank you",
+        "amount": "-158.08",
+        "posting_date": "2026-06-05",
+        "reference": "TX36438269"
+      },
+      {
+        "date": "2026-06-04",
+        "description": "Jessamine Cafe",
+        "amount": "155.23",
+        "posting_date": "2026-06-05",
+        "reference": "TX33479589"
+      },
+      {
+        "date": "2026-06-05",
+        "description": "Glenmara Books",
+        "amount": "131.56",
+        "posting_date": "2026-06-06",
+        "reference": "TX56563900"
+      },
+      {
+        "date": "2026-06-09",
+        "description": "Rookwell Hotels",
+        "amount": "111.57",
+        "posting_date": "2026-06-10",
+        "reference": "TX78424773"
+      },
+      {
+        "date": "2026-06-11",
+        "description": "Saltmarsh Hardware",
+        "amount": "15.14",
+        "posting_date": "2026-06-12",
+        "reference": "TX41054553"
+      },
+      {
+        "date": "2026-06-13",
+        "description": "Bellmere Fuel",
+        "amount": "231.81",
+        "posting_date": "2026-06-14",
+        "reference": "TX43485251"
+      },
+      {
+        "date": "2026-06-18",
+        "description": "Zephyrine Market",
+        "amount": "115.69",
+        "posting_date": "2026-06-19",
+        "reference": "TX54091260"
+      },
+      {
+        "date": "2026-06-19",
+        "description": "Vantor Books",
+        "amount": "212.57",
+        "posting_date": "2026-06-20",
+        "reference": "TX16290204"
+      },
+      {
+        "date": "2026-06-26",
+        "description": "Verdance Books",
+        "amount": "206.71",
+        "posting_date": "2026-06-27",
+        "reference": "TX17005551"
+      },
+      {
+        "date": "2026-06-30",
+        "description": "Interest charge on purchases",
+        "amount": "4.51",
+        "posting_date": "2026-07-01",
+        "reference": "TX74050475"
+      }
+    ]
+  }
+}

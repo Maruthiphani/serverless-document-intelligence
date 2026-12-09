@@ -1,0 +1,49 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Netherby Provisions Ltd",
+    "report_date": "2026-03-01",
+    "currency": "GBP",
+    "total_refunds": "255.55",
+    "refund_count": "5"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-02-25",
+        "receipt_number": "996-41975",
+        "item": "Espresso beans 1kg",
+        "reason": "Changed mind",
+        "amount": "63.86"
+      },
+      {
+        "date": "2026-02-25",
+        "receipt_number": "427-61860",
+        "item": "Oat milk 1L",
+        "reason": "Duplicate charge",
+        "amount": "12.07"
+      },
+      {
+        "date": "2026-02-26",
+        "receipt_number": "849-86899",
+        "item": "Parmesan wedge 1kg",
+        "reason": "Damaged",
+        "amount": "83.95"
+      },
+      {
+        "date": "2026-02-28",
+        "receipt_number": "751-37471",
+        "item": "Olive oil extra virgin 5L",
+        "reason": "Changed mind",
+        "amount": "13.93"
+      },
+      {
+        "date": "2026-03-01",
+        "receipt_number": "594-26987",
+        "item": "Frozen peas 2.5kg",
+        "reason": "Changed mind",
+        "amount": "81.74"
+      }
+    ]
+  }
+}

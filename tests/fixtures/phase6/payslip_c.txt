@@ -1,0 +1,40 @@
+Maple Ridge Logistics Ltd
+PAY STUB
+
+Employee: Daniel Tremblay
+Employee ID: MRL-2291
+SIN: 046 454 286
+Pay Period: 9 Nov 2026 to 22 Nov 2026
+Pay Date: 27 Nov 2026
+All amounts in CAD
+
+| Earnings | Hours | Rate | Current | YTD |
+|---|---|---|---|---|
+| Regular | 80 | 38.50 | 3,080.00 | 77,000.00 |
+| Stat Holiday | 8 | 38.50 | 308.00 | 2,464.00 |
+| Overtime | 4 | 57.75 | 231.00 | 1,617.00 |
+
+| Statutory Deductions | Current | YTD |
+|---|---|---|
+| Federal Tax | 398.09 | 8,960.42 |
+| Ontario Tax | 182.76 | 4,113.69 |
+| CPP | 215.33 | 3,867.50 |
+| EI | 59.35 | 1,049.36 |
+
+| Other Deductions | Current | YTD |
+|---|---|---|
+| RRSP | 150.00 | 3,450.00 |
+| Union Dues | 42.80 | 984.40 |
+
+| Employer Contributions | Current | YTD |
+|---|---|---|
+| CPP (Employer) | 215.33 | 3,867.50 |
+| EI (Employer) | 83.09 | 1,469.10 |
+
+| Summary | Current | YTD |
+|---|---|---|
+| Gross Pay | 3,619.00 | 81,081.00 |
+| Total Taxes | 855.53 | 17,990.97 |
+| Total Deductions | 192.80 | 4,434.40 |
+| Net Pay | 2,570.67 | 58,655.63 |
+| Total Employer Contributions | 298.42 | - |

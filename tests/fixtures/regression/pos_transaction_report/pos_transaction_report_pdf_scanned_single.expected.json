@@ -1,0 +1,142 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Corrowan Print & Pack Limited",
+    "report_date": "2026-01-07",
+    "currency": "EUR",
+    "total_sales": "998.59",
+    "total_refunds": "126.79",
+    "net_total": "871.80",
+    "transaction_count": "18"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "08:27",
+        "receipt_number": "R44021",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "56.75"
+      },
+      {
+        "time": "08:53",
+        "receipt_number": "R44022",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "81.76"
+      },
+      {
+        "time": "09:48",
+        "receipt_number": "R44023",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "24.90"
+      },
+      {
+        "time": "10:01",
+        "receipt_number": "R44024",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "115.95"
+      },
+      {
+        "time": "10:21",
+        "receipt_number": "R44025",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "115.53"
+      },
+      {
+        "time": "11:37",
+        "receipt_number": "R44026",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "38.17"
+      },
+      {
+        "time": "12:00",
+        "receipt_number": "R44027",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "19.50"
+      },
+      {
+        "time": "15:15",
+        "receipt_number": "R44028",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "28.25"
+      },
+      {
+        "time": "15:43",
+        "receipt_number": "R44029",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "61.22"
+      },
+      {
+        "time": "16:19",
+        "receipt_number": "R44030",
+        "type": "return",
+        "payment_method": "Mobile",
+        "amount": "-101.22"
+      },
+      {
+        "time": "16:37",
+        "receipt_number": "R44031",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "4.24"
+      },
+      {
+        "time": "18:22",
+        "receipt_number": "R44032",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "41.01"
+      },
+      {
+        "time": "18:39",
+        "receipt_number": "R44033",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "96.60"
+      },
+      {
+        "time": "18:44",
+        "receipt_number": "R44034",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "103.57"
+      },
+      {
+        "time": "19:29",
+        "receipt_number": "R44035",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "42.52"
+      },
+      {
+        "time": "19:33",
+        "receipt_number": "R44036",
+        "type": "refund",
+        "payment_method": "Card",
+        "amount": "-25.57"
+      },
+      {
+        "time": "19:37",
+        "receipt_number": "R44037",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "118.37"
+      },
+      {
+        "time": "20:16",
+        "receipt_number": "R44038",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "50.25"
+      }
+    ]
+  }
+}

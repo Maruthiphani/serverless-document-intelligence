@@ -1,0 +1,258 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Riverside Federal Bank",
+    "account_holder": "Maple Leaf Studio LLC",
+    "account_number": "****6721",
+    "statement_date": "2026-12-01",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "opening_balance": "12,480.55",
+    "total_credits": "12,821.53",
+    "total_debits": "11,914.64",
+    "closing_balance": "13,387.44",
+    "currency": "USD"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-11-01",
+        "description": "Office Depot",
+        "reference": "TRN88100",
+        "debit": "31.09",
+        "balance": "12,449.46"
+      },
+      {
+        "date": "2026-11-01",
+        "description": "Comcast Business",
+        "reference": "TRN88101",
+        "debit": "630.48",
+        "balance": "11,818.98"
+      },
+      {
+        "date": "2026-11-02",
+        "description": "Client Payment Orion Labs",
+        "reference": "DEP40212",
+        "credit": "1,389.29",
+        "balance": "13,208.27"
+      },
+      {
+        "date": "2026-11-03",
+        "description": "Shell Oil 4471",
+        "reference": "TRN88103",
+        "debit": "529.89",
+        "balance": "12,678.38"
+      },
+      {
+        "date": "2026-11-04",
+        "description": "City Water Utility",
+        "reference": "TRN88104",
+        "debit": "199.62",
+        "balance": "12,478.76"
+      },
+      {
+        "date": "2026-11-05",
+        "description": "FedEx Shipping",
+        "reference": "TRN88105",
+        "debit": "911.35",
+        "balance": "11,567.41"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Staples Store 112",
+        "reference": "TRN88106",
+        "debit": "71.71",
+        "balance": "11,495.70"
+      },
+      {
+        "date": "2026-11-06",
+        "description": "Mobile Deposit",
+        "reference": "DEP40217",
+        "credit": "1,527.13",
+        "balance": "13,022.83"
+      },
+      {
+        "date": "2026-11-07",
+        "description": "Uber Business",
+        "reference": "TRN88108",
+        "debit": "162.38",
+        "balance": "12,860.45"
+      },
+      {
+        "date": "2026-11-08",
+        "description": "Delta Air Lines",
+        "reference": "TRN88109",
+        "debit": "716.51",
+        "balance": "12,143.94"
+      },
+      {
+        "date": "2026-11-09",
+        "description": "Office Depot",
+        "reference": "TRN88110",
+        "debit": "318.82",
+        "balance": "11,825.12"
+      },
+      {
+        "date": "2026-11-10",
+        "description": "Comcast Business",
+        "reference": "TRN88111",
+        "debit": "947.59",
+        "balance": "10,877.53"
+      },
+      {
+        "date": "2026-11-11",
+        "description": "Client Payment Hollis Inc",
+        "reference": "DEP40222",
+        "credit": "1,531.86",
+        "balance": "12,409.39"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "Shell Oil 4471",
+        "reference": "TRN88113",
+        "debit": "208.20",
+        "balance": "12,201.19"
+      },
+      {
+        "date": "2026-11-12",
+        "description": "City Water Utility",
+        "reference": "TRN88114",
+        "debit": "58.40",
+        "balance": "12,142.79"
+      },
+      {
+        "date": "2026-11-13",
+        "description": "FedEx Shipping",
+        "reference": "TRN88115",
+        "debit": "882.91",
+        "balance": "11,259.88"
+      },
+      {
+        "date": "2026-11-14",
+        "description": "Staples Store 112",
+        "reference": "TRN88116",
+        "debit": "94.45",
+        "balance": "11,165.43"
+      },
+      {
+        "date": "2026-11-15",
+        "description": "Stripe Transfer",
+        "reference": "DEP40227",
+        "credit": "1,516.06",
+        "balance": "12,681.49"
+      },
+      {
+        "date": "2026-11-16",
+        "description": "Uber Business",
+        "reference": "TRN88118",
+        "debit": "317.99",
+        "balance": "12,363.50"
+      },
+      {
+        "date": "2026-11-17",
+        "description": "Delta Air Lines",
+        "reference": "TRN88119",
+        "debit": "717.10",
+        "balance": "11,646.40"
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Office Depot",
+        "reference": "TRN88120",
+        "debit": "974.93",
+        "balance": "10,671.47"
+      },
+      {
+        "date": "2026-11-18",
+        "description": "Comcast Business",
+        "reference": "TRN88121",
+        "debit": "601.87",
+        "balance": "10,069.60"
+      },
+      {
+        "date": "2026-11-19",
+        "description": "Client Payment Orion Labs",
+        "reference": "DEP40232",
+        "credit": "3,558.11",
+        "balance": "13,627.71"
+      },
+      {
+        "date": "2026-11-20",
+        "description": "Shell Oil 4471",
+        "reference": "TRN88123",
+        "debit": "555.76",
+        "balance": "13,071.95"
+      },
+      {
+        "date": "2026-11-21",
+        "description": "City Water Utility",
+        "reference": "TRN88124",
+        "debit": "283.60",
+        "balance": "12,788.35"
+      },
+      {
+        "date": "2026-11-22",
+        "description": "FedEx Shipping",
+        "reference": "TRN88125",
+        "debit": "792.36",
+        "balance": "11,995.99"
+      },
+      {
+        "date": "2026-11-23",
+        "description": "Staples Store 112",
+        "reference": "TRN88126",
+        "debit": "137.04",
+        "balance": "11,858.95"
+      },
+      {
+        "date": "2026-11-24",
+        "description": "Mobile Deposit",
+        "reference": "DEP40237",
+        "credit": "1,419.43",
+        "balance": "13,278.38"
+      },
+      {
+        "date": "2026-11-24",
+        "description": "Uber Business",
+        "reference": "TRN88128",
+        "debit": "41.69",
+        "balance": "13,236.69"
+      },
+      {
+        "date": "2026-11-25",
+        "description": "Delta Air Lines",
+        "reference": "TRN88129",
+        "debit": "543.14",
+        "balance": "12,693.55"
+      },
+      {
+        "date": "2026-11-26",
+        "description": "Office Depot",
+        "reference": "TRN88130",
+        "debit": "462.65",
+        "balance": "12,230.90"
+      },
+      {
+        "date": "2026-11-27",
+        "description": "Comcast Business",
+        "reference": "TRN88131",
+        "debit": "275.17",
+        "balance": "11,955.73"
+      },
+      {
+        "date": "2026-11-28",
+        "description": "Client Payment Hollis Inc",
+        "reference": "DEP40242",
+        "credit": "1,879.65",
+        "balance": "13,835.38"
+      },
+      {
+        "date": "2026-11-29",
+        "description": "Shell Oil 4471",
+        "reference": "TRN88133",
+        "debit": "447.94",
+        "balance": "13,387.44"
+      }
+    ]
+  }
+}

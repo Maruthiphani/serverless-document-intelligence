@@ -1,0 +1,71 @@
+{
+  "kind": "quotation",
+  "fields": {
+    "vendor_name": "Netherby Fasteners Corp.",
+    "quote_number": "Q-43420",
+    "quote_date": "2026-06-28",
+    "valid_until": "2026-07-28",
+    "customer_name": "Duskvale Construction Corp.",
+    "currency": "USD",
+    "subtotal": "2,996.32",
+    "discount_amount": "89.89",
+    "tax_amount": "239.78",
+    "total_amount": "3,146.21"
+  },
+  "line_items": [
+    {
+      "description": "Bearing 6204-2RS",
+      "quantity": "12",
+      "unit_price": "5.76",
+      "amount": "69.12"
+    },
+    {
+      "description": "Cutting disc 115mm",
+      "quantity": "14",
+      "unit_price": "1.46",
+      "amount": "20.44"
+    },
+    {
+      "description": "Hydraulic hose 3/8in",
+      "quantity": "10",
+      "unit_price": "17.87",
+      "amount": "178.70"
+    },
+    {
+      "description": "Ear defenders SNR 30",
+      "quantity": "22",
+      "unit_price": "22.50",
+      "amount": "495.00"
+    },
+    {
+      "description": "Hi-vis vest class 2",
+      "quantity": "3",
+      "unit_price": "6.77",
+      "amount": "20.31"
+    },
+    {
+      "description": "Nitrile safety gloves L",
+      "quantity": "1",
+      "unit_price": "12.58",
+      "amount": "12.58"
+    },
+    {
+      "description": "Pallet stretch film",
+      "quantity": "15",
+      "unit_price": "29.80",
+      "amount": "447.00"
+    },
+    {
+      "description": "Hex bolt M10x40 zinc",
+      "quantity": "18",
+      "unit_price": "12.85",
+      "amount": "231.30"
+    },
+    {
+      "description": "Torque wrench 3/8in drive",
+      "quantity": "21",
+      "unit_price": "72.47",
+      "amount": "1,521.87"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Acme Widgets LLC",
+    "vendor_address": "123 Main St, Springfield, IL 62701",
+    "invoice_number": "INV-E2E-001",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "customer_name": "Beta Corp",
+    "subtotal": "500.00",
+    "tax_amount": "36.25",
+    "total_amount": "536.25"
+  },
+  "line_items": [
+    {"description": "Widget Model A", "quantity": "10", "unit_price": "15.00", "amount": "150.00"},
+    {"description": "Widget Model B", "quantity": "5", "unit_price": "32.00", "amount": "160.00"},
+    {"description": "Support (1 hour)", "quantity": "2", "unit_price": "95.00", "amount": "190.00"}
+  ]
+}

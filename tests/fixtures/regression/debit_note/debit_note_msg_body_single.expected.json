@@ -1,0 +1,41 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Orchardine Healthcare LLC",
+    "debit_note_number": "DN-2026-654",
+    "debit_note_date": "2026-02-24",
+    "original_invoice_number": "INV-2026-8916",
+    "recipient_name": "Pellucid Holdings Inc.",
+    "reason": "Additional units shipped",
+    "currency": "USD",
+    "subtotal": "626.49",
+    "tax_amount": "51.69",
+    "total_amount": "678.18"
+  },
+  "line_items": [
+    {
+      "description": "Nitrile exam gloves M 100",
+      "quantity": "16",
+      "unit_price": "9.32",
+      "amount": "149.12"
+    },
+    {
+      "description": "Alcohol wipes 200",
+      "quantity": "4",
+      "unit_price": "5.41",
+      "amount": "21.64"
+    },
+    {
+      "description": "Digital thermometer",
+      "quantity": "12",
+      "unit_price": "17.79",
+      "amount": "213.48"
+    },
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "15",
+      "unit_price": "16.15",
+      "amount": "242.25"
+    }
+  ]
+}

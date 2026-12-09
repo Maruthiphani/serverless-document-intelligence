@@ -1,0 +1,126 @@
+{
+  "kind": "inventory_report",
+  "fields": {
+    "company_name": "Emberline Catering Supplies LLC",
+    "location": "Warehouse D - Columbus, OH 43215",
+    "report_date": "2026-10-31",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "report_number": "INV-202610-74",
+    "valuation_method": "FIFO",
+    "currency": "USD",
+    "total_inventory_value": "29,211.06"
+  },
+  "tables": {
+    "items": [
+      {
+        "sku": "FOO-1000",
+        "description": "Arborio rice 5kg - blue",
+        "unit": "bag",
+        "opening_qty": "199",
+        "received_qty": "246",
+        "issued_qty": "19",
+        "adjustment_qty": "-1",
+        "closing_qty": "425",
+        "unit_cost": "10.57",
+        "inventory_value": "4,492.25"
+      },
+      {
+        "sku": "FOO-1007",
+        "description": "Plain flour 16kg - large",
+        "unit": "sack",
+        "opening_qty": "30",
+        "received_qty": "267",
+        "issued_qty": "175",
+        "adjustment_qty": "0",
+        "closing_qty": "122",
+        "unit_cost": "8.52",
+        "inventory_value": "1,039.44"
+      },
+      {
+        "sku": "FOO-1014",
+        "description": "Oat milk 1L - small",
+        "unit": "ctn",
+        "opening_qty": "108",
+        "received_qty": "85",
+        "issued_qty": "19",
+        "adjustment_qty": "0",
+        "closing_qty": "174",
+        "unit_cost": "1.78",
+        "inventory_value": "309.72"
+      },
+      {
+        "sku": "FOO-1021",
+        "description": "Olive oil extra virgin 5L",
+        "unit": "tin",
+        "opening_qty": "390",
+        "received_qty": "97",
+        "issued_qty": "13",
+        "adjustment_qty": "-1",
+        "closing_qty": "473",
+        "unit_cost": "27.94",
+        "inventory_value": "13,215.62"
+      },
+      {
+        "sku": "FOO-1028",
+        "description": "Free-range eggs 30 - grade A",
+        "unit": "tray",
+        "opening_qty": "226",
+        "received_qty": "78",
+        "issued_qty": "246",
+        "adjustment_qty": "-2",
+        "closing_qty": "56",
+        "unit_cost": "4.43",
+        "inventory_value": "248.08"
+      },
+      {
+        "sku": "FOO-1035",
+        "description": "Plain flour 16kg",
+        "unit": "sack",
+        "opening_qty": "40",
+        "received_qty": "45",
+        "issued_qty": "53",
+        "adjustment_qty": "0",
+        "closing_qty": "32",
+        "unit_cost": "8.65",
+        "inventory_value": "276.80"
+      },
+      {
+        "sku": "FOO-1042",
+        "description": "Parmesan wedge 1kg - small",
+        "unit": "ea",
+        "opening_qty": "266",
+        "received_qty": "146",
+        "issued_qty": "231",
+        "adjustment_qty": "0",
+        "closing_qty": "181",
+        "unit_cost": "14.22",
+        "inventory_value": "2,573.82"
+      },
+      {
+        "sku": "FOO-1049",
+        "description": "Espresso beans 1kg",
+        "unit": "bag",
+        "opening_qty": "370",
+        "received_qty": "108",
+        "issued_qty": "103",
+        "adjustment_qty": "0",
+        "closing_qty": "375",
+        "unit_cost": "13.90",
+        "inventory_value": "5,212.50"
+      },
+      {
+        "sku": "FOO-1056",
+        "description": "Espresso beans 1kg - blue",
+        "unit": "bag",
+        "opening_qty": "26",
+        "received_qty": "110",
+        "issued_qty": "14",
+        "adjustment_qty": "-1",
+        "closing_qty": "121",
+        "unit_cost": "15.23",
+        "inventory_value": "1,842.83"
+      }
+    ]
+  }
+}

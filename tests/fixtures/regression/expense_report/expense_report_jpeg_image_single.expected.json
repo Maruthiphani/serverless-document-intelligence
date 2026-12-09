@@ -1,0 +1,86 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Farid Dunmore",
+    "company_name": "Wexcombe Hospitality Group Ltd.",
+    "employee_id": "E52916",
+    "report_number": "EXP-9390",
+    "report_date": "2026-09-03",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "department": "Sales",
+    "approver": "Bruno Bellweather",
+    "purpose": "Trade show",
+    "currency": "CAD",
+    "subtotal": "1,478.49",
+    "tax_total": "109.89",
+    "total_expenses": "1,588.38",
+    "non_reimbursable_total": "771.63",
+    "advance_amount": "204.19",
+    "amount_due": "612.56"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-08-05",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "207.88",
+        "tax": "27.02",
+        "total": "234.90",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-07",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "482.65",
+        "tax": "62.74",
+        "total": "545.39",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-08",
+        "category": "Airfare",
+        "description": "Return flight to head office",
+        "amount": "536.73",
+        "tax": "0.00",
+        "total": "536.73",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-08-10",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "63.56",
+        "tax": "8.26",
+        "total": "71.82",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-10",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "91.28",
+        "tax": "11.87",
+        "total": "103.15",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-08-21",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "96.39",
+        "tax": "0.00",
+        "total": "96.39",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      }
+    ]
+  }
+}

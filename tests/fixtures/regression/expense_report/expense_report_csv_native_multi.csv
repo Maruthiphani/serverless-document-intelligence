@@ -1,0 +1,66 @@
+EXPENSE CLAIM
+Fernhollow Hospitality Group Inc.
+Employee,Hugo Achterberg
+Employee ID,E38197
+Department,Engineering
+Claim No,EXP-5179
+Claim Date,2026-07-03
+Period From,2026-06-01
+Period To,2026-06-30
+Purpose,Trade show
+Approver,Nikhil Ilunga
+Currency,CAD
+
+Date,Category,Description,Net,HST,Total,Reimb.,Paid By
+2026-06-01,Rail,Rail fare,17.58,2.29,19.87,Yes,Personal card
+2026-06-02,Conference,Registration fee,411.98,53.56,465.54,No,Company card
+2026-06-02,Supplies,Presentation materials,63.08,8.20,71.28,Yes,Personal card
+2026-06-03,Conference,Registration fee,278.99,36.27,315.26,Yes,Personal card
+2026-06-06,Mileage,Site visit mileage,120.81,0.00,120.81,Yes,Personal card
+2026-06-06,Rail,Rail fare,88.48,11.50,99.98,No,Company card
+2026-06-08,Meals,Client dinner,78.44,10.20,88.64,Yes,Personal card
+2026-06-08,Mileage,Site visit mileage,116.95,0.00,116.95,Yes,Personal card
+2026-06-09,Hotel,Hotel - 2 nights,509.53,66.24,575.77,Yes,Personal card
+2026-06-09,Mileage,Site visit mileage,71.62,0.00,71.62,Yes,Personal card
+2026-06-10,Meals,Client dinner,97.65,12.69,110.34,Yes,Personal card
+2026-06-11,Taxi,Airport transfer,99.05,12.88,111.93,Yes,Cash
+2026-06-12,Phone,Roaming data pack,41.88,5.44,47.32,Yes,Cash
+2026-06-12,Hotel,Hotel - 2 nights,69.60,9.05,78.65,No,Company card
+2026-06-12,Phone,Roaming data pack,87.93,11.43,99.36,Yes,Cash
+2026-06-14,Mileage,Site visit mileage,67.59,0.00,67.59,No,Company card
+2026-06-15,Supplies,Presentation materials,71.97,9.36,81.33,Yes,Personal card
+2026-06-15,Airfare,Return flight to head office,43.85,0.00,43.85,Yes,Cash
+2026-06-16,Meals,Team lunch,12.17,1.58,13.75,No,Company card
+2026-06-17,Rail,Rail fare,123.22,16.02,139.24,Yes,Personal card
+2026-06-18,Conference,Registration fee,552.81,71.87,624.68,Yes,Personal card
+2026-06-19,Meals,Team lunch,86.38,11.23,97.61,Yes,Personal card
+2026-06-19,Parking,Airport parking,75.78,9.85,85.63,Yes,Personal card
+2026-06-19,Taxi,Airport transfer,81.76,10.63,92.39,No,Company card
+2026-06-20,Meals,Team lunch,109.42,14.22,123.64,No,Company card
+2026-06-20,Mileage,Site visit mileage,84.98,0.00,84.98,Yes,Personal card
+2026-06-20,Supplies,Presentation materials,39.07,5.08,44.15,Yes,Personal card
+2026-06-21,Meals,Team lunch,71.88,9.34,81.22,Yes,Cash
+2026-06-21,Phone,Roaming data pack,39.59,5.15,44.74,Yes,Cash
+2026-06-21,Phone,Roaming data pack,30.49,3.96,34.45,Yes,Cash
+2026-06-21,Taxi,Airport transfer,27.43,3.57,31.00,No,Company card
+2026-06-22,Parking,Airport parking,86.61,11.26,97.87,Yes,Personal card
+2026-06-23,Mileage,Site visit mileage,103.59,0.00,103.59,No,Company card
+2026-06-23,Conference,Registration fee,428.84,55.75,484.59,No,Company card
+2026-06-23,Conference,Registration fee,41.58,5.41,46.99,Yes,Personal card
+2026-06-24,Mileage,Site visit mileage,41.54,0.00,41.54,Yes,Personal card
+2026-06-25,Taxi,Airport transfer,119.98,15.60,135.58,Yes,Cash
+2026-06-25,Meals,Team lunch,69.28,9.01,78.29,Yes,Personal card
+2026-06-25,Conference,Registration fee,507.63,65.99,573.62,Yes,Personal card
+2026-06-26,Supplies,Presentation materials,76.52,9.95,86.47,Yes,Personal card
+2026-06-27,Parking,Airport parking,19.06,2.48,21.54,Yes,Cash
+2026-06-30,Parking,Airport parking,110.94,14.42,125.36,Yes,Cash
+2026-06-30,Rail,Rail fare,33.19,4.31,37.50,Yes,Personal card
+2026-06-30,Conference,Registration fee,278.90,36.26,315.16,Yes,Personal card
+
+Summary
+Subtotal,"5,589.62"
+Total HST,642.05
+Total Expenses,"6,231.67"
+Less non-reimbursable,"1,560.72"
+Less advance,"1,167.74"
+Amount Due,"3,503.21"

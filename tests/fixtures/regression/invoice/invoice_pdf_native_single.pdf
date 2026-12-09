@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2564 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (INVOICE) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Saltmarsh Digital Services LLC) Tj
+/F1 9 Tf 1 0 0 1 36.0 722.0 Tm (875 Kiln Road, Raleigh, NC 27601) Tj
+/F1 9 Tf 1 0 0 1 36.0 709.0 Tm (EIN: 90-6211095) Tj
+/F1 9 Tf 1 0 0 1 36.0 693.0 Tm (Invoice No: INV-2026-4608) Tj
+/F1 9 Tf 1 0 0 1 36.0 681.0 Tm (Invoice Date: Oct 1, 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 669.0 Tm (Due Date: Oct 15, 2026) Tj
+/F1 9 Tf 1 0 0 1 36.0 657.0 Tm (PO Number: PO-77062) Tj
+/F1 9 Tf 1 0 0 1 36.0 645.0 Tm (Bill To: Umberfield Architects Inc.) Tj
+/F1 9 Tf 1 0 0 1 36.0 633.0 Tm (Currency: USD) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 615.0 Tm (Item) Tj
+/F1 9.0 Tf 1 0 0 1 78.8 615.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 215.1 615.0 Tm (Qty) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 615.0 Tm (Unit Price) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 615.0 Tm (Amount) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 601.0 Tm (IT-6836) Tj
+/F1 9.0 Tf 1 0 0 1 78.8 601.0 Tm (Rack UPS 1500VA) Tj
+/F1 9.0 Tf 1 0 0 1 215.1 601.0 Tm (24) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 601.0 Tm (765.68) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 601.0 Tm (18,376.32) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 587.0 Tm (IT-9173) Tj
+/F1 9.0 Tf 1 0 0 1 78.8 587.0 Tm (Wireless keyboard and mouse) Tj
+/F1 9.0 Tf 1 0 0 1 215.1 587.0 Tm (3) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 587.0 Tm (62.88) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 587.0 Tm (188.64) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 573.0 Tm (IT-1422) Tj
+/F1 9.0 Tf 1 0 0 1 78.8 573.0 Tm (USB-C travel adapter) Tj
+/F1 9.0 Tf 1 0 0 1 215.1 573.0 Tm (24) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 573.0 Tm (36.12) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 573.0 Tm (866.88) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 559.0 Tm (IT-4612) Tj
+/F1 9.0 Tf 1 0 0 1 78.8 559.0 Tm (Helpdesk support) Tj
+/F1 9.0 Tf 1 0 0 1 215.1 559.0 Tm (4) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 559.0 Tm (118.27) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 559.0 Tm (473.08) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 545.0 Tm (IT-4747) Tj
+/F1 9.0 Tf 1 0 0 1 78.8 545.0 Tm (Managed switch 24-port) Tj
+/F1 9.0 Tf 1 0 0 1 215.1 545.0 Tm (18) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 545.0 Tm (359.90) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 545.0 Tm (6,478.20) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 531.0 Tm (IT-3491) Tj
+/F1 9.0 Tf 1 0 0 1 78.8 531.0 Tm (Network cabling install) Tj
+/F1 9.0 Tf 1 0 0 1 215.1 531.0 Tm (1) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 531.0 Tm (69.11) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 531.0 Tm (69.11) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 515.0 Tm (Subtotal) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 515.0 Tm (26,452.23) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 499.0 Tm (Sales Tax 8.25%) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 499.0 Tm (2,182.31) Tj
+/F1 9.0 Tf 1 0 0 1 239.2 483.0 Tm (Total Due) Tj
+/F1 9.0 Tf 1 0 0 1 319.4 483.0 Tm (28,634.54) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002857 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2954
+%%EOF

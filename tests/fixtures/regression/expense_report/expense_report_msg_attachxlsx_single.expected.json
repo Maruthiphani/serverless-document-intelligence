@@ -1,0 +1,96 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Jonah Ilunga",
+    "company_name": "Glenmara Logistics Inc.",
+    "employee_id": "E23230",
+    "report_number": "EXP-3842",
+    "report_date": "2026-08-03",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "department": "Operations",
+    "approver": "Yusuf Haverford",
+    "purpose": "Quarterly review travel",
+    "currency": "USD",
+    "subtotal": "615.10",
+    "tax_total": "46.63",
+    "total_expenses": "661.73",
+    "non_reimbursable_total": "78.74",
+    "advance_amount": "233.20",
+    "amount_due": "349.79"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-07-02",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "58.60",
+        "tax": "4.83",
+        "total": "63.43",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-07-04",
+        "category": "Supplies",
+        "description": "Presentation materials",
+        "amount": "35.17",
+        "tax": "2.90",
+        "total": "38.07",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-07-07",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "64.93",
+        "tax": "5.36",
+        "total": "70.29",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-07-09",
+        "category": "Mileage",
+        "description": "Site visit mileage",
+        "amount": "49.81",
+        "tax": "0.00",
+        "total": "49.81",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-07-19",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "72.74",
+        "tax": "6.00",
+        "total": "78.74",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-07-23",
+        "category": "Taxi",
+        "description": "Airport transfer",
+        "amount": "50.32",
+        "tax": "4.15",
+        "total": "54.47",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-07-26",
+        "category": "Hotel",
+        "description": "Hotel - 2 nights",
+        "amount": "283.53",
+        "tax": "23.39",
+        "total": "306.92",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Netherby Fine Foods Ltd",
+    "debit_note_number": "DN-2026-773",
+    "debit_note_date": "2026-07-17",
+    "original_invoice_number": "INV-2026-6269",
+    "recipient_name": "Vantor Holdings Ltd",
+    "reason": "Freight surcharge not invoiced",
+    "currency": "AUD",
+    "subtotal": "310.28",
+    "tax_amount": "31.03",
+    "total_amount": "341.31"
+  },
+  "line_items": [
+    {
+      "description": "Tinned tomatoes 2.5kg",
+      "quantity": "4",
+      "unit_price": "6.80",
+      "amount": "27.20"
+    },
+    {
+      "description": "Smoked paprika 500g",
+      "quantity": "21",
+      "unit_price": "13.48",
+      "amount": "283.08"
+    }
+  ]
+}

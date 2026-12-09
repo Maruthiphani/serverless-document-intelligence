@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Thornbury Property Services plc",
+    "currency": "GBP",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "342,910",
+    "net_cash_investing": "-278,992",
+    "net_cash_financing": "-142,396",
+    "fx_effect": "-4,804",
+    "net_change_in_cash": "-83,282",
+    "cash_beginning": "124,238",
+    "cash_end": "40,956"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "257,003",
+        "prior_amount": "267,283"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "134,966",
+        "prior_amount": "128,217"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-53,738",
+        "prior_amount": "-61,261"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "8,960",
+        "prior_amount": "8,153"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "45,519",
+        "prior_amount": "46,429"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-49,800",
+        "prior_amount": "-47,808"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-297,064",
+        "prior_amount": "-308,946"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "17,192",
+        "prior_amount": "20,630"
+      },
+      {
+        "description": "Interest received",
+        "amount": "880",
+        "prior_amount": "924"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "140,272",
+        "prior_amount": "137,466"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-150,715",
+        "prior_amount": "-140,164"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-94,113",
+        "prior_amount": "-109,171"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-37,840",
+        "prior_amount": "-37,840"
+      }
+    ]
+  }
+}

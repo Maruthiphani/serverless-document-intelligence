@@ -1,0 +1,33 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Blue Heron Coffee Co.",
+    "transaction_date": "2026-12-02",
+    "receipt_number": "A-1093",
+    "subtotal": "16.75",
+    "tax_amount": "1.51",
+    "tip_amount": "3.00",
+    "total_amount": "21.26",
+    "payment_method": "VISA"
+  },
+  "line_items": [
+    {
+      "description": "Oat Latte (L)",
+      "quantity": "1",
+      "unit_price": "5.75",
+      "amount": "5.75"
+    },
+    {
+      "description": "Blueberry Scone",
+      "quantity": "2",
+      "unit_price": "3.25",
+      "amount": "6.50"
+    },
+    {
+      "description": "Cold Brew",
+      "quantity": "1",
+      "unit_price": "4.50",
+      "amount": "4.50"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+ACCOUNT STATEMENT
+Bellmere Savings Bank
+
+Account Holder            Odette Nakagawa
+Account Number            ****8962
+Statement Date            1 May 2026
+Period From               1 Apr 2026
+Period To                 30 Apr 2026
+Currency                  GBP
+
+Summary
+Opening Balance           4,299.45
+Total Credits             2,356.88
+Total Debits              1,559.85
+Closing Balance           5,096.48
+
+Transactions
+| Date | Description | Reference | Debit | Credit | Balance |
+|---|---|---|---|---|---|
+| 3 Apr 2026 | Card payment Verdance | 363477 | 118.06 |  | 4,181.39 |
+| 6 Apr 2026 | Direct debit Hollinbrook | 584388 | 51.91 |  | 4,129.48 |
+| 8 Apr 2026 | Card payment Jessamine | 903200 | 125.50 |  | 4,003.98 |
+| 8 Apr 2026 | Direct debit Umberfield | 730081 | 121.06 |  | 3,882.92 |
+| 9 Apr 2026 | Standing order Wolfridge | 889523 | 27.08 |  | 3,855.84 |
+| 10 Apr 2026 | Standing order Larchmont | 651787 |  | 210.37 | 4,066.21 |
+| 14 Apr 2026 | Salary Jessamine | 251146 |  | 2,146.51 | 6,212.72 |
+| 17 Apr 2026 | Direct debit Yarrowby | 535432 | 256.82 |  | 5,955.90 |
+| 19 Apr 2026 | Direct debit Marrowgate | 528758 | 58.77 |  | 5,897.13 |
+| 26 Apr 2026 | Cash withdrawal Larchmont | 800870 | 208.78 |  | 5,688.35 |
+| 28 Apr 2026 | Cash withdrawal Zephyrine | 587129 | 204.70 |  | 5,483.65 |
+| 28 Apr 2026 | Faster payment Fernhollow | 205210 | 219.91 |  | 5,263.74 |
+| 29 Apr 2026 | Card payment Wexcombe | 649475 | 167.26 |  | 5,096.48 |

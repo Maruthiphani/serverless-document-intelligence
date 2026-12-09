@@ -1,0 +1,41 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Umberfield Industrial Supply Ltd",
+    "credit_note_number": "CN-2026-993",
+    "credit_note_date": "2026-02-06",
+    "original_invoice_number": "INV-2026-9372",
+    "customer_name": "Glenmara Hospitality Group Pty Ltd",
+    "reason": "Goods returned damaged in transit",
+    "currency": "AUD",
+    "subtotal": "1,500.72",
+    "tax_amount": "150.07",
+    "total_amount": "1,650.79"
+  },
+  "line_items": [
+    {
+      "description": "Lubricant spray 400ml",
+      "quantity": "8",
+      "unit_price": "16.44",
+      "amount": "131.52"
+    },
+    {
+      "description": "Pallet stretch film",
+      "quantity": "19",
+      "unit_price": "40.11",
+      "amount": "762.09"
+    },
+    {
+      "description": "V-belt A42",
+      "quantity": "15",
+      "unit_price": "16.65",
+      "amount": "249.75"
+    },
+    {
+      "description": "Nitrile safety gloves L",
+      "quantity": "24",
+      "unit_price": "14.89",
+      "amount": "357.36"
+    }
+  ]
+}

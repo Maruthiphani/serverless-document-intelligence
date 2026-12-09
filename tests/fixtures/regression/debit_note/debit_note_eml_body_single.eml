@@ -1,0 +1,32 @@
+From: Yarrowby Medical Supplies Private Limited
+ <noreply@yarrowby-medical-supplies-priv.example>
+To: accounts@recipient.example
+Subject: Debit Note DN-2026-753
+Date: Sat, 08 Aug 2026 09:00:00 +0000
+Message-ID: <debit-note-dn-2026-753@fixtures.example>
+Content-Type: text/plain; charset="utf-8";
+ boundary="==debit-note-dn-2026-753=="
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+DEBIT NOTE
+Yarrowby Medical Supplies Private Limited
+298 Granary Street, Ahmedabad 380009
+
+Debit Note No: DN-2026-753
+Date: 08-Aug-2026
+Original Invoice: INV-2026-4888
+Customer: Hollinbrook Architects LLP
+Reason: Freight surcharge not invoiced
+Currency: INR
+
+| Description | Qty | Unit Price | Amount |
+|---|---|---|---|
+| Blood pressure cuff adult | 6 | 2,147.13 | 12,882.78 |
+| Disposable aprons 100 | 24 | 806.66 | 19,359.84 |
+| Wound dressing 10cm | 11 | 1,221.34 | 13,434.74 |
+| Saline ampoules 20x10ml | 19 | 838.63 | 15,933.97 |
+| Pulse oximeter | 13 | 3,174.66 | 41,270.58 |
+Subtotal: 1,02,881.91
+GST 18%: 18,518.74
+Total Debit: 1,21,400.65

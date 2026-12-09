@@ -1,0 +1,59 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Netherby Retail Corp.",
+    "merchant_address": "418 Linden Avenue, Toronto, ON M5V 2T6",
+    "receipt_number": "08-42448",
+    "transaction_date": "2026-01-18",
+    "currency": "CAD",
+    "subtotal": "1,814.81",
+    "discount_amount": "90.74",
+    "tax_amount": "224.13",
+    "total_amount": "1,948.20",
+    "payment_method": "Visa"
+  },
+  "line_items": [
+    {
+      "description": "Blood pressure cuff adult",
+      "quantity": "7",
+      "unit_price": "48.66",
+      "amount": "340.62"
+    },
+    {
+      "description": "Cotton swabs sterile 100",
+      "quantity": "4",
+      "unit_price": "9.15",
+      "amount": "36.60"
+    },
+    {
+      "description": "Sharps container 5L",
+      "quantity": "17",
+      "unit_price": "13.33",
+      "amount": "226.61"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "19",
+      "unit_price": "29.67",
+      "amount": "563.73"
+    },
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "18",
+      "unit_price": "20.27",
+      "amount": "364.86"
+    },
+    {
+      "description": "Saline ampoules 20x10ml",
+      "quantity": "17",
+      "unit_price": "9.83",
+      "amount": "167.11"
+    },
+    {
+      "description": "Disposable aprons 100",
+      "quantity": "11",
+      "unit_price": "10.48",
+      "amount": "115.28"
+    }
+  ]
+}

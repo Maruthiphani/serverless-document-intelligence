@@ -1,0 +1,17 @@
+REFUNDS REPORT
+Ashcombe Data Systems LLP
+
+Week ending: 06-Jul-2026
+Currency: INR
+
+| Date | Receipt | Item | Reason | Refund |
+|---|---|---|---|---|
+| 30-Jun-2026 | 217-53807 | Headset noise cancelling | Duplicate charge | 4,328.64 |
+| 30-Jun-2026 | 382-62624 | Rack UPS 1500VA | Changed mind | 2,964.71 |
+| 30-Jun-2026 | 882-45262 | Wireless keyboard and mouse | Changed mind | 7,118.53 |
+| 03-Jul-2026 | 735-97413 | Laptop docking station | Duplicate charge | 5,508.90 |
+| 03-Jul-2026 | 652-99396 | Wireless keyboard and mouse | Duplicate charge | 13,223.31 |
+| 04-Jul-2026 | 800-55866 | Wireless access point | Damaged | 11,877.03 |
+
+Total Refunds: 45,021.12
+Number of Refunds: 6

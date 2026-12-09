@@ -1,0 +1,49 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Pellucid Engineering Corp.",
+    "report_date": "2026-09-20",
+    "currency": "USD",
+    "total_refunds": "528.23",
+    "refund_count": "5"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-09-17",
+        "receipt_number": "636-99326",
+        "item": "Ear defenders SNR 30",
+        "reason": "Damaged",
+        "amount": "144.70"
+      },
+      {
+        "date": "2026-09-17",
+        "receipt_number": "977-47405",
+        "item": "Hi-vis vest class 2",
+        "reason": "Faulty",
+        "amount": "130.15"
+      },
+      {
+        "date": "2026-09-18",
+        "receipt_number": "750-51016",
+        "item": "Hi-vis vest class 2",
+        "reason": "Changed mind",
+        "amount": "33.23"
+      },
+      {
+        "date": "2026-09-18",
+        "receipt_number": "952-46198",
+        "item": "Torque wrench 3/8in drive",
+        "reason": "Changed mind",
+        "amount": "112.61"
+      },
+      {
+        "date": "2026-09-20",
+        "receipt_number": "955-12206",
+        "item": "Pallet stretch film",
+        "reason": "Duplicate charge",
+        "amount": "107.54"
+      }
+    ]
+  }
+}

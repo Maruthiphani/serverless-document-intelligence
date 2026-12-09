@@ -1,0 +1,18 @@
+Calder & Finch Ltd
+Income Statement
+For the year ended 30 June 2026
+(Amounts in pounds sterling)
+
+Revenue                                           52,000
+Cost of sales                                   (31,200)
+Gross profit                                      20,800
+
+  Distribution costs                               (5,900)
+  Administrative expenses                          (8,400)
+Total operating expenses                        (14,300)
+Operating profit                                   6,500
+Finance costs                                      (900)
+Profit before tax                                  5,600
+Income tax                                       (1,400)
+Profit for the year                                4,200
+

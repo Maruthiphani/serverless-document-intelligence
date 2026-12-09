@@ -1,0 +1,128 @@
+{
+  "kind": "pos_transaction_report",
+  "fields": {
+    "store_name": "Wolfridge Provisions Inc.",
+    "report_date": "2026-09-01",
+    "currency": "USD",
+    "total_sales": "1,069.29",
+    "total_refunds": "160.93",
+    "net_total": "908.36",
+    "transaction_count": "16"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "time": "08:10",
+        "receipt_number": "R20930",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "51.83"
+      },
+      {
+        "time": "08:31",
+        "receipt_number": "R20931",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "24.48"
+      },
+      {
+        "time": "08:49",
+        "receipt_number": "R20932",
+        "type": "refund",
+        "payment_method": "Cash",
+        "amount": "-91.35"
+      },
+      {
+        "time": "09:03",
+        "receipt_number": "R20933",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "101.40"
+      },
+      {
+        "time": "09:54",
+        "receipt_number": "R20934",
+        "type": "return",
+        "payment_method": "Cash",
+        "amount": "-41.17"
+      },
+      {
+        "time": "10:05",
+        "receipt_number": "R20935",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "52.91"
+      },
+      {
+        "time": "11:44",
+        "receipt_number": "R20936",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "10.33"
+      },
+      {
+        "time": "12:23",
+        "receipt_number": "R20937",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "86.07"
+      },
+      {
+        "time": "12:57",
+        "receipt_number": "R20938",
+        "type": "return",
+        "payment_method": "Mobile",
+        "amount": "-28.41"
+      },
+      {
+        "time": "14:31",
+        "receipt_number": "R20939",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "74.25"
+      },
+      {
+        "time": "14:39",
+        "receipt_number": "R20940",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "92.43"
+      },
+      {
+        "time": "14:58",
+        "receipt_number": "R20941",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "103.04"
+      },
+      {
+        "time": "15:41",
+        "receipt_number": "R20942",
+        "type": "sale",
+        "payment_method": "Cash",
+        "amount": "136.17"
+      },
+      {
+        "time": "17:52",
+        "receipt_number": "R20943",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "137.86"
+      },
+      {
+        "time": "18:03",
+        "receipt_number": "R20944",
+        "type": "sale",
+        "payment_method": "Card",
+        "amount": "80.21"
+      },
+      {
+        "time": "20:34",
+        "receipt_number": "R20945",
+        "type": "sale",
+        "payment_method": "Mobile",
+        "amount": "118.31"
+      }
+    ]
+  }
+}

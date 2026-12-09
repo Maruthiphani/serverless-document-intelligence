@@ -1,0 +1,111 @@
+{
+  "kind": "payroll_summary",
+  "fields": {
+    "employer_name": "Fenwick Hart Ltd",
+    "pay_period_start": "2026-11-01",
+    "pay_period_end": "2026-11-30",
+    "pay_date": "2026-11-27",
+    "currency": "GBP",
+    "employee_count": "9",
+    "total_gross": "44,655.83",
+    "total_taxes": "12,995.69",
+    "total_deductions": "1,466.67",
+    "total_net": "30,193.47",
+    "total_employer_contributions": "6,162.51",
+    "total_employer_cost": "50,818.34"
+  },
+  "tables": {
+    "employees": [
+      {
+        "employee_id": "1001",
+        "employee_name": "Avery Abbott",
+        "department": "Engineering",
+        "gross_pay": "7,832.07",
+        "taxes": "2,157.74",
+        "deductions": "101.34",
+        "net_pay": "5,572.99",
+        "employer_contributions": "1,080.83"
+      },
+      {
+        "employee_id": "1002",
+        "employee_name": "Blake Holt",
+        "department": "Sales",
+        "gross_pay": "4,296.75",
+        "taxes": "1,295.90",
+        "deductions": "181.54",
+        "net_pay": "2,819.31",
+        "employer_contributions": "592.95"
+      },
+      {
+        "employee_id": "1003",
+        "employee_name": "Casey Okafor",
+        "department": "Operations",
+        "gross_pay": "5,530.55",
+        "taxes": "1,523.67",
+        "deductions": "246.47",
+        "net_pay": "3,760.41",
+        "employer_contributions": "763.22"
+      },
+      {
+        "employee_id": "1004",
+        "employee_name": "Dana Fischer",
+        "department": "Support",
+        "gross_pay": "3,761.64",
+        "taxes": "1,036.33",
+        "deductions": "82.54",
+        "net_pay": "2,642.77",
+        "employer_contributions": "519.11"
+      },
+      {
+        "employee_id": "1005",
+        "employee_name": "Emerson Moreau",
+        "department": "Finance",
+        "gross_pay": "4,532.77",
+        "taxes": "1,445.95",
+        "deductions": "136.25",
+        "net_pay": "2,950.57",
+        "employer_contributions": "625.52"
+      },
+      {
+        "employee_id": "1006",
+        "employee_name": "Finley Duarte",
+        "department": "Engineering",
+        "gross_pay": "3,087.20",
+        "taxes": "805.76",
+        "deductions": "234.84",
+        "net_pay": "2,046.60",
+        "employer_contributions": "426.03"
+      },
+      {
+        "employee_id": "1007",
+        "employee_name": "Gray Kowalski",
+        "department": "Sales",
+        "gross_pay": "6,739.72",
+        "taxes": "2,071.79",
+        "deductions": "86.19",
+        "net_pay": "4,581.74",
+        "employer_contributions": "930.08"
+      },
+      {
+        "employee_id": "1008",
+        "employee_name": "Harper Barnes",
+        "department": "Operations",
+        "gross_pay": "5,393.95",
+        "taxes": "1,689.39",
+        "deductions": "291.69",
+        "net_pay": "3,412.87",
+        "employer_contributions": "744.37"
+      },
+      {
+        "employee_id": "1009",
+        "employee_name": "Indy Iqbal",
+        "department": "Support",
+        "gross_pay": "3,481.18",
+        "taxes": "969.16",
+        "deductions": "105.81",
+        "net_pay": "2,406.21",
+        "employer_contributions": "480.40"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "kind": "pos_refund_report",
+  "fields": {
+    "store_name": "Zephyrine Fasteners Inc.",
+    "report_date": "2026-09-30",
+    "currency": "CAD",
+    "total_refunds": "1,412.50",
+    "refund_count": "10"
+  },
+  "tables": {
+    "refunds": [
+      {
+        "date": "2026-09-24",
+        "receipt_number": "646-72625",
+        "item": "Bearing 6204-2RS",
+        "reason": "Damaged",
+        "amount": "81.11"
+      },
+      {
+        "date": "2026-09-25",
+        "receipt_number": "202-63474",
+        "item": "Welding rod E6013 5kg",
+        "reason": "Changed mind",
+        "amount": "203.98"
+      },
+      {
+        "date": "2026-09-25",
+        "receipt_number": "769-38550",
+        "item": "Cutting disc 115mm",
+        "reason": "Faulty",
+        "amount": "86.57"
+      },
+      {
+        "date": "2026-09-27",
+        "receipt_number": "842-13697",
+        "item": "Pipe clamp 50mm",
+        "reason": "Changed mind",
+        "amount": "119.05"
+      },
+      {
+        "date": "2026-09-28",
+        "receipt_number": "540-45255",
+        "item": "Cable ties 300mm 100pk",
+        "reason": "Changed mind",
+        "amount": "156.47"
+      },
+      {
+        "date": "2026-09-28",
+        "receipt_number": "900-62486",
+        "item": "Hi-vis vest class 2",
+        "reason": "Wrong size",
+        "amount": "192.68"
+      },
+      {
+        "date": "2026-09-28",
+        "receipt_number": "938-34299",
+        "item": "Nitrile safety gloves L",
+        "reason": "Damaged",
+        "amount": "133.37"
+      },
+      {
+        "date": "2026-09-29",
+        "receipt_number": "996-12217",
+        "item": "Lubricant spray 400ml",
+        "reason": "Wrong size",
+        "amount": "207.61"
+      },
+      {
+        "date": "2026-09-29",
+        "receipt_number": "914-68511",
+        "item": "Hydraulic hose 3/8in",
+        "reason": "Duplicate charge",
+        "amount": "127.25"
+      },
+      {
+        "date": "2026-09-29",
+        "receipt_number": "937-75711",
+        "item": "Hi-vis vest class 2",
+        "reason": "Wrong size",
+        "amount": "104.41"
+      }
+    ]
+  }
+}

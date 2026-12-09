@@ -1,0 +1,47 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Umberfield Data Systems Corp.",
+    "debit_note_number": "DN-2026-984",
+    "debit_note_date": "2026-11-10",
+    "original_invoice_number": "INV-2026-4619",
+    "recipient_name": "Ashcombe Dental Clinic LLC",
+    "reason": "Freight surcharge not invoiced",
+    "currency": "USD",
+    "subtotal": "21,539.59",
+    "tax_amount": "1,777.02",
+    "total_amount": "23,316.61"
+  },
+  "line_items": [
+    {
+      "description": "Helpdesk support",
+      "quantity": "11",
+      "unit_price": "97.00",
+      "amount": "1,067.00"
+    },
+    {
+      "description": "Cat6 patch cable 2m",
+      "quantity": "1",
+      "unit_price": "3.36",
+      "amount": "3.36"
+    },
+    {
+      "description": "Wireless access point",
+      "quantity": "19",
+      "unit_price": "256.15",
+      "amount": "4,866.85"
+    },
+    {
+      "description": "27in IPS monitor",
+      "quantity": "21",
+      "unit_price": "393.02",
+      "amount": "8,253.42"
+    },
+    {
+      "description": "Managed switch 24-port",
+      "quantity": "16",
+      "unit_price": "459.31",
+      "amount": "7,348.96"
+    }
+  ]
+}

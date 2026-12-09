@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Rookwell Dental Clinic Pvt Ltd",
+    "currency": "INR",
+    "period_end": "2026-03-31",
+    "revenue": "41,67,60,430",
+    "cost_of_sales": "19,58,77,402",
+    "gross_profit": "22,08,83,028",
+    "total_operating_expenses": "8,72,76,077",
+    "operating_income": "13,36,06,951",
+    "other_income": "2,01,690",
+    "interest_expense": "41,34,064",
+    "income_before_tax": "12,96,74,577",
+    "income_tax": "3,24,18,644",
+    "net_income": "9,72,55,933"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "31,28,17,538",
+        "prior_amount": "35,97,40,168"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "10,39,42,892",
+        "prior_amount": "11,12,18,894"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Training",
+        "amount": "1,57,09,991",
+        "prior_amount": "1,63,38,390"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "1,06,68,405",
+        "prior_amount": "85,34,724"
+      },
+      {
+        "description": "Freight outwards",
+        "amount": "1,23,58,036",
+        "prior_amount": "1,24,81,616"
+      },
+      {
+        "description": "Bank charges",
+        "amount": "1,54,75,682",
+        "prior_amount": "1,33,09,086"
+      },
+      {
+        "description": "Entertainment",
+        "amount": "1,64,35,328",
+        "prior_amount": "1,80,78,860"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "1,66,28,635",
+        "prior_amount": "1,39,68,053"
+      }
+    ]
+  }
+}

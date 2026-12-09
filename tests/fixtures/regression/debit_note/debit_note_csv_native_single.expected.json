@@ -1,0 +1,29 @@
+{
+  "kind": "debit_note",
+  "fields": {
+    "issuer_name": "Thornbury Digital Services Ltd",
+    "debit_note_number": "DN-2026-799",
+    "debit_note_date": "2026-05-21",
+    "original_invoice_number": "INV-2026-3376",
+    "recipient_name": "Thornbury Architects Ltd",
+    "reason": "Additional units shipped",
+    "currency": "GBP",
+    "subtotal": "1,237.00",
+    "tax_amount": "247.40",
+    "total_amount": "1,484.40"
+  },
+  "line_items": [
+    {
+      "description": "Headset noise cancelling",
+      "quantity": "6",
+      "unit_price": "81.10",
+      "amount": "486.60"
+    },
+    {
+      "description": "Endpoint security licence 12m",
+      "quantity": "16",
+      "unit_price": "46.90",
+      "amount": "750.40"
+    }
+  ]
+}

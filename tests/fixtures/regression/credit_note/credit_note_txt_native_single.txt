@@ -1,0 +1,21 @@
+CREDIT NOTE
+Netherby Network Solutions Ltd
+565 Wharf Avenue, Glasgow G2 3BZ
+
+Credit Note No            CN-2026-906
+Date                      8 Jun 2026
+Original Invoice          INV-2026-4973
+Customer                  Yarrowby Logistics Ltd
+Reason                    Pricing error on original invoice
+Currency                  GBP
+
+| Description | Qty | Unit Price | Amount |
+|---|---|---|---|
+| USB-C travel adapter | 1 | 22.38 | 22.38 |
+| Helpdesk support | 9 | 80.15 | 721.35 |
+| Network cabling install | 10 | 48.47 | 484.70 |
+| Endpoint security licence 12m | 7 | 30.71 | 214.97 |
+| Laptop docking station | 11 | 153.08 | 1,683.88 |
+Subtotal                  3,127.28
+VAT 20%                   625.46
+Total Credit              3,752.74

@@ -1,0 +1,64 @@
+{
+  "kind": "income_statement",
+  "fields": {
+    "company_name": "Zephyrine Property Services Limited",
+    "currency": "EUR",
+    "period_end": "2025-12-31",
+    "revenue": "6,000,392",
+    "cost_of_sales": "2,940,192",
+    "gross_profit": "3,060,200",
+    "total_operating_expenses": "1,219,641",
+    "operating_income": "1,840,559",
+    "other_income": "6,955",
+    "interest_expense": "45,252",
+    "income_before_tax": "1,802,262",
+    "income_tax": "450,565",
+    "net_income": "1,351,697"
+  },
+  "tables": {
+    "revenue_lines": [
+      {
+        "description": "Product sales",
+        "amount": "2,734,710",
+        "prior_amount": "2,597,974"
+      },
+      {
+        "description": "Service revenue",
+        "amount": "3,265,682",
+        "prior_amount": "3,200,368"
+      }
+    ],
+    "operating_expenses": [
+      {
+        "description": "Utilities",
+        "amount": "216,062",
+        "prior_amount": "213,901"
+      },
+      {
+        "description": "Recruitment",
+        "amount": "190,042",
+        "prior_amount": "153,934"
+      },
+      {
+        "description": "Freight outwards",
+        "amount": "175,812",
+        "prior_amount": "159,988"
+      },
+      {
+        "description": "Subscriptions",
+        "amount": "176,257",
+        "prior_amount": "190,357"
+      },
+      {
+        "description": "Vehicle running costs",
+        "amount": "265,412",
+        "prior_amount": "249,487"
+      },
+      {
+        "description": "Marketing",
+        "amount": "196,056",
+        "prior_amount": "190,174"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Summit Outfitters",
+    "report_date": "2026-12-06",
+    "gross_sales": "18,940.00",
+    "discounts_total": "640.00",
+    "refunds_total": "315.75",
+    "net_sales": "17,984.25",
+    "tax_total": "1,438.74",
+    "total_collected": "19,422.99",
+    "transaction_count": "348",
+    "currency": "USD"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Apparel",
+        "quantity": "214",
+        "amount": "9,850.00"
+      },
+      {
+        "category": "Footwear",
+        "quantity": "83",
+        "amount": "6,120.00"
+      },
+      {
+        "category": "Accessories",
+        "quantity": "141",
+        "amount": "2,970.00"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "61",
+        "amount": "3,120.40"
+      },
+      {
+        "method": "Credit Card",
+        "count": "204",
+        "amount": "12,876.59"
+      },
+      {
+        "method": "Debit Card",
+        "count": "77",
+        "amount": "2,926.00"
+      },
+      {
+        "method": "Gift Card",
+        "count": "6",
+        "amount": "500.00"
+      }
+    ]
+  }
+}

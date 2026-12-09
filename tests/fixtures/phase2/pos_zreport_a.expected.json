@@ -1,0 +1,57 @@
+{
+  "kind": "pos_sales_report",
+  "fields": {
+    "store_name": "Harbor Bean Coffee Co.",
+    "report_date": "2026-12-05",
+    "report_number": "Z-0412",
+    "terminal_id": "REG-02",
+    "gross_sales": "2,486.50",
+    "discounts_total": "-112.40",
+    "refunds_total": "-38.00",
+    "net_sales": "2,336.10",
+    "tax_total": "186.89",
+    "total_collected": "2,522.99",
+    "transaction_count": "135"
+  },
+  "tables": {
+    "sales_categories": [
+      {
+        "category": "Coffee",
+        "quantity": "412",
+        "amount": "1,240.00"
+      },
+      {
+        "category": "Tea",
+        "quantity": "98",
+        "amount": "312.50"
+      },
+      {
+        "category": "Pastry",
+        "quantity": "233",
+        "amount": "698.00"
+      },
+      {
+        "category": "Merchandise",
+        "quantity": "12",
+        "amount": "236.00"
+      }
+    ],
+    "payments": [
+      {
+        "method": "Cash",
+        "count": "18",
+        "amount": "412.35"
+      },
+      {
+        "method": "Card",
+        "count": "96",
+        "amount": "1,845.64"
+      },
+      {
+        "method": "Mobile",
+        "count": "21",
+        "amount": "265.00"
+      }
+    ]
+  }
+}

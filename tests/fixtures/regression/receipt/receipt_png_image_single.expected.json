@@ -1,0 +1,37 @@
+{
+  "kind": "receipt",
+  "fields": {
+    "merchant_name": "Duskvale Office Supplies Private Limited",
+    "merchant_address": "86 Linden Avenue, Pune 411001",
+    "receipt_number": "01-37465",
+    "transaction_date": "2026-02-01",
+    "currency": "INR",
+    "subtotal": "84,588.70",
+    "discount_amount": "4,229.44",
+    "tax_amount": "14,464.67",
+    "total_amount": "94,823.93",
+    "payment_method": "Cash",
+    "amount_tendered": "95,450.00",
+    "change_due": "626.07"
+  },
+  "line_items": [
+    {
+      "description": "Stapler heavy duty",
+      "quantity": "11",
+      "unit_price": "1,936.61",
+      "amount": "21,302.71"
+    },
+    {
+      "description": "Sticky notes 76x76 12pk",
+      "quantity": "12",
+      "unit_price": "603.87",
+      "amount": "7,246.44"
+    },
+    {
+      "description": "A4 copier paper 80gsm",
+      "quantity": "19",
+      "unit_price": "2,949.45",
+      "amount": "56,039.55"
+    }
+  ]
+}

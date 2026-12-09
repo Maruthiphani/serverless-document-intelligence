@@ -1,0 +1,60 @@
+{
+  "kind": "purchase_order",
+  "fields": {
+    "buyer_name": "Tarnwick Hospitality Group Ltd",
+    "po_number": "PO-784273",
+    "order_date": "2026-05-25",
+    "delivery_date": "2026-06-09",
+    "supplier_name": "Duskvale Digital Services Pty Ltd",
+    "currency": "AUD",
+    "subtotal": "33,239.00",
+    "discount_amount": "1,661.95",
+    "tax_amount": "3,157.71",
+    "shipping_amount": "171.96",
+    "total_amount": "34,906.72"
+  },
+  "line_items": [
+    {
+      "description": "Network cabling install",
+      "quantity": "1",
+      "unit_price": "145.72",
+      "amount": "145.72"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "2",
+      "unit_price": "336.83",
+      "amount": "673.66"
+    },
+    {
+      "description": "Wireless keyboard and mouse",
+      "quantity": "6",
+      "unit_price": "75.82",
+      "amount": "454.92"
+    },
+    {
+      "description": "Wireless access point",
+      "quantity": "16",
+      "unit_price": "395.01",
+      "amount": "6,320.16"
+    },
+    {
+      "description": "Endpoint security licence 12m",
+      "quantity": "23",
+      "unit_price": "54.14",
+      "amount": "1,245.22"
+    },
+    {
+      "description": "Helpdesk support",
+      "quantity": "16",
+      "unit_price": "133.37",
+      "amount": "2,133.92"
+    },
+    {
+      "description": "Rack UPS 1500VA",
+      "quantity": "20",
+      "unit_price": "1,113.27",
+      "amount": "22,265.40"
+    }
+  ]
+}

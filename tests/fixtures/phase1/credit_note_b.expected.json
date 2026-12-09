@@ -1,0 +1,27 @@
+{
+  "kind": "credit_note",
+  "fields": {
+    "vendor_name": "Pinecrest Software, Inc.",
+    "credit_note_number": "CM-88417",
+    "credit_note_date": "2026-11-30",
+    "original_invoice_number": "55120",
+    "customer_name": "Lakeside Logistics LLC",
+    "subtotal": "510.00",
+    "tax_amount": "40.80",
+    "total_amount": "-550.80"
+  },
+  "line_items": [
+    {
+      "description": "Annual licence - unused seats",
+      "quantity": "3",
+      "unit_price": "120.00",
+      "amount": "360.00"
+    },
+    {
+      "description": "Onboarding workshop (cancelled)",
+      "quantity": "1",
+      "unit_price": "150.00",
+      "amount": "150.00"
+    }
+  ]
+}

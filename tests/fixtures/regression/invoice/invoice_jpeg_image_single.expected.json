@@ -1,0 +1,36 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Thornbury Medical Supplies Pty Ltd",
+    "vendor_address": "133 Granary Road, Brisbane QLD 4000",
+    "invoice_number": "SI-2026-1094",
+    "invoice_date": "2026-09-20",
+    "due_date": "2026-11-04",
+    "purchase_order_number": "PO-40757",
+    "customer_name": "Corrowan Property Services Pty Ltd",
+    "currency": "AUD",
+    "subtotal": "278.43",
+    "tax_amount": "27.84",
+    "total_amount": "306.27"
+  },
+  "line_items": [
+    {
+      "description": "Pulse oximeter",
+      "quantity": "1",
+      "unit_price": "66.28",
+      "amount": "66.28"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "1",
+      "unit_price": "29.88",
+      "amount": "29.88"
+    },
+    {
+      "description": "Wound dressing 10cm",
+      "quantity": "11",
+      "unit_price": "16.57",
+      "amount": "182.27"
+    }
+  ]
+}

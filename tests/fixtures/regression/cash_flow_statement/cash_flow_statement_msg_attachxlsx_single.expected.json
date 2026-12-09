@@ -1,0 +1,88 @@
+{
+  "kind": "cash_flow_statement",
+  "fields": {
+    "company_name": "Orchardine Construction Corp.",
+    "currency": "CAD",
+    "period_end": "2025-12-31",
+    "net_cash_operating": "793,735",
+    "net_cash_investing": "-220,158",
+    "net_cash_financing": "-412,452",
+    "fx_effect": "-653",
+    "net_change_in_cash": "160,472",
+    "cash_beginning": "751,725",
+    "cash_end": "912,197"
+  },
+  "tables": {
+    "operating_activities": [
+      {
+        "description": "Profit before tax",
+        "amount": "641,497",
+        "prior_amount": "622,252"
+      },
+      {
+        "description": "Depreciation and amortisation",
+        "amount": "160,699",
+        "prior_amount": "128,559"
+      },
+      {
+        "description": "Increase in trade receivables",
+        "amount": "-72,834",
+        "prior_amount": "-85,215"
+      },
+      {
+        "description": "Decrease in inventories",
+        "amount": "73,099",
+        "prior_amount": "81,139"
+      },
+      {
+        "description": "Increase in trade payables",
+        "amount": "78,342",
+        "prior_amount": "68,940"
+      },
+      {
+        "description": "Income taxes paid",
+        "amount": "-87,068",
+        "prior_amount": "-104,481"
+      }
+    ],
+    "investing_activities": [
+      {
+        "description": "Purchase of property, plant and equipment",
+        "amount": "-256,188",
+        "prior_amount": "-261,311"
+      },
+      {
+        "description": "Proceeds from sale of equipment",
+        "amount": "28,682",
+        "prior_amount": "33,271"
+      },
+      {
+        "description": "Interest received",
+        "amount": "7,348",
+        "prior_amount": "6,172"
+      }
+    ],
+    "financing_activities": [
+      {
+        "description": "Proceeds from borrowings",
+        "amount": "85,952",
+        "prior_amount": "91,968"
+      },
+      {
+        "description": "Repayment of borrowings",
+        "amount": "-331,002",
+        "prior_amount": "-268,111"
+      },
+      {
+        "description": "Dividends paid",
+        "amount": "-107,379",
+        "prior_amount": "-109,526"
+      },
+      {
+        "description": "Lease payments",
+        "amount": "-60,023",
+        "prior_amount": "-57,622"
+      }
+    ]
+  }
+}

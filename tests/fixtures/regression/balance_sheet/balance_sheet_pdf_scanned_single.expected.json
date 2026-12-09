@@ -1,0 +1,103 @@
+{
+  "kind": "balance_sheet",
+  "fields": {
+    "company_name": "Hollinbrook Holdings Inc.",
+    "currency": "USD",
+    "statement_date": "2025-12-31",
+    "total_current_assets": "2,183,788",
+    "total_non_current_assets": "2,976,039",
+    "total_assets": "5,159,827",
+    "total_current_liabilities": "1,368,368",
+    "total_non_current_liabilities": "794,921",
+    "total_liabilities": "2,163,289",
+    "total_equity": "2,996,538",
+    "total_liabilities_and_equity": "5,159,827"
+  },
+  "tables": {
+    "current_assets": [
+      {
+        "description": "Cash and cash equivalents",
+        "amount": "872,378",
+        "prior_amount": "767,692"
+      },
+      {
+        "description": "Trade receivables",
+        "amount": "638,218",
+        "prior_amount": "516,956"
+      },
+      {
+        "description": "Inventories",
+        "amount": "581,643",
+        "prior_amount": "633,990"
+      },
+      {
+        "description": "Prepayments",
+        "amount": "91,549",
+        "prior_amount": "73,239"
+      }
+    ],
+    "non_current_assets": [
+      {
+        "description": "Property, plant and equipment",
+        "amount": "1,408,809",
+        "prior_amount": "1,310,192"
+      },
+      {
+        "description": "Intangible assets",
+        "amount": "823,769",
+        "prior_amount": "947,334"
+      },
+      {
+        "description": "Right-of-use assets",
+        "amount": "743,461",
+        "prior_amount": "795,503"
+      }
+    ],
+    "current_liabilities": [
+      {
+        "description": "Trade payables",
+        "amount": "343,277",
+        "prior_amount": "370,739"
+      },
+      {
+        "description": "Accrued expenses",
+        "amount": "371,430",
+        "prior_amount": "349,144"
+      },
+      {
+        "description": "Current tax payable",
+        "amount": "299,594",
+        "prior_amount": "281,618"
+      },
+      {
+        "description": "Short-term borrowings",
+        "amount": "354,067",
+        "prior_amount": "311,578"
+      }
+    ],
+    "non_current_liabilities": [
+      {
+        "description": "Long-term borrowings",
+        "amount": "223,712",
+        "prior_amount": "234,897"
+      },
+      {
+        "description": "Lease liabilities",
+        "amount": "571,209",
+        "prior_amount": "576,921"
+      }
+    ],
+    "equity": [
+      {
+        "description": "Share capital",
+        "amount": "100,000",
+        "prior_amount": "100,000"
+      },
+      {
+        "description": "Retained earnings",
+        "amount": "2,896,538",
+        "prior_amount": "2,820,009"
+      }
+    ]
+  }
+}

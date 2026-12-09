@@ -1,0 +1,97 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Saltmarsh Clinical Products DAC",
+    "delivery_note_number": "DN936407",
+    "delivery_date": "2026-01-06",
+    "po_number": "PO-78071",
+    "customer_name": "Larchmont Dental Clinic DAC",
+    "delivery_address": "376 Weaver Lane, Limerick V94 T9PX",
+    "carrier": "An Post Parcels",
+    "tracking_number": "Z10509722136",
+    "total_packages": "5",
+    "total_quantity": "270",
+    "received_by": "Odette Whitcombe"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "ME81553",
+        "description": "Hand sanitiser 5L - twin pack",
+        "unit": "ea",
+        "ordered_qty": "39",
+        "delivered_qty": "39",
+        "backordered_qty": "0",
+        "batch_number": "B2696-17",
+        "rejected_qty": "0",
+        "accepted_qty": "39"
+      },
+      {
+        "item_code": "ME60967",
+        "description": "Nitrile exam gloves M 100 - large",
+        "unit": "box",
+        "ordered_qty": "67",
+        "delivered_qty": "67",
+        "backordered_qty": "0",
+        "batch_number": "B2608-30",
+        "rejected_qty": "0",
+        "accepted_qty": "67"
+      },
+      {
+        "item_code": "ME73158",
+        "description": "Syringes 5ml 100 - small",
+        "unit": "box",
+        "ordered_qty": "5",
+        "delivered_qty": "5",
+        "backordered_qty": "0",
+        "batch_number": "B2625-99",
+        "rejected_qty": "0",
+        "accepted_qty": "5"
+      },
+      {
+        "item_code": "ME42905",
+        "description": "Wound dressing 10cm - bulk",
+        "unit": "pk",
+        "ordered_qty": "30",
+        "delivered_qty": "30",
+        "backordered_qty": "0",
+        "batch_number": "B2681-79",
+        "rejected_qty": "1",
+        "accepted_qty": "29"
+      },
+      {
+        "item_code": "ME30622",
+        "description": "Cotton swabs sterile 100 - bulk",
+        "unit": "pk",
+        "ordered_qty": "7",
+        "delivered_qty": "3",
+        "backordered_qty": "4",
+        "batch_number": "B2649-48",
+        "rejected_qty": "0",
+        "accepted_qty": "3"
+      },
+      {
+        "item_code": "ME85531",
+        "description": "Examination couch roll - bulk",
+        "unit": "roll",
+        "ordered_qty": "83",
+        "delivered_qty": "83",
+        "backordered_qty": "0",
+        "batch_number": "B2634-86",
+        "rejected_qty": "0",
+        "accepted_qty": "83"
+      },
+      {
+        "item_code": "ME35930",
+        "description": "Examination couch roll - twin pack",
+        "unit": "roll",
+        "ordered_qty": "43",
+        "delivered_qty": "43",
+        "backordered_qty": "0",
+        "batch_number": "B2661-60",
+        "rejected_qty": "0",
+        "accepted_qty": "43"
+      }
+    ]
+  }
+}

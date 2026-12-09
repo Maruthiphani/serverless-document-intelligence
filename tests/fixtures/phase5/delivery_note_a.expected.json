@@ -1,0 +1,74 @@
+{
+  "kind": "delivery_note",
+  "fields": {
+    "supplier_name": "Halden Fasteners Ltd",
+    "delivery_note_number": "DN-40817",
+    "delivery_date": "2026-11-14",
+    "po_number": "PO-22591",
+    "customer_name": "Brightwater Engineering",
+    "carrier": "Swiftline Freight",
+    "tracking_number": "SWL7730019",
+    "total_packages": "6",
+    "total_quantity": "2216"
+  },
+  "tables": {
+    "items": [
+      {
+        "item_code": "FX-2210",
+        "description": "Socket head screw M6x16",
+        "unit": "EA",
+        "ordered_qty": "500",
+        "delivered_qty": "500",
+        "backordered_qty": "0"
+      },
+      {
+        "item_code": "FX-2214",
+        "description": "Socket head screw M8x25",
+        "unit": "EA",
+        "ordered_qty": "400",
+        "delivered_qty": "250",
+        "backordered_qty": "150"
+      },
+      {
+        "item_code": "FX-3105",
+        "description": "Spring washer M8",
+        "unit": "EA",
+        "ordered_qty": "400",
+        "delivered_qty": "400",
+        "backordered_qty": "0"
+      },
+      {
+        "item_code": "FX-4120",
+        "description": "Threaded rod M10 1m",
+        "unit": "EA",
+        "ordered_qty": "60",
+        "delivered_qty": "36",
+        "backordered_qty": "24"
+      },
+      {
+        "item_code": "FX-5002",
+        "description": "Wall plug 8mm",
+        "unit": "EA",
+        "ordered_qty": "1000",
+        "delivered_qty": "1000",
+        "backordered_qty": "0"
+      },
+      {
+        "item_code": "FX-6311",
+        "description": "Eye bolt M12",
+        "unit": "EA",
+        "ordered_qty": "24",
+        "delivered_qty": "0",
+        "backordered_qty": "24"
+      },
+      {
+        "item_code": "FX-7009",
+        "description": "Turnbuckle M10",
+        "unit": "EA",
+        "ordered_qty": "30",
+        "delivered_qty": "30",
+        "backordered_qty": "0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Pellucid Medical Supplies LLP",
+    "vendor_address": "327 Chapel Avenue, Chennai 600002",
+    "invoice_number": "TI-2026-8767",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-11-29",
+    "purchase_order_number": "PO-65582",
+    "customer_name": "Ivorydale Construction Pvt Ltd",
+    "currency": "INR",
+    "subtotal": "1,39,649.63",
+    "tax_amount": "25,136.93",
+    "total_amount": "1,64,786.56"
+  },
+  "line_items": [
+    {
+      "description": "Syringes 5ml 100",
+      "quantity": "18",
+      "unit_price": "1,256.04",
+      "amount": "22,608.72"
+    },
+    {
+      "description": "Pulse oximeter",
+      "quantity": "14",
+      "unit_price": "3,768.49",
+      "amount": "52,758.86"
+    },
+    {
+      "description": "Examination couch roll",
+      "quantity": "24",
+      "unit_price": "368.69",
+      "amount": "8,848.56"
+    },
+    {
+      "description": "Surgical masks IIR 50",
+      "quantity": "21",
+      "unit_price": "671.86",
+      "amount": "14,109.06"
+    },
+    {
+      "description": "Hand sanitiser 5L",
+      "quantity": "21",
+      "unit_price": "1,967.83",
+      "amount": "41,324.43"
+    }
+  ]
+}

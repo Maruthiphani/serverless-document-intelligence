@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1907 >>
+stream
+BT
+/F1 18 Tf 1 0 0 1 60.0 732.0 Tm (PURCHASE ORDER) Tj
+/F1 12 Tf 1 0 0 1 60.0 702.0 Tm (Cobalt Manufacturing Corp) Tj
+/F1 9 Tf 1 0 0 1 60.0 688.0 Tm (1450 Foundry Lane, Akron, OH 44308) Tj
+/F1 10 Tf 1 0 0 1 380.0 702.0 Tm (PO Number: PO-77310) Tj
+/F1 10 Tf 1 0 0 1 380.0 686.0 Tm (Order Date: 2026-11-20) Tj
+/F1 10 Tf 1 0 0 1 380.0 670.0 Tm (Delivery Date: 2026-12-15) Tj
+/F1 10 Tf 1 0 0 1 60.0 652.0 Tm (Vendor:) Tj
+/F1 10 Tf 1 0 0 1 60.0 638.0 Tm (Allied Fasteners Inc.) Tj
+/F1 9 Tf 1 0 0 1 60.0 624.0 Tm (38 Rivet Road, Toledo, OH 43604) Tj
+/F1 10 Tf 1 0 0 1 320.0 652.0 Tm (Ship To:) Tj
+/F1 10 Tf 1 0 0 1 320.0 638.0 Tm (Cobalt Manufacturing Corp - Plant 2) Tj
+/F1 10 Tf 1 0 0 1 60.0 582.0 Tm (Item Description) Tj
+/F1 10 Tf 1 0 0 1 330.0 582.0 Tm (Qty) Tj
+/F1 10 Tf 1 0 0 1 400.0 582.0 Tm (Unit Price) Tj
+/F1 10 Tf 1 0 0 1 480.0 582.0 Tm (Amount) Tj
+/F1 10 Tf 1 0 0 1 60.0 566.0 Tm (Hex bolt M10x40 \(box of 100\)) Tj
+/F1 10 Tf 1 0 0 1 330.0 566.0 Tm (40) Tj
+/F1 10 Tf 1 0 0 1 400.0 566.0 Tm (18.50) Tj
+/F1 10 Tf 1 0 0 1 480.0 566.0 Tm (740.00) Tj
+/F1 10 Tf 1 0 0 1 60.0 550.0 Tm (Flat washer M10 \(box of 200\)) Tj
+/F1 10 Tf 1 0 0 1 330.0 550.0 Tm (25) Tj
+/F1 10 Tf 1 0 0 1 400.0 550.0 Tm (9.20) Tj
+/F1 10 Tf 1 0 0 1 480.0 550.0 Tm (230.00) Tj
+/F1 10 Tf 1 0 0 1 60.0 534.0 Tm (Lock nut M10 \(box of 100\)) Tj
+/F1 10 Tf 1 0 0 1 330.0 534.0 Tm (30) Tj
+/F1 10 Tf 1 0 0 1 400.0 534.0 Tm (14.75) Tj
+/F1 10 Tf 1 0 0 1 480.0 534.0 Tm (442.50) Tj
+/F1 11 Tf 1 0 0 1 330.0 510.0 Tm (Subtotal) Tj
+/F1 11 Tf 1 0 0 1 480.0 510.0 Tm (1412.50) Tj
+/F1 11 Tf 1 0 0 1 330.0 492.0 Tm (Freight) Tj
+/F1 11 Tf 1 0 0 1 480.0 492.0 Tm (85.00) Tj
+/F1 11 Tf 1 0 0 1 330.0 474.0 Tm (Tax \(7%\)) Tj
+/F1 11 Tf 1 0 0 1 480.0 474.0 Tm (98.88) Tj
+/F1 11 Tf 1 0 0 1 330.0 456.0 Tm (Total) Tj
+/F1 11 Tf 1 0 0 1 480.0 456.0 Tm (1596.38) Tj
+/F1 9 Tf 1 0 0 1 60.0 418.0 Tm (Terms: Net 30. Quote PO number on all shipping documents.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002200 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2297
+%%EOF

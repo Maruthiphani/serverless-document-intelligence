@@ -1,0 +1,24 @@
+QUOTATION
+Wexcombe Network Solutions LLP
+725 Linden Road, Pune 411001
+
+Quote No: Q-19513
+Quote Date: 21-Apr-2026
+Valid Until: 21-May-2026
+Prepared For: Duskvale Dental Clinic Pvt Ltd
+Currency: INR
+
+Proposed supply
+| Description | Qty | Unit Price | Amount |
+|---|---|---|---|
+| SSD 1TB NVMe | 19 | 8,211.52 | 1,56,018.88 |
+| Laptop docking station | 20 | 7,734.34 | 1,54,686.80 |
+| Cloud backup 500GB monthly | 18 | 1,392.39 | 25,063.02 |
+| Wireless access point | 15 | 22,847.31 | 3,42,709.65 |
+| Wireless keyboard and mouse | 5 | 4,398.22 | 21,991.10 |
+| Laser printer toner | 15 | 3,753.74 | 56,306.10 |
+| Headset noise cancelling | 9 | 8,330.42 | 74,973.78 |
+Subtotal: 8,31,749.33
+Discount: 83,174.93
+GST 18%: 1,34,743.39
+Total: 8,83,317.79

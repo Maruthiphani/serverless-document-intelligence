@@ -1,0 +1,59 @@
+{
+  "kind": "bank_statement",
+  "fields": {
+    "bank_name": "Granite State Savings Bank",
+    "account_holder": "Ives & Moreau LLP",
+    "account_number": "****2290",
+    "statement_date": "2026-11-30",
+    "opening_balance": "2,410.00",
+    "total_credits": "2,440.50",
+    "total_debits": "1,146.19",
+    "closing_balance": "3,704.31"
+  },
+  "tables": {
+    "transactions": [
+      {
+        "date": "2026-11-03",
+        "reference": "45002177",
+        "description": "Fuel Station 118",
+        "debit": "54.20",
+        "balance": "2,355.80"
+      },
+      {
+        "date": "2026-11-05",
+        "reference": "45002310",
+        "description": "Client Transfer Ives",
+        "credit": "1,800.00",
+        "balance": "4,155.80"
+      },
+      {
+        "date": "2026-11-09",
+        "reference": "45002586",
+        "description": "Refund to card 4532 7781 2290 4821",
+        "debit": "129.99",
+        "balance": "4,025.81"
+      },
+      {
+        "date": "2026-11-14",
+        "reference": "45002934",
+        "description": "Office Rent",
+        "debit": "950.00",
+        "balance": "3,075.81"
+      },
+      {
+        "date": "2026-11-21",
+        "reference": "45003301",
+        "description": "Client Transfer Moreau",
+        "credit": "640.50",
+        "balance": "3,716.31"
+      },
+      {
+        "date": "2026-11-28",
+        "reference": "45003617",
+        "description": "Bank Fee",
+        "debit": "12.00",
+        "balance": "3,704.31"
+      }
+    ]
+  }
+}

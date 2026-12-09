@@ -1,0 +1,96 @@
+{
+  "kind": "expense_report",
+  "fields": {
+    "employee_name": "Kavya Kulkarni",
+    "company_name": "Marrowgate Retail Private Limited",
+    "employee_id": "E65732",
+    "report_number": "EXP-1453",
+    "report_date": "2026-04-03",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "department": "Engineering",
+    "approver": "Rohan Reddy",
+    "purpose": "Quarterly review travel",
+    "currency": "INR",
+    "subtotal": "54,356.97",
+    "tax_total": "9,784.25",
+    "total_expenses": "64,141.22",
+    "non_reimbursable_total": "13,280.00",
+    "advance_amount": "0.00",
+    "amount_due": "50,861.22"
+  },
+  "tables": {
+    "expenses": [
+      {
+        "date": "2026-03-02",
+        "category": "Taxi",
+        "description": "Airport transfer",
+        "amount": "5,850.97",
+        "tax": "1,053.17",
+        "total": "6,904.14",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      },
+      {
+        "date": "2026-03-03",
+        "category": "Phone",
+        "description": "Roaming data pack",
+        "amount": "5,814.45",
+        "tax": "1,046.60",
+        "total": "6,861.05",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-03-05",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "2,899.93",
+        "tax": "521.99",
+        "total": "3,421.92",
+        "reimbursable": "Yes",
+        "paid_by": "Cash"
+      },
+      {
+        "date": "2026-03-06",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "14,317.18",
+        "tax": "2,577.09",
+        "total": "16,894.27",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-03-09",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "14,369.28",
+        "tax": "2,586.47",
+        "total": "16,955.75",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-03-30",
+        "category": "Conference",
+        "description": "Registration fee",
+        "amount": "5,701.89",
+        "tax": "1,026.34",
+        "total": "6,728.23",
+        "reimbursable": "Yes",
+        "paid_by": "Personal card"
+      },
+      {
+        "date": "2026-03-30",
+        "category": "Meals",
+        "description": "Team lunch",
+        "amount": "5,403.27",
+        "tax": "972.59",
+        "total": "6,375.86",
+        "reimbursable": "No",
+        "paid_by": "Company card"
+      }
+    ]
+  }
+}

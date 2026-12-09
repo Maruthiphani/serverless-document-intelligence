@@ -1,0 +1,42 @@
+{
+  "kind": "invoice",
+  "fields": {
+    "vendor_name": "Saltmarsh Engineering Limited",
+    "vendor_address": "2 Tanner Street, Limerick V94 T9PX",
+    "invoice_number": "INV-2026-5545",
+    "invoice_date": "2026-03-05",
+    "due_date": "2026-04-04",
+    "purchase_order_number": "PO-42662",
+    "customer_name": "Pellucid Dental Clinic Ltd",
+    "currency": "EUR",
+    "subtotal": "413.26",
+    "tax_amount": "95.05",
+    "total_amount": "508.31"
+  },
+  "line_items": [
+    {
+      "description": "Hi-vis vest class 2",
+      "quantity": "14",
+      "unit_price": "3.68",
+      "amount": "51.52"
+    },
+    {
+      "description": "Bearing 6204-2RS",
+      "quantity": "3",
+      "unit_price": "3.68",
+      "amount": "11.04"
+    },
+    {
+      "description": "Cutting disc 115mm",
+      "quantity": "3",
+      "unit_price": "3.16",
+      "amount": "9.48"
+    },
+    {
+      "description": "Welding rod E6013 5kg",
+      "quantity": "11",
+      "unit_price": "31.02",
+      "amount": "341.22"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 4388 >>
+stream
+BT
+/F1 15 Tf 1 0 0 1 36.0 748.0 Tm (ACCOUNT STATEMENT) Tj
+/F1 9 Tf 1 0 0 1 36.0 735.0 Tm (Glenmara Bank) Tj
+/F1 9 Tf 1 0 0 1 36.0 719.0 Tm (Account Holder: Bruno Marchetti) Tj
+/F1 9 Tf 1 0 0 1 36.0 707.0 Tm (Account Number: ****2891) Tj
+/F1 9 Tf 1 0 0 1 36.0 695.0 Tm (Statement Date: 2026-02-01) Tj
+/F1 9 Tf 1 0 0 1 36.0 683.0 Tm (Period From: 2026-01-01) Tj
+/F1 9 Tf 1 0 0 1 36.0 671.0 Tm (Period To: 2026-01-31) Tj
+/F1 9 Tf 1 0 0 1 36.0 659.0 Tm (Currency: CAD) Tj
+/F1 10 Tf 1 0 0 1 36.0 641.0 Tm (Summary) Tj
+/F1 9 Tf 1 0 0 1 36.0 629.0 Tm (Opening Balance: 8,795.98) Tj
+/F1 9 Tf 1 0 0 1 36.0 617.0 Tm (Total Credits: 4,331.99) Tj
+/F1 9 Tf 1 0 0 1 36.0 605.0 Tm (Total Debits: 3,055.96) Tj
+/F1 9 Tf 1 0 0 1 36.0 593.0 Tm (Closing Balance: 10,072.01) Tj
+/F1 10 Tf 1 0 0 1 36.0 575.0 Tm (Transactions) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 561.0 Tm (Date) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 561.0 Tm (Description) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 561.0 Tm (Reference) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 561.0 Tm (Debit) Tj
+/F1 9.0 Tf 1 0 0 1 342.8 561.0 Tm (Credit) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 561.0 Tm (Balance) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 547.0 Tm (2026-01-02) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 547.0 Tm (Interac purchase Vantor) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 547.0 Tm (981877) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 547.0 Tm (225.93) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 547.0 Tm (8,570.05) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 533.0 Tm (2026-01-02) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 533.0 Tm (Interac e-Transfer Jessamine) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 533.0 Tm (464875) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 533.0 Tm (462.82) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 533.0 Tm (8,107.23) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 519.0 Tm (2026-01-06) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 519.0 Tm (ABM withdrawal Silverbirch) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 519.0 Tm (508830) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 519.0 Tm (279.87) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 519.0 Tm (7,827.36) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 505.0 Tm (2026-01-08) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 505.0 Tm (Bill payment Larchmont) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 505.0 Tm (875621) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 505.0 Tm (38.41) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 505.0 Tm (7,788.95) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 491.0 Tm (2026-01-10) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 491.0 Tm (Interac purchase Zephyrine) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 491.0 Tm (874089) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 491.0 Tm (95.79) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 491.0 Tm (7,693.16) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 477.0 Tm (2026-01-14) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 477.0 Tm (Interac purchase Duskvale) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 477.0 Tm (448569) Tj
+/F1 9.0 Tf 1 0 0 1 342.8 477.0 Tm (398.59) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 477.0 Tm (8,091.75) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 463.0 Tm (2026-01-16) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 463.0 Tm (Salary Saltmarsh) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 463.0 Tm (780279) Tj
+/F1 9.0 Tf 1 0 0 1 342.8 463.0 Tm (3,933.40) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 463.0 Tm (12,025.15) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 449.0 Tm (2026-01-17) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 449.0 Tm (Interac purchase Duskvale) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 449.0 Tm (837357) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 449.0 Tm (59.45) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 449.0 Tm (11,965.70) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 435.0 Tm (2026-01-18) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 435.0 Tm (Bill payment Yarrowby) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 435.0 Tm (437618) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 435.0 Tm (464.98) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 435.0 Tm (11,500.72) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 421.0 Tm (2026-01-20) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 421.0 Tm (Interac purchase Fernhollow) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 421.0 Tm (604515) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 421.0 Tm (409.14) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 421.0 Tm (11,091.58) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 407.0 Tm (2026-01-27) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 407.0 Tm (Pre-authorized debit Silverbirch) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 407.0 Tm (984834) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 407.0 Tm (230.77) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 407.0 Tm (10,860.81) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 393.0 Tm (2026-01-29) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 393.0 Tm (Pre-authorized debit Larchmont) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 393.0 Tm (336004) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 393.0 Tm (415.54) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 393.0 Tm (10,445.27) Tj
+/F1 9.0 Tf 1 0 0 1 36.0 379.0 Tm (2026-01-30) Tj
+/F1 9.0 Tf 1 0 0 1 92.8 379.0 Tm (Interac e-Transfer Wolfridge) Tj
+/F1 9.0 Tf 1 0 0 1 252.6 379.0 Tm (139768) Tj
+/F1 9.0 Tf 1 0 0 1 304.7 379.0 Tm (373.26) Tj
+/F1 9.0 Tf 1 0 0 1 390.2 379.0 Tm (10,072.01) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000004681 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+4778
+%%EOF

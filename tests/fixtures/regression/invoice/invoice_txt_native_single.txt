@@ -1,0 +1,22 @@
+INVOICE
+Emberline Office Supplies Corp.
+13 Linden Road, Denver, CO 80202
+EIN: 08-4916362
+
+Invoice No: TI-2026-4457
+Invoice Date: Nov 13, 2026
+Due Date: Dec 28, 2026
+PO Number: PO-40094
+Bill To: Glenmara Architects Inc.
+Currency: USD
+
+| Item | Description | Qty | Unit Price | Amount |
+|---|---|---|---|---|
+| OF-6198 | Document wallets 50pk | 21 | 8.37 | 175.77 |
+| OF-7573 | Monitor riser | 4 | 38.84 | 155.36 |
+| OF-2954 | Laminating pouches A4 | 3 | 7.49 | 22.47 |
+| OF-1063 | Lever arch files | 5 | 10.34 | 51.70 |
+| OF-2765 | Whiteboard markers 4pk | 6 | 8.86 | 53.16 |
+Subtotal: 458.46
+Sales Tax 8.25%: 37.82
+Total Due: 496.28
